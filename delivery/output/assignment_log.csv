@@ -1,0 +1,1791 @@
+lead_id,assigned_rep_id,assigned_rep_name,queue,reason,processed_at
+LD-1,R33,Yuki Sato,,"territory match, round-robin share",2026-10-12T06:51:00
+LD-2,R10,Rahul Menon,,"territory match, round-robin share",2026-10-12T07:11:00
+LD-3,R1,Alex Rivera,,named account match: oaklineelectric.example -> Alex Rivera,2026-10-12T07:46:00
+LD-4,R5,Priya Nair,,"territory match, round-robin share",2026-10-12T09:25:00
+LD-5,R16,Vikram Sethi,,"territory match, round-robin share",2026-10-12T09:30:00
+LD-6,R5,Priya Nair,,"territory match, round-robin share",2026-10-12T10:13:00
+LD-7,R10,Rahul Menon,,"territory match, round-robin share",2026-10-12T11:15:00
+LD-8,R29,Tara Banerjee,,"territory match, round-robin share",2026-10-12T13:15:00
+LD-9,R16,Vikram Sethi,,"territory match, round-robin share",2026-10-12T13:16:00
+LD-10,R21,Grace Sullivan,,"territory match, round-robin share",2026-10-12T14:11:00
+LD-11,R23,Rosa Morales,,named account match: pinecrestdesign.example -> Rosa Morales,2026-10-12T14:22:00
+LD-12,R24,Nikhil Desai,,"territory match, round-robin share",2026-10-12T14:30:00
+LD-13,R24,Nikhil Desai,,"territory match, round-robin share",2026-10-12T15:25:00
+LD-14,R14,Omar Haddad,,"territory match, round-robin share",2026-10-12T15:59:00
+LD-15,R37,Leila Khalil,,"territory match, round-robin share",2026-10-12T16:27:00
+LD-16,R5,Priya Nair,,"territory match, round-robin share",2026-10-12T17:10:00
+LD-17,R10,Rahul Menon,,"territory match, round-robin share",2026-10-12T17:20:00
+LD-18,R18,Tunde Adeyemi,,"territory match, round-robin share",2026-10-12T17:55:00
+LD-19,R13,Leticia Gomes,,"territory match, round-robin share",2026-10-12T18:02:00
+LD-20,R18,Tunde Adeyemi,,"territory match, round-robin share",2026-10-12T18:10:00
+LD-21,R43,Olivia Price,,named account match: westbrookplumbing.example -> Olivia Price,2026-10-12T18:22:00
+LD-22,R34,Diego Reyes,,"account owner was unavailable; territory match, round-robin share",2026-10-12T18:40:00
+LD-23,R20,Arjun Kapoor,,"territory match, round-robin share",2026-10-12T18:47:00
+LD-24,R24,Nikhil Desai,,"territory match, round-robin share",2026-10-12T19:00:00
+LD-25,R10,Rahul Menon,,"territory match, round-robin share",2026-10-12T19:13:00
+LD-26,R30,Lars Berg,,"territory match, round-robin share",2026-10-12T19:34:00
+LD-27,R6,Marcus Webb,,"territory match, round-robin share",2026-10-12T19:36:00
+LD-28,R29,Tara Banerjee,,"territory match, round-robin share",2026-10-12T19:45:00
+LD-29,R34,Diego Reyes,,"account owner was unavailable; territory match, round-robin share",2026-10-12T20:05:00
+LD-30,R37,Leila Khalil,,"territory match, round-robin share",2026-10-12T20:12:00
+LD-31,R21,Grace Sullivan,,"territory match, round-robin share",2026-10-12T20:28:00
+LD-32,R33,Yuki Sato,,"territory match, round-robin share",2026-10-12T21:01:00
+LD-33,R35,Ingrid Larsen,,"territory match, round-robin share",2026-10-12T21:09:00
+LD-34,R16,Vikram Sethi,,"territory match, round-robin share",2026-10-12T21:28:00
+LD-35,R29,Tara Banerjee,,"territory match, round-robin share",2026-10-12T21:29:00
+LD-36,R10,Rahul Menon,,"territory match, round-robin share",2026-10-12T21:50:00
+LD-37,R20,Arjun Kapoor,,"territory match, round-robin share",2026-10-12T22:21:00
+LD-38,R10,Rahul Menon,,"territory match, round-robin share",2026-10-12T22:44:00
+LD-39,R5,Priya Nair,,"territory match, round-robin share",2026-10-12T23:04:00
+LD-40,R23,Rosa Morales,,named account match: northgateroofing.example -> Rosa Morales,2026-10-12T23:25:00
+LD-41,,,sales_manager_unassigned,out of territory,2026-10-13T00:06:00
+LD-42,R6,Marcus Webb,,"territory match, round-robin share",2026-10-13T00:23:00
+LD-43,R35,Ingrid Larsen,,"territory match, round-robin share",2026-10-13T00:46:00
+LD-44,R33,Yuki Sato,,"territory match, round-robin share",2026-10-13T00:53:00
+LD-45,R18,Tunde Adeyemi,,"territory match, round-robin share",2026-10-13T01:37:00
+LD-46,R13,Leticia Gomes,,"territory match, round-robin share",2026-10-13T01:48:00
+LD-47,R21,Grace Sullivan,,"territory match, round-robin share",2026-10-13T02:22:00
+LD-48,R43,Olivia Price,,"territory match, round-robin share",2026-10-13T02:51:00
+LD-49,R32,Andre Coleman,,"territory match, round-robin share",2026-10-13T03:52:00
+LD-50,R14,Omar Haddad,,"territory match, round-robin share",2026-10-13T11:08:00
+LD-51,R5,Priya Nair,,"territory match, round-robin share",2026-10-13T13:02:00
+LD-52,R24,Nikhil Desai,,"territory match, round-robin share",2026-10-13T13:12:00
+LD-53,R29,Tara Banerjee,,"territory match, round-robin share",2026-10-13T13:15:00
+LD-54,R5,Priya Nair,,"territory match, round-robin share",2026-10-13T13:16:00
+LD-55,R10,Rahul Menon,,"territory match, round-robin share",2026-10-13T14:27:00
+LD-56,R7,Ananya Iyer,,"territory match, round-robin share",2026-10-13T14:44:00
+LD-57,R1,Alex Rivera,,named account match: seasidebakery.example -> Alex Rivera,2026-10-13T14:50:00
+LD-58,R7,Ananya Iyer,,"territory match, round-robin share",2026-10-13T15:33:00
+LD-59,R5,Priya Nair,,"territory match, round-robin share",2026-10-13T15:41:00
+LD-60,R34,Diego Reyes,,"territory match, round-robin share",2026-10-13T15:59:00
+LD-61,R10,Rahul Menon,,"territory match, round-robin share",2026-10-13T16:07:00
+LD-62,R30,Lars Berg,,"territory match, round-robin share",2026-10-13T16:58:00
+LD-63,R7,Ananya Iyer,,"territory match, round-robin share",2026-10-13T17:04:00
+LD-64,R32,Andre Coleman,,"territory match, round-robin share",2026-10-13T17:09:00
+LD-65,R33,Yuki Sato,,"territory match, round-robin share",2026-10-13T17:15:00
+LD-66,R29,Tara Banerjee,,"territory match, round-robin share",2026-10-13T17:23:00
+LD-67,R26,Hassan Rahman,,"territory match, round-robin share",2026-10-13T18:40:00
+LD-68,R10,Rahul Menon,,"territory match, round-robin share",2026-10-13T18:53:00
+LD-69,R20,Arjun Kapoor,,"territory match, round-robin share",2026-10-13T19:11:00
+LD-70,R29,Tara Banerjee,,"territory match, round-robin share",2026-10-13T20:04:00
+LD-71,R44,Javier Ortiz,,"territory match, round-robin share",2026-10-13T20:13:00
+LD-72,R25,Fiona Grant,,"territory match, round-robin share",2026-10-13T20:24:00
+LD-73,R11,Hannah Feld,,"territory match, round-robin share",2026-10-13T20:32:00
+LD-74,R25,Fiona Grant,,"territory match, round-robin share",2026-10-13T20:33:00
+LD-75,R24,Nikhil Desai,,"territory match, round-robin share",2026-10-13T20:40:00
+LD-76,R42,Samir Farouk,,"territory match, round-robin share",2026-10-13T21:21:00
+LD-77,R23,Rosa Morales,,named account match: goldleafstorage.example -> Rosa Morales,2026-10-13T21:29:00
+LD-78,R13,Leticia Gomes,,"account owner was unavailable; territory match, round-robin share",2026-10-13T23:10:00
+LD-79,R10,Rahul Menon,,"territory match, round-robin share",2026-10-13T23:47:00
+LD-80,R5,Priya Nair,,"territory match, round-robin share",2026-10-14T01:54:00
+LD-81,R30,Lars Berg,,"territory match, round-robin share",2026-10-14T03:01:00
+LD-82,R10,Rahul Menon,,"territory match, round-robin share",2026-10-14T03:16:00
+LD-83,R32,Andre Coleman,,"territory match, round-robin share",2026-10-14T03:48:00
+LD-84,R20,Arjun Kapoor,,"territory match, round-robin share",2026-10-14T03:48:00
+LD-85,R35,Ingrid Larsen,,"territory match, round-robin share",2026-10-14T03:51:00
+LD-86,R17,Megan Walsh,,"territory match, round-robin share",2026-10-14T03:57:00
+LD-87,R43,Olivia Price,,"territory match, round-robin share",2026-10-14T06:42:00
+LD-88,R20,Arjun Kapoor,,"territory match, round-robin share",2026-10-14T11:36:00
+LD-89,R19,Elena Novak,,"territory match, round-robin share",2026-10-14T13:24:00
+LD-90,R26,Hassan Rahman,,"territory match, round-robin share",2026-10-14T13:40:00
+LD-91,R5,Priya Nair,,"territory match, round-robin share",2026-10-14T14:19:00
+LD-92,R26,Hassan Rahman,,"territory match, round-robin share",2026-10-14T14:21:00
+LD-93,R12,Kenji Watanabe,,"territory match, round-robin share",2026-10-14T14:45:00
+LD-94,R10,Rahul Menon,,"territory match, round-robin share",2026-10-14T14:46:00
+LD-95,R13,Leticia Gomes,,"territory match, round-robin share",2026-10-14T14:59:00
+LD-96,R23,Rosa Morales,,"territory match, round-robin share",2026-10-14T15:15:00
+LD-97,R30,Lars Berg,,"territory match, round-robin share",2026-10-14T15:16:00
+LD-98,R33,Yuki Sato,,named account match: lakeshoreprinting.example -> Yuki Sato,2026-10-14T16:19:00
+LD-99,R10,Rahul Menon,,"territory match, round-robin share",2026-10-14T16:49:00
+LD-100,R21,Grace Sullivan,,"territory match, round-robin share",2026-10-14T17:13:00
+LD-101,R33,Yuki Sato,,"territory match, round-robin share",2026-10-14T17:16:00
+LD-102,R11,Hannah Feld,,"territory match, round-robin share",2026-10-14T17:21:00
+LD-103,R20,Arjun Kapoor,,"territory match, round-robin share",2026-10-14T19:02:00
+LD-104,R10,Rahul Menon,,"territory match, round-robin share",2026-10-14T19:37:00
+LD-105,R28,Kofi Mensah,,"account owner was unavailable; territory match, round-robin share",2026-10-14T20:11:00
+LD-106,R32,Andre Coleman,,"territory match, round-robin share",2026-10-14T20:33:00
+LD-107,R14,Omar Haddad,,"territory match, round-robin share",2026-10-14T21:19:00
+LD-108,R29,Tara Banerjee,,named account match: oaklineprinting.example -> Tara Banerjee,2026-10-14T21:21:00
+LD-109,R35,Ingrid Larsen,,"territory match, round-robin share",2026-10-14T21:22:00
+LD-110,R20,Arjun Kapoor,,"territory match, round-robin share",2026-10-14T21:56:00
+LD-111,R43,Olivia Price,,named account match: mapleconsulting.example -> Olivia Price,2026-10-14T22:11:00
+LD-112,R44,Javier Ortiz,,"territory match, round-robin share",2026-10-14T23:14:00
+LD-113,R24,Nikhil Desai,,named account match: northgaterealty.example -> Nikhil Desai,2026-10-14T23:18:00
+LD-114,R10,Rahul Menon,,"territory match, round-robin share",2026-10-14T23:34:00
+LD-115,R37,Leila Khalil,,"territory match, round-robin share",2026-10-15T02:12:00
+LD-116,R13,Leticia Gomes,,named account match: eastbayautobody.example -> Leticia Gomes,2026-10-15T03:01:00
+LD-117,R11,Hannah Feld,,"territory match, round-robin share",2026-10-15T03:43:00
+LD-118,R21,Grace Sullivan,,"territory match, round-robin share",2026-10-15T04:30:00
+LD-119,R20,Arjun Kapoor,,"territory match, round-robin share",2026-10-15T04:31:00
+LD-120,R37,Leila Khalil,,"territory match, round-robin share",2026-10-15T10:19:00
+LD-121,R37,Leila Khalil,,"territory match, round-robin share",2026-10-15T10:27:00
+LD-122,R1,Alex Rivera,,"territory match, round-robin share",2026-10-15T11:39:00
+LD-123,R19,Elena Novak,,"territory match, round-robin share",2026-10-15T12:15:00
+LD-173,R5,Priya Nair,,"territory match, round-robin share",2026-10-15T13:02:00
+LD-184,R20,Arjun Kapoor,,"territory match, round-robin share",2026-10-15T13:03:00
+LD-171,R5,Priya Nair,,"territory match, round-robin share",2026-10-15T13:08:00
+LD-124,R34,Diego Reyes,,"territory match, round-robin share",2026-10-15T13:09:00
+LD-125,R5,Priya Nair,,"territory match, round-robin share",2026-10-15T13:43:00
+LD-189,R5,Priya Nair,,named account match: harborelectric.example -> Priya Nair,2026-10-15T13:44:00
+LD-179,R5,Priya Nair,,"territory match, round-robin share",2026-10-15T13:59:00
+LD-192,R25,Fiona Grant,,"territory match, round-robin share",2026-10-15T14:26:00
+LD-126,R25,Fiona Grant,,"territory match, round-robin share",2026-10-15T14:27:00
+LD-127,R14,Omar Haddad,,"territory match, round-robin share",2026-10-15T14:31:00
+LD-128,R26,Hassan Rahman,,"territory match, round-robin share",2026-10-15T14:36:00
+LD-129,R4,Taylor Brooks,,named account match: ironbridgeaccounting.example -> Taylor Brooks,2026-10-15T14:37:00
+LD-190,R5,Priya Nair,,"territory match, round-robin share",2026-10-15T14:56:00
+LD-130,R32,Andre Coleman,,"territory match, round-robin share",2026-10-15T15:10:00
+LD-131,R5,Priya Nair,,"territory match, round-robin share",2026-10-15T15:27:00
+LD-181,R5,Priya Nair,,"territory match, round-robin share",2026-10-15T15:27:00
+LD-174,R25,Fiona Grant,,"territory match, round-robin share",2026-10-15T15:28:00
+LD-132,R34,Diego Reyes,,"territory match, round-robin share",2026-10-15T15:39:00
+LD-133,R2,Jordan Blake,,named account match: bluewatertech.example -> Jordan Blake,2026-10-15T15:54:00
+LD-188,R5,Priya Nair,,"territory match, round-robin share",2026-10-15T16:02:00
+LD-170,R5,Priya Nair,,"territory match, round-robin share",2026-10-15T16:05:00
+LD-186,R35,Ingrid Larsen,,"territory match, round-robin share",2026-10-15T16:14:00
+LD-185,R19,Elena Novak,,"territory match, round-robin share",2026-10-15T16:17:00
+LD-134,R24,Nikhil Desai,,"territory match, round-robin share",2026-10-15T16:53:00
+LD-135,R14,Omar Haddad,,"territory match, round-robin share",2026-10-15T17:12:00
+LD-178,R25,Fiona Grant,,"territory match, round-robin share",2026-10-15T17:12:00
+LD-136,R6,Marcus Webb,,named account match: redfernbuilders.example -> Marcus Webb,2026-10-15T17:21:00
+LD-137,R37,Leila Khalil,,"territory match, round-robin share",2026-10-15T17:33:00
+LD-138,R5,Priya Nair,,"territory match, round-robin share",2026-10-15T17:36:00
+LD-193,R25,Fiona Grant,,"territory match, round-robin share",2026-10-15T17:41:00
+LD-175,R20,Arjun Kapoor,,"territory match, round-robin share",2026-10-15T17:46:00
+LD-139,R5,Priya Nair,,"territory match, round-robin share",2026-10-15T17:51:00
+LD-172,R35,Ingrid Larsen,,"territory match, round-robin share",2026-10-15T18:19:00
+LD-140,R7,Ananya Iyer,,"territory match, round-robin share",2026-10-15T18:30:00
+LD-141,R30,Lars Berg,,"territory match, round-robin share",2026-10-15T18:34:00
+LD-176,R5,Priya Nair,,"territory match, round-robin share",2026-10-15T18:38:00
+LD-142,R10,Rahul Menon,,"territory match, round-robin share",2026-10-15T18:40:00
+LD-143,R1,Alex Rivera,,named account match: seasideaccounting.example -> Alex Rivera,2026-10-15T19:10:00
+LD-144,R28,Kofi Mensah,,"territory match, round-robin share",2026-10-15T19:17:00
+LD-145,R42,Samir Farouk,,"account owner was unavailable; territory match, round-robin share",2026-10-15T19:24:00
+LD-182,R37,Leila Khalil,,"territory match, round-robin share",2026-10-15T19:49:00
+LD-146,R7,Ananya Iyer,,"territory match, round-robin share",2026-10-15T19:50:00
+LD-191,R25,Fiona Grant,,"territory match, round-robin share",2026-10-15T19:53:00
+LD-183,R5,Priya Nair,,"territory match, round-robin share",2026-10-15T19:59:00
+LD-147,R25,Fiona Grant,,"territory match, round-robin share",2026-10-15T20:08:00
+LD-148,R18,Tunde Adeyemi,,"territory match, round-robin share",2026-10-15T20:20:00
+LD-187,R23,Rosa Morales,,named account match: goldleafstorage.example -> Rosa Morales,2026-10-15T20:33:00
+LD-180,R28,Kofi Mensah,,"territory match, round-robin share",2026-10-15T20:37:00
+LD-177,R25,Fiona Grant,,"territory match, round-robin share",2026-10-15T20:38:00
+LD-149,R5,Priya Nair,,"territory match, round-robin share",2026-10-15T20:52:00
+LD-150,R5,Priya Nair,,"territory match, round-robin share",2026-10-15T21:12:00
+LD-151,R21,Grace Sullivan,,"territory match, round-robin share",2026-10-15T21:20:00
+LD-152,R1,Alex Rivera,,"territory match, round-robin share",2026-10-15T21:27:00
+LD-153,R10,Rahul Menon,,"territory match, round-robin share",2026-10-15T21:34:00
+LD-154,R10,Rahul Menon,,"account owner was unavailable; territory match, round-robin share",2026-10-15T21:47:00
+LD-155,R42,Samir Farouk,,"territory match, round-robin share",2026-10-15T23:03:00
+LD-156,R42,Samir Farouk,,"territory match, round-robin share",2026-10-16T00:22:00
+LD-157,R19,Elena Novak,,"territory match, round-robin share",2026-10-16T02:24:00
+LD-158,R12,Kenji Watanabe,,"territory match, round-robin share",2026-10-16T02:43:00
+LD-159,R5,Priya Nair,,"territory match, round-robin share",2026-10-16T05:41:00
+LD-160,R7,Ananya Iyer,,"territory match, round-robin share",2026-10-16T05:56:00
+LD-161,R4,Taylor Brooks,,"territory match, round-robin share",2026-10-16T08:42:00
+LD-162,R33,Yuki Sato,,"territory match, round-robin share",2026-10-16T10:59:00
+LD-163,R37,Leila Khalil,,"territory match, round-robin share",2026-10-16T11:19:00
+LD-164,R39,Anika Reddy,,"territory match, round-robin share",2026-10-16T12:34:00
+LD-165,R29,Tara Banerjee,,"territory match, round-robin share",2026-10-16T13:13:00
+LD-166,R37,Leila Khalil,,"territory match, round-robin share",2026-10-16T13:16:00
+LD-167,R30,Lars Berg,,"territory match, round-robin share",2026-10-16T13:24:00
+LD-168,R10,Rahul Menon,,"territory match, round-robin share",2026-10-16T13:27:00
+LD-169,R5,Priya Nair,,"territory match, round-robin share",2026-10-16T14:07:00
+LD-194,R7,Ananya Iyer,,"territory match, round-robin share",2026-10-16T14:21:00
+LD-195,R43,Olivia Price,,"territory match, round-robin share",2026-10-16T14:21:00
+LD-196,R33,Yuki Sato,,"territory match, round-robin share",2026-10-16T15:26:00
+LD-197,R13,Leticia Gomes,,"territory match, round-robin share",2026-10-16T15:53:00
+LD-198,R5,Priya Nair,,"territory match, round-robin share",2026-10-16T16:18:00
+LD-199,R23,Rosa Morales,,"territory match, round-robin share",2026-10-16T16:47:00
+LD-200,R16,Vikram Sethi,,"territory match, round-robin share",2026-10-16T16:52:00
+LD-201,R33,Yuki Sato,,"territory match, round-robin share",2026-10-16T17:24:00
+LD-202,R5,Priya Nair,,"territory match, round-robin share",2026-10-16T18:32:00
+LD-203,R5,Priya Nair,,named account match: fairhavenbakery.example -> Priya Nair,2026-10-16T20:15:00
+LD-204,R40,Victor Santos,,"territory match, round-robin share",2026-10-16T20:33:00
+LD-205,R43,Olivia Price,,"territory match, round-robin share",2026-10-16T21:06:00
+LD-206,R6,Marcus Webb,,"territory match, round-robin share",2026-10-16T21:49:00
+LD-207,R17,Megan Walsh,,"territory match, round-robin share",2026-10-16T21:51:00
+LD-208,R5,Priya Nair,,"territory match, round-robin share",2026-10-16T21:53:00
+LD-209,R20,Arjun Kapoor,,"territory match, round-robin share",2026-10-16T22:41:00
+LD-210,R5,Priya Nair,,"territory match, round-robin share",2026-10-16T23:28:00
+LD-211,R7,Ananya Iyer,,"territory match, round-robin share",2026-10-17T00:05:00
+LD-212,R26,Hassan Rahman,,"territory match, round-robin share",2026-10-17T00:47:00
+LD-213,R12,Kenji Watanabe,,"territory match, round-robin share",2026-10-17T01:07:00
+LD-214,R21,Grace Sullivan,,named account match: summitroofing.example -> Grace Sullivan,2026-10-17T02:40:00
+LD-215,R1,Alex Rivera,,"territory match, round-robin share",2026-10-17T02:57:00
+LD-216,R10,Rahul Menon,,"territory match, round-robin share",2026-10-17T03:03:00
+LD-217,R20,Arjun Kapoor,,"territory match, round-robin share",2026-10-17T04:23:00
+LD-218,R14,Omar Haddad,,"territory match, round-robin share",2026-10-17T11:21:00
+LD-219,R6,Marcus Webb,,"territory match, round-robin share",2026-10-17T13:03:00
+LD-220,R36,Sean Murphy,,named account match: ironbridgecafe.example -> Sean Murphy,2026-10-17T14:25:00
+LD-221,R33,Yuki Sato,,"territory match, round-robin share",2026-10-17T14:26:00
+LD-222,R11,Hannah Feld,,"territory match, round-robin share",2026-10-17T15:56:00
+LD-223,R35,Ingrid Larsen,,"territory match, round-robin share",2026-10-17T16:49:00
+LD-224,R20,Arjun Kapoor,,"territory match, round-robin share",2026-10-17T17:29:00
+LD-225,R19,Elena Novak,,"territory match, round-robin share",2026-10-17T20:20:00
+LD-226,R5,Priya Nair,,"territory match, round-robin share",2026-10-17T21:28:00
+LD-227,R25,Fiona Grant,,"territory match, round-robin share",2026-10-17T21:47:00
+LD-228,R12,Kenji Watanabe,,named account match: riversideautobody.example -> Kenji Watanabe,2026-10-17T21:59:00
+LD-229,R20,Arjun Kapoor,,"territory match, round-robin share",2026-10-18T02:49:00
+LD-230,R18,Tunde Adeyemi,,"territory match, round-robin share",2026-10-18T18:04:00
+LD-231,R10,Rahul Menon,,"territory match, round-robin share",2026-10-18T18:32:00
+LD-232,R30,Lars Berg,,"territory match, round-robin share",2026-10-18T23:39:00
+LD-233,R20,Arjun Kapoor,,"territory match, round-robin share",2026-10-18T23:41:00
+LD-234,R25,Fiona Grant,,"territory match, round-robin share",2026-10-18T23:49:00
+LD-235,R21,Grace Sullivan,,"territory match, round-robin share",2026-10-19T03:39:00
+LD-236,R19,Elena Novak,,"territory match, round-robin share",2026-10-19T04:47:00
+LD-237,R25,Fiona Grant,,named account match: northgatepharmacy.example -> Fiona Grant,2026-10-19T05:14:00
+LD-238,R40,Victor Santos,,"territory match, round-robin share",2026-10-19T10:48:00
+LD-239,R39,Anika Reddy,,"territory match, round-robin share",2026-10-19T10:57:00
+LD-240,R18,Tunde Adeyemi,,"territory match, round-robin share",2026-10-19T12:22:00
+LD-241,R25,Fiona Grant,,"territory match, round-robin share",2026-10-19T12:48:00
+LD-242,R18,Tunde Adeyemi,,"territory match, round-robin share",2026-10-19T13:08:00
+LD-243,R39,Anika Reddy,,named account match: lakeshorefoods.example -> Anika Reddy,2026-10-19T13:23:00
+LD-244,R35,Ingrid Larsen,,"territory match, round-robin share",2026-10-19T13:33:00
+LD-245,R10,Rahul Menon,,"territory match, round-robin share",2026-10-19T14:31:00
+LD-246,R30,Lars Berg,,"territory match, round-robin share",2026-10-19T14:52:00
+LD-247,R35,Ingrid Larsen,,"territory match, round-robin share",2026-10-19T15:28:00
+LD-248,R10,Rahul Menon,,"territory match, round-robin share",2026-10-19T16:17:00
+LD-249,R35,Ingrid Larsen,,"territory match, round-robin share",2026-10-19T16:35:00
+LD-250,R37,Leila Khalil,,"territory match, round-robin share",2026-10-19T16:48:00
+LD-251,R20,Arjun Kapoor,,"territory match, round-robin share",2026-10-19T17:27:00
+LD-252,R43,Olivia Price,,"territory match, round-robin share",2026-10-19T17:34:00
+LD-253,R10,Rahul Menon,,"territory match, round-robin share",2026-10-19T18:02:00
+LD-254,R30,Lars Berg,,"territory match, round-robin share",2026-10-19T18:28:00
+LD-255,R7,Ananya Iyer,,"territory match, round-robin share",2026-10-19T18:35:00
+LD-256,R13,Leticia Gomes,,"territory match, round-robin share",2026-10-19T18:50:00
+LD-257,R6,Marcus Webb,,"territory match, round-robin share",2026-10-19T19:47:00
+LD-258,R35,Ingrid Larsen,,"territory match, round-robin share",2026-10-19T20:03:00
+LD-259,R23,Rosa Morales,,"territory match, round-robin share",2026-10-19T20:07:00
+LD-260,R11,Hannah Feld,,named account match: hillcrestroofing.example -> Hannah Feld,2026-10-19T20:26:00
+LD-261,R12,Kenji Watanabe,,"territory match, round-robin share",2026-10-19T20:29:00
+LD-262,R30,Lars Berg,,"territory match, round-robin share",2026-10-19T20:39:00
+LD-263,R7,Ananya Iyer,,"territory match, round-robin share",2026-10-19T20:48:00
+LD-264,R5,Priya Nair,,"territory match, round-robin share",2026-10-19T20:57:00
+LD-265,R25,Fiona Grant,,"territory match, round-robin share",2026-10-19T21:40:00
+LD-266,R26,Hassan Rahman,,"territory match, round-robin share",2026-10-19T21:52:00
+LD-267,R21,Grace Sullivan,,"territory match, round-robin share",2026-10-19T22:22:00
+LD-268,R39,Anika Reddy,,named account match: cornerstoneclinic.example -> Anika Reddy,2026-10-19T23:48:00
+LD-269,R4,Taylor Brooks,,"territory match, round-robin share",2026-10-20T00:53:00
+LD-270,R33,Yuki Sato,,"territory match, round-robin share",2026-10-20T02:28:00
+LD-271,R29,Tara Banerjee,,"territory match, round-robin share",2026-10-20T02:29:00
+LD-272,R25,Fiona Grant,,"territory match, round-robin share",2026-10-20T02:55:00
+LD-273,R27,Isabel Costa,,"territory match, round-robin share",2026-10-20T03:47:00
+LD-274,R20,Arjun Kapoor,,"territory match, round-robin share",2026-10-20T05:42:00
+LD-275,R5,Priya Nair,,"territory match, round-robin share",2026-10-20T07:04:00
+LD-276,R42,Samir Farouk,,"territory match, round-robin share",2026-10-20T09:54:00
+LD-277,R5,Priya Nair,,"territory match, round-robin share",2026-10-20T12:23:00
+LD-278,R20,Arjun Kapoor,,"territory match, round-robin share",2026-10-20T13:09:00
+LD-279,R40,Victor Santos,,"territory match, round-robin share",2026-10-20T14:48:00
+LD-280,R25,Fiona Grant,,named account match: northgatepharmacy.example -> Fiona Grant,2026-10-20T14:52:00
+LD-281,R44,Javier Ortiz,,"territory match, round-robin share",2026-10-20T15:31:00
+LD-282,R26,Hassan Rahman,,"territory match, round-robin share",2026-10-20T15:37:00
+LD-283,R20,Arjun Kapoor,,"territory match, round-robin share",2026-10-20T15:48:00
+LD-284,R32,Andre Coleman,,"territory match, round-robin share",2026-10-20T16:07:00
+LD-285,R25,Fiona Grant,,"territory match, round-robin share",2026-10-20T16:07:00
+LD-286,R37,Leila Khalil,,"territory match, round-robin share",2026-10-20T17:32:00
+LD-287,R13,Leticia Gomes,,"territory match, round-robin share",2026-10-20T18:00:00
+LD-288,R14,Omar Haddad,,"territory match, round-robin share",2026-10-20T18:45:00
+LD-289,R12,Kenji Watanabe,,"territory match, round-robin share",2026-10-20T19:20:00
+LD-290,R35,Ingrid Larsen,,"territory match, round-robin share",2026-10-20T19:31:00
+LD-291,R33,Yuki Sato,,"territory match, round-robin share",2026-10-20T19:32:00
+LD-292,R34,Diego Reyes,,"territory match, round-robin share",2026-10-20T19:57:00
+LD-293,R40,Victor Santos,,"territory match, round-robin share",2026-10-20T19:58:00
+LD-294,R37,Leila Khalil,,"territory match, round-robin share",2026-10-20T20:08:00
+LD-295,R27,Isabel Costa,,named account match: hillcrestfitness.example -> Isabel Costa,2026-10-20T20:23:00
+LD-296,,,sales_manager_unassigned,out of territory,2026-10-20T21:33:00
+LD-297,R16,Vikram Sethi,,"territory match, round-robin share",2026-10-20T21:49:00
+LD-298,R16,Vikram Sethi,,"territory match, round-robin share",2026-10-20T21:57:00
+LD-299,R5,Priya Nair,,"territory match, round-robin share",2026-10-21T00:12:00
+LD-300,R42,Samir Farouk,,"territory match, round-robin share",2026-10-21T01:00:00
+LD-301,R10,Rahul Menon,,"territory match, round-robin share",2026-10-21T01:06:00
+LD-302,R30,Lars Berg,,"territory match, round-robin share",2026-10-21T02:44:00
+LD-303,R44,Javier Ortiz,,"territory match, round-robin share",2026-10-21T03:28:00
+LD-304,R43,Olivia Price,,"territory match, round-robin share",2026-10-21T04:08:00
+LD-305,R16,Vikram Sethi,,"territory match, round-robin share",2026-10-21T09:05:00
+LD-306,R36,Sean Murphy,,"territory match, round-robin share",2026-10-21T10:09:00
+LD-307,R12,Kenji Watanabe,,named account match: unionstorage.example -> Kenji Watanabe,2026-10-21T13:18:00
+LD-308,R5,Priya Nair,,"territory match, round-robin share",2026-10-21T14:07:00
+LD-309,R13,Leticia Gomes,,"territory match, round-robin share",2026-10-21T14:16:00
+LD-310,R41,Chloe Bennett,,"territory match, round-robin share",2026-10-21T14:51:00
+LD-311,R42,Samir Farouk,,named account match: goldleafprinting.example -> Samir Farouk,2026-10-21T15:18:00
+LD-312,R20,Arjun Kapoor,,"territory match, round-robin share",2026-10-21T15:47:00
+LD-313,R18,Tunde Adeyemi,,"territory match, round-robin share",2026-10-21T16:20:00
+LD-314,R11,Hannah Feld,,"territory match, round-robin share",2026-10-21T17:09:00
+LD-315,R42,Samir Farouk,,"territory match, round-robin share",2026-10-21T17:13:00
+LD-316,R21,Grace Sullivan,,"territory match, round-robin share",2026-10-21T17:14:00
+LD-317,R10,Rahul Menon,,"territory match, round-robin share",2026-10-21T17:19:00
+LD-318,R37,Leila Khalil,,named account match: maplecafe.example -> Leila Khalil,2026-10-21T17:57:00
+LD-319,R10,Rahul Menon,,"territory match, round-robin share",2026-10-21T18:00:00
+LD-320,R27,Isabel Costa,,named account match: pinecrestbakery.example -> Isabel Costa,2026-10-21T18:02:00
+LD-321,R18,Tunde Adeyemi,,"territory match, round-robin share",2026-10-21T18:05:00
+LD-322,R43,Olivia Price,,"territory match, round-robin share",2026-10-21T19:54:00
+LD-323,R7,Ananya Iyer,,"territory match, round-robin share",2026-10-21T20:02:00
+LD-324,R17,Megan Walsh,,"territory match, round-robin share",2026-10-21T20:29:00
+LD-325,R33,Yuki Sato,,"territory match, round-robin share",2026-10-21T20:53:00
+LD-326,R44,Javier Ortiz,,"territory match, round-robin share",2026-10-21T20:54:00
+LD-327,R10,Rahul Menon,,"territory match, round-robin share",2026-10-21T21:29:00
+LD-328,R26,Hassan Rahman,,named account match: northgatedesign.example -> Hassan Rahman,2026-10-21T21:44:00
+LD-329,R25,Fiona Grant,,"territory match, round-robin share",2026-10-21T21:53:00
+LD-330,R33,Yuki Sato,,"territory match, round-robin share",2026-10-21T23:10:00
+LD-331,R30,Lars Berg,,"territory match, round-robin share",2026-10-21T23:55:00
+LD-332,R10,Rahul Menon,,"territory match, round-robin share",2026-10-22T00:16:00
+LD-333,R20,Arjun Kapoor,,"territory match, round-robin share",2026-10-22T00:16:00
+LD-334,R37,Leila Khalil,,"territory match, round-robin share",2026-10-22T00:45:00
+LD-335,R14,Omar Haddad,,"territory match, round-robin share",2026-10-22T01:57:00
+LD-336,R16,Vikram Sethi,,"territory match, round-robin share",2026-10-22T04:21:00
+LD-337,R28,Kofi Mensah,,"territory match, round-robin share",2026-10-22T04:56:00
+LD-338,R43,Olivia Price,,"territory match, round-robin share",2026-10-22T06:43:00
+LD-339,R23,Rosa Morales,,"territory match, round-robin share",2026-10-22T10:43:00
+LD-404,R10,Rahul Menon,,"territory match, round-robin share",2026-10-22T10:48:00
+LD-395,R10,Rahul Menon,,"territory match, round-robin share",2026-10-22T10:50:00
+LD-401,R20,Arjun Kapoor,,"territory match, round-robin share",2026-10-22T11:08:00
+LD-340,R32,Andre Coleman,,"territory match, round-robin share",2026-10-22T11:15:00
+LD-400,R20,Arjun Kapoor,,"territory match, round-robin share",2026-10-22T11:26:00
+LD-341,R32,Andre Coleman,,"territory match, round-robin share",2026-10-22T11:46:00
+LD-391,R10,Rahul Menon,,"territory match, round-robin share",2026-10-22T12:06:00
+LD-402,R10,Rahul Menon,,"territory match, round-robin share",2026-10-22T12:25:00
+LD-342,R10,Rahul Menon,,"territory match, round-robin share",2026-10-22T12:28:00
+LD-343,R35,Ingrid Larsen,,"territory match, round-robin share",2026-10-22T12:39:00
+LD-389,R10,Rahul Menon,,"territory match, round-robin share",2026-10-22T12:55:00
+LD-344,R30,Lars Berg,,"territory match, round-robin share",2026-10-22T13:11:00
+LD-394,R10,Rahul Menon,,"territory match, round-robin share",2026-10-22T13:34:00
+LD-387,R30,Lars Berg,,"territory match, round-robin share",2026-10-22T13:35:00
+LD-345,R12,Kenji Watanabe,,named account match: oaklineautobody.example -> Kenji Watanabe,2026-10-22T13:43:00
+LD-346,R20,Arjun Kapoor,,"territory match, round-robin share",2026-10-22T14:02:00
+LD-390,R20,Arjun Kapoor,,"territory match, round-robin share",2026-10-22T14:10:00
+LD-393,R30,Lars Berg,,"territory match, round-robin share",2026-10-22T14:17:00
+LD-399,R10,Rahul Menon,,"territory match, round-robin share",2026-10-22T14:23:00
+LD-403,R20,Arjun Kapoor,,"territory match, round-robin share",2026-10-22T14:23:00
+LD-347,R10,Rahul Menon,,"territory match, round-robin share",2026-10-22T14:24:00
+LD-348,R44,Javier Ortiz,,"territory match, round-robin share",2026-10-22T14:29:00
+LD-388,R40,Victor Santos,,"territory match, round-robin share",2026-10-22T14:29:00
+LD-349,R34,Diego Reyes,,"territory match, round-robin share",2026-10-22T14:46:00
+LD-350,R44,Javier Ortiz,,"territory match, round-robin share",2026-10-22T14:53:00
+LD-351,R27,Isabel Costa,,"territory match, round-robin share",2026-10-22T15:18:00
+LD-397,R10,Rahul Menon,,"territory match, round-robin share",2026-10-22T15:26:00
+LD-392,R30,Lars Berg,,"territory match, round-robin share",2026-10-22T15:47:00
+LD-352,R10,Rahul Menon,,"territory match, round-robin share",2026-10-22T15:56:00
+LD-353,R18,Tunde Adeyemi,,"territory match, round-robin share",2026-10-22T15:59:00
+LD-354,R33,Yuki Sato,,"territory match, round-robin share",2026-10-22T16:02:00
+LD-398,R10,Rahul Menon,,"territory match, round-robin share",2026-10-22T16:09:00
+LD-355,R32,Andre Coleman,,"territory match, round-robin share",2026-10-22T16:19:00
+LD-356,R10,Rahul Menon,,"territory match, round-robin share",2026-10-22T16:22:00
+LD-396,R10,Rahul Menon,,"territory match, round-robin share",2026-10-22T16:27:00
+LD-357,R25,Fiona Grant,,"territory match, round-robin share",2026-10-22T16:32:00
+LD-358,R20,Arjun Kapoor,,"territory match, round-robin share",2026-10-22T16:43:00
+LD-359,R10,Rahul Menon,,"territory match, round-robin share",2026-10-22T16:48:00
+LD-360,R5,Priya Nair,,"territory match, round-robin share",2026-10-22T17:18:00
+LD-361,R21,Grace Sullivan,,"territory match, round-robin share",2026-10-22T17:53:00
+LD-362,R28,Kofi Mensah,,"territory match, round-robin share",2026-10-22T18:42:00
+LD-363,R7,Ananya Iyer,,"territory match, round-robin share",2026-10-22T18:45:00
+LD-364,R10,Rahul Menon,,"territory match, round-robin share",2026-10-22T18:51:00
+LD-365,R5,Priya Nair,,"territory match, round-robin share",2026-10-22T18:59:00
+LD-366,R27,Isabel Costa,,named account match: hillcrestfitness.example -> Isabel Costa,2026-10-22T19:20:00
+LD-367,R42,Samir Farouk,,"territory match, round-robin share",2026-10-22T19:38:00
+LD-368,R10,Rahul Menon,,named account match: westbrookelectric.example -> Rahul Menon,2026-10-22T19:45:00
+LD-369,R25,Fiona Grant,,"territory match, round-robin share",2026-10-22T19:47:00
+LD-370,R35,Ingrid Larsen,,"territory match, round-robin share",2026-10-22T20:07:00
+LD-371,R25,Fiona Grant,,named account match: brightpathbuilders.example -> Fiona Grant,2026-10-22T20:22:00
+LD-372,R12,Kenji Watanabe,,"territory match, round-robin share",2026-10-22T21:15:00
+LD-373,R7,Ananya Iyer,,named account match: hillcrestclinic.example -> Ananya Iyer,2026-10-22T21:21:00
+LD-374,R5,Priya Nair,,"territory match, round-robin share",2026-10-22T21:25:00
+LD-375,R5,Priya Nair,,"account owner was unavailable; territory match, round-robin share",2026-10-22T21:32:00
+LD-376,R16,Vikram Sethi,,"territory match, round-robin share",2026-10-23T00:17:00
+LD-377,R27,Isabel Costa,,"territory match, round-robin share",2026-10-23T02:25:00
+LD-378,R34,Diego Reyes,,"territory match, round-robin share",2026-10-23T03:02:00
+LD-379,R39,Anika Reddy,,"territory match, round-robin share",2026-10-23T03:41:00
+LD-380,R21,Grace Sullivan,,"territory match, round-robin share",2026-10-23T03:57:00
+LD-381,R40,Victor Santos,,"territory match, round-robin share",2026-10-23T08:11:00
+LD-382,R30,Lars Berg,,"territory match, round-robin share",2026-10-23T11:15:00
+LD-383,R14,Omar Haddad,,"territory match, round-robin share",2026-10-23T12:56:00
+LD-384,R37,Leila Khalil,,"territory match, round-robin share",2026-10-23T13:58:00
+LD-385,R25,Fiona Grant,,"territory match, round-robin share",2026-10-23T14:01:00
+LD-386,R1,Alex Rivera,,named account match: seasidebakery.example -> Alex Rivera,2026-10-23T14:01:00
+LD-405,R12,Kenji Watanabe,,"territory match, round-robin share",2026-10-23T14:25:00
+LD-406,R7,Ananya Iyer,,"territory match, round-robin share",2026-10-23T14:54:00
+LD-407,R20,Arjun Kapoor,,"territory match, round-robin share",2026-10-23T14:55:00
+LD-408,R20,Arjun Kapoor,,"territory match, round-robin share",2026-10-23T15:32:00
+LD-409,R10,Rahul Menon,,"territory match, round-robin share",2026-10-23T15:38:00
+LD-410,R18,Tunde Adeyemi,,"territory match, round-robin share",2026-10-23T15:54:00
+LD-411,R30,Lars Berg,,"territory match, round-robin share",2026-10-23T16:13:00
+LD-412,R35,Ingrid Larsen,,"account owner was unavailable; territory match, round-robin share",2026-10-23T16:24:00
+LD-413,R18,Tunde Adeyemi,,"territory match, round-robin share",2026-10-23T16:27:00
+LD-414,R11,Hannah Feld,,"territory match, round-robin share",2026-10-23T17:01:00
+LD-415,R24,Nikhil Desai,,"territory match, round-robin share",2026-10-23T17:06:00
+LD-416,R1,Alex Rivera,,named account match: cornerstonefoods.example -> Alex Rivera,2026-10-23T17:19:00
+LD-417,R30,Lars Berg,,"territory match, round-robin share",2026-10-23T18:26:00
+LD-418,R5,Priya Nair,,"territory match, round-robin share",2026-10-23T18:38:00
+LD-419,R41,Chloe Bennett,,"territory match, round-robin share",2026-10-23T19:11:00
+LD-420,R10,Rahul Menon,,"account owner was unavailable; territory match, round-robin share",2026-10-23T19:20:00
+LD-421,R27,Isabel Costa,,"territory match, round-robin share",2026-10-23T20:03:00
+LD-422,R10,Rahul Menon,,"territory match, round-robin share",2026-10-23T20:24:00
+LD-423,R24,Nikhil Desai,,"territory match, round-robin share",2026-10-23T20:32:00
+LD-424,R5,Priya Nair,,named account match: fairhavenbakery.example -> Priya Nair,2026-10-23T20:51:00
+LD-425,R5,Priya Nair,,"territory match, round-robin share",2026-10-23T21:01:00
+LD-426,R20,Arjun Kapoor,,"territory match, round-robin share",2026-10-23T21:05:00
+LD-427,R12,Kenji Watanabe,,named account match: northgatedental.example -> Kenji Watanabe,2026-10-23T21:14:00
+LD-428,R42,Samir Farouk,,"territory match, round-robin share",2026-10-23T21:54:00
+LD-429,R14,Omar Haddad,,"territory match, round-robin share",2026-10-23T22:38:00
+LD-430,R19,Elena Novak,,named account match: granitetech.example -> Elena Novak,2026-10-23T23:38:00
+LD-431,R30,Lars Berg,,"territory match, round-robin share",2026-10-23T23:39:00
+LD-432,R7,Ananya Iyer,,"territory match, round-robin share",2026-10-23T23:49:00
+LD-433,R4,Taylor Brooks,,"territory match, round-robin share",2026-10-24T00:00:00
+LD-434,R32,Andre Coleman,,named account match: unionlaw.example -> Andre Coleman,2026-10-24T00:58:00
+LD-435,R5,Priya Nair,,"territory match, round-robin share",2026-10-24T01:39:00
+LD-436,R37,Leila Khalil,,"territory match, round-robin share",2026-10-24T01:40:00
+LD-437,R20,Arjun Kapoor,,"territory match, round-robin share",2026-10-24T02:00:00
+LD-438,R20,Arjun Kapoor,,"territory match, round-robin share",2026-10-24T02:06:00
+LD-439,R42,Samir Farouk,,"territory match, round-robin share",2026-10-24T03:11:00
+LD-440,R29,Tara Banerjee,,"territory match, round-robin share",2026-10-24T11:10:00
+LD-441,R10,Rahul Menon,,"territory match, round-robin share",2026-10-24T13:45:00
+LD-442,R10,Rahul Menon,,"territory match, round-robin share",2026-10-24T14:00:00
+LD-443,R13,Leticia Gomes,,"territory match, round-robin share",2026-10-24T14:13:00
+LD-444,R39,Anika Reddy,,"territory match, round-robin share",2026-10-24T15:25:00
+LD-445,R21,Grace Sullivan,,"territory match, round-robin share",2026-10-24T15:39:00
+LD-446,R1,Alex Rivera,,named account match: unionbakery.example -> Alex Rivera,2026-10-24T16:24:00
+LD-447,R42,Samir Farouk,,"territory match, round-robin share",2026-10-24T17:18:00
+LD-448,R30,Lars Berg,,"territory match, round-robin share",2026-10-24T18:48:00
+LD-449,R18,Tunde Adeyemi,,"territory match, round-robin share",2026-10-24T21:43:00
+LD-450,R20,Arjun Kapoor,,"territory match, round-robin share",2026-10-25T00:32:00
+LD-451,R5,Priya Nair,,"territory match, round-robin share",2026-10-25T06:02:00
+LD-452,R30,Lars Berg,,"territory match, round-robin share",2026-10-25T07:38:00
+LD-453,R30,Lars Berg,,"territory match, round-robin share",2026-10-25T10:11:00
+LD-454,R37,Leila Khalil,,"territory match, round-robin share",2026-10-25T13:10:00
+LD-455,R33,Yuki Sato,,"territory match, round-robin share",2026-10-25T13:22:00
+LD-456,R10,Rahul Menon,,"territory match, round-robin share",2026-10-25T17:22:00
+LD-457,R10,Rahul Menon,,"territory match, round-robin share",2026-10-25T18:32:00
+LD-458,R5,Priya Nair,,"territory match, round-robin share",2026-10-25T19:35:00
+LD-459,R7,Ananya Iyer,,"territory match, round-robin share",2026-10-25T19:40:00
+LD-460,R26,Hassan Rahman,,named account match: northgatedesign.example -> Hassan Rahman,2026-10-25T23:50:00
+LD-461,R39,Anika Reddy,,"territory match, round-robin share",2026-10-26T03:28:00
+LD-462,R29,Tara Banerjee,,"account owner was unavailable; territory match, round-robin share",2026-10-26T04:33:00
+LD-463,R10,Rahul Menon,,"territory match, round-robin share",2026-10-26T07:53:00
+LD-464,R10,Rahul Menon,,"territory match, round-robin share",2026-10-26T08:32:00
+LD-465,R10,Rahul Menon,,"territory match, round-robin share",2026-10-26T08:42:00
+LD-466,R9,Sofia Marchetti,,"territory match, round-robin share",2026-10-26T09:18:00
+LD-467,R25,Fiona Grant,,"territory match, round-robin share",2026-10-26T11:58:00
+LD-468,R10,Rahul Menon,,"territory match, round-robin share",2026-10-26T13:16:00
+LD-469,R35,Ingrid Larsen,,named account match: unionprinting.example -> Ingrid Larsen,2026-10-26T13:56:00
+LD-470,R37,Leila Khalil,,"territory match, round-robin share",2026-10-26T14:00:00
+LD-471,R20,Arjun Kapoor,,"territory match, round-robin share",2026-10-26T14:23:00
+LD-472,R44,Javier Ortiz,,"territory match, round-robin share",2026-10-26T14:32:00
+LD-473,R18,Tunde Adeyemi,,"territory match, round-robin share",2026-10-26T14:34:00
+LD-474,R10,Rahul Menon,,"territory match, round-robin share",2026-10-26T14:47:00
+LD-475,R44,Javier Ortiz,,"territory match, round-robin share",2026-10-26T14:55:00
+LD-476,R39,Anika Reddy,,"territory match, round-robin share",2026-10-26T14:57:00
+LD-477,R13,Leticia Gomes,,"territory match, round-robin share",2026-10-26T15:37:00
+LD-478,R5,Priya Nair,,"territory match, round-robin share",2026-10-26T15:49:00
+LD-479,R10,Rahul Menon,,"territory match, round-robin share",2026-10-26T15:50:00
+LD-480,R1,Alex Rivera,,"territory match, round-robin share",2026-10-26T16:31:00
+LD-481,R39,Anika Reddy,,"territory match, round-robin share",2026-10-26T16:44:00
+LD-482,R33,Yuki Sato,,"territory match, round-robin share",2026-10-26T17:01:00
+LD-483,R21,Grace Sullivan,,"territory match, round-robin share",2026-10-26T17:20:00
+LD-484,R23,Rosa Morales,,"territory match, round-robin share",2026-10-26T17:28:00
+LD-485,R34,Diego Reyes,,"territory match, round-robin share",2026-10-26T17:35:00
+LD-486,R25,Fiona Grant,,"territory match, round-robin share",2026-10-26T18:20:00
+LD-487,R5,Priya Nair,,"territory match, round-robin share",2026-10-26T18:39:00
+LD-488,R5,Priya Nair,,"territory match, round-robin share",2026-10-26T19:01:00
+LD-489,R32,Andre Coleman,,named account match: northgatelaw.example -> Andre Coleman,2026-10-26T19:26:00
+LD-490,R33,Yuki Sato,,"territory match, round-robin share",2026-10-26T19:39:00
+LD-491,R30,Lars Berg,,"territory match, round-robin share",2026-10-26T19:55:00
+LD-492,R10,Rahul Menon,,"territory match, round-robin share",2026-10-26T19:55:00
+LD-493,R20,Arjun Kapoor,,"territory match, round-robin share",2026-10-26T20:15:00
+LD-494,R35,Ingrid Larsen,,"territory match, round-robin share",2026-10-26T20:50:00
+LD-495,R30,Lars Berg,,"territory match, round-robin share",2026-10-26T20:56:00
+LD-496,R13,Leticia Gomes,,"territory match, round-robin share",2026-10-26T21:02:00
+LD-497,R20,Arjun Kapoor,,"territory match, round-robin share",2026-10-26T21:36:00
+LD-498,R32,Andre Coleman,,"territory match, round-robin share",2026-10-26T21:53:00
+LD-499,R24,Nikhil Desai,,"territory match, round-robin share",2026-10-26T23:05:00
+LD-500,R13,Leticia Gomes,,named account match: goldleafautobody.example -> Leticia Gomes,2026-10-27T01:04:00
+LD-501,R42,Samir Farouk,,named account match: pinecrestpharmacy.example -> Samir Farouk,2026-10-27T01:16:00
+LD-502,R5,Priya Nair,,"territory match, round-robin share",2026-10-27T01:36:00
+LD-503,R34,Diego Reyes,,"account owner was unavailable; territory match, round-robin share",2026-10-27T02:07:00
+LD-504,R29,Tara Banerjee,,"territory match, round-robin share",2026-10-27T03:23:00
+LD-505,R34,Diego Reyes,,"territory match, round-robin share",2026-10-27T04:42:00
+LD-506,R25,Fiona Grant,,"territory match, round-robin share",2026-10-27T05:42:00
+LD-507,R28,Kofi Mensah,,named account match: hillcrestdesign.example -> Kofi Mensah,2026-10-27T06:30:00
+LD-508,R25,Fiona Grant,,"territory match, round-robin share",2026-10-27T06:32:00
+LD-509,R14,Omar Haddad,,"territory match, round-robin share",2026-10-27T08:10:00
+LD-510,R27,Isabel Costa,,"territory match, round-robin share",2026-10-27T10:04:00
+LD-511,R28,Kofi Mensah,,"territory match, round-robin share",2026-10-27T10:32:00
+LD-512,R29,Tara Banerjee,,"territory match, round-robin share",2026-10-27T13:15:00
+LD-513,R21,Grace Sullivan,,"territory match, round-robin share",2026-10-27T14:25:00
+LD-514,R14,Omar Haddad,,"territory match, round-robin share",2026-10-27T14:40:00
+LD-515,R16,Vikram Sethi,,named account match: oaklinedesign.example -> Vikram Sethi,2026-10-27T14:44:00
+LD-516,R7,Ananya Iyer,,"territory match, round-robin share",2026-10-27T14:51:00
+LD-517,R20,Arjun Kapoor,,"territory match, round-robin share",2026-10-27T15:20:00
+LD-518,R7,Ananya Iyer,,"territory match, round-robin share",2026-10-27T15:37:00
+LD-519,R5,Priya Nair,,"territory match, round-robin share",2026-10-27T16:30:00
+LD-520,R24,Nikhil Desai,,named account match: oaklinemarine.example -> Nikhil Desai,2026-10-27T16:40:00
+LD-521,R32,Andre Coleman,,"territory match, round-robin share",2026-10-27T16:48:00
+LD-522,R11,Hannah Feld,,"territory match, round-robin share",2026-10-27T17:15:00
+LD-523,R9,Sofia Marchetti,,"territory match, round-robin share",2026-10-27T17:21:00
+LD-524,R25,Fiona Grant,,"territory match, round-robin share",2026-10-27T18:04:00
+LD-525,R20,Arjun Kapoor,,"territory match, round-robin share",2026-10-27T18:10:00
+LD-526,R11,Hannah Feld,,"territory match, round-robin share",2026-10-27T18:55:00
+LD-527,R18,Tunde Adeyemi,,"territory match, round-robin share",2026-10-27T19:30:00
+LD-528,R21,Grace Sullivan,,"territory match, round-robin share",2026-10-27T19:55:00
+LD-529,R30,Lars Berg,,"territory match, round-robin share",2026-10-27T20:14:00
+LD-530,R44,Javier Ortiz,,"territory match, round-robin share",2026-10-27T20:40:00
+LD-531,R10,Rahul Menon,,"account owner was unavailable; territory match, round-robin share",2026-10-27T20:44:00
+LD-532,R20,Arjun Kapoor,,"territory match, round-robin share",2026-10-27T20:47:00
+LD-533,R5,Priya Nair,,"territory match, round-robin share",2026-10-27T21:09:00
+LD-534,R5,Priya Nair,,"territory match, round-robin share",2026-10-27T21:16:00
+LD-535,R25,Fiona Grant,,"territory match, round-robin share",2026-10-27T21:47:00
+LD-536,R11,Hannah Feld,,named account match: riversidelogistics.example -> Hannah Feld,2026-10-27T23:19:00
+LD-537,R37,Leila Khalil,,"territory match, round-robin share",2026-10-27T23:35:00
+LD-538,R24,Nikhil Desai,,named account match: oaklinemarine.example -> Nikhil Desai,2026-10-28T00:09:00
+LD-539,,,sales_manager_unassigned,out of territory,2026-10-28T00:15:00
+LD-540,R10,Rahul Menon,,"territory match, round-robin share",2026-10-28T00:31:00
+LD-541,R10,Rahul Menon,,"territory match, round-robin share",2026-10-28T01:03:00
+LD-542,R44,Javier Ortiz,,"territory match, round-robin share",2026-10-28T01:07:00
+LD-543,R24,Nikhil Desai,,"territory match, round-robin share",2026-10-28T01:45:00
+LD-544,,,sales_manager_unassigned,out of territory,2026-10-28T03:22:00
+LD-545,R10,Rahul Menon,,"territory match, round-robin share",2026-10-28T03:42:00
+LD-546,R37,Leila Khalil,,"territory match, round-robin share",2026-10-28T03:44:00
+LD-547,R28,Kofi Mensah,,"territory match, round-robin share",2026-10-28T04:53:00
+LD-548,R40,Victor Santos,,"territory match, round-robin share",2026-10-28T05:49:00
+LD-549,R37,Leila Khalil,,"territory match, round-robin share",2026-10-28T06:55:00
+LD-550,R5,Priya Nair,,"territory match, round-robin share",2026-10-28T06:59:00
+LD-551,R5,Priya Nair,,"territory match, round-robin share",2026-10-28T13:00:00
+LD-552,R35,Ingrid Larsen,,"territory match, round-robin share",2026-10-28T13:33:00
+LD-553,R21,Grace Sullivan,,"territory match, round-robin share",2026-10-28T14:42:00
+LD-554,R24,Nikhil Desai,,"territory match, round-robin share",2026-10-28T14:55:00
+LD-555,R32,Andre Coleman,,"territory match, round-robin share",2026-10-28T15:02:00
+LD-556,R5,Priya Nair,,"territory match, round-robin share",2026-10-28T15:06:00
+LD-557,R10,Rahul Menon,,"territory match, round-robin share",2026-10-28T15:18:00
+LD-558,R10,Rahul Menon,,"territory match, round-robin share",2026-10-28T15:24:00
+LD-559,R10,Rahul Menon,,"territory match, round-robin share",2026-10-28T16:42:00
+LD-560,R19,Elena Novak,,named account match: granitetech.example -> Elena Novak,2026-10-28T16:50:00
+LD-561,R43,Olivia Price,,"territory match, round-robin share",2026-10-28T17:38:00
+LD-562,R37,Leila Khalil,,"territory match, round-robin share",2026-10-28T17:47:00
+LD-563,R21,Grace Sullivan,,"territory match, round-robin share",2026-10-28T18:37:00
+LD-564,R34,Diego Reyes,,"territory match, round-robin share",2026-10-28T18:44:00
+LD-565,R34,Diego Reyes,,named account match: cedarviewbuilders.example -> Diego Reyes,2026-10-28T18:52:00
+LD-566,R20,Arjun Kapoor,,"territory match, round-robin share",2026-10-28T19:21:00
+LD-567,R35,Ingrid Larsen,,"territory match, round-robin share",2026-10-28T19:21:00
+LD-568,R11,Hannah Feld,,"territory match, round-robin share",2026-10-28T19:45:00
+LD-569,R27,Isabel Costa,,"territory match, round-robin share",2026-10-28T19:49:00
+LD-570,R10,Rahul Menon,,"territory match, round-robin share",2026-10-28T20:26:00
+LD-571,R36,Sean Murphy,,named account match: uniondesign.example -> Sean Murphy,2026-10-28T20:54:00
+LD-572,R10,Rahul Menon,,named account match: westbrookelectric.example -> Rahul Menon,2026-10-28T21:05:00
+LD-573,R34,Diego Reyes,,named account match: cedarviewbuilders.example -> Diego Reyes,2026-10-28T21:13:00
+LD-574,R33,Yuki Sato,,"territory match, round-robin share",2026-10-28T21:14:00
+LD-575,R20,Arjun Kapoor,,"territory match, round-robin share",2026-10-28T21:39:00
+LD-576,R5,Priya Nair,,"territory match, round-robin share",2026-10-28T21:59:00
+LD-577,R30,Lars Berg,,"territory match, round-robin share",2026-10-28T23:05:00
+LD-578,R28,Kofi Mensah,,"territory match, round-robin share",2026-10-28T23:29:00
+LD-579,R24,Nikhil Desai,,"territory match, round-robin share",2026-10-28T23:35:00
+LD-580,R33,Yuki Sato,,"territory match, round-robin share",2026-10-29T00:32:00
+LD-581,R39,Anika Reddy,,"territory match, round-robin share",2026-10-29T00:34:00
+LD-582,R10,Rahul Menon,,"territory match, round-robin share",2026-10-29T00:54:00
+LD-583,R36,Sean Murphy,,"territory match, round-robin share",2026-10-29T01:36:00
+LD-584,R42,Samir Farouk,,"territory match, round-robin share",2026-10-29T02:25:00
+LD-585,R19,Elena Novak,,"territory match, round-robin share",2026-10-29T04:07:00
+LD-586,R24,Nikhil Desai,,"territory match, round-robin share",2026-10-29T05:25:00
+LD-587,R5,Priya Nair,,"territory match, round-robin share",2026-10-29T06:25:00
+LD-588,R35,Ingrid Larsen,,"territory match, round-robin share",2026-10-29T08:40:00
+LD-589,R14,Omar Haddad,,"territory match, round-robin share",2026-10-29T11:06:00
+LD-590,R13,Leticia Gomes,,"territory match, round-robin share",2026-10-29T13:12:00
+LD-591,R11,Hannah Feld,,"territory match, round-robin share",2026-10-29T13:26:00
+LD-592,R33,Yuki Sato,,"territory match, round-robin share",2026-10-29T13:37:00
+LD-593,R9,Sofia Marchetti,,"territory match, round-robin share",2026-10-29T13:40:00
+LD-594,R21,Grace Sullivan,,"territory match, round-robin share",2026-10-29T13:56:00
+LD-595,R30,Lars Berg,,"territory match, round-robin share",2026-10-29T13:56:00
+LD-596,R6,Marcus Webb,,"territory match, round-robin share",2026-10-29T14:22:00
+LD-597,R20,Arjun Kapoor,,"territory match, round-robin share",2026-10-29T14:33:00
+LD-598,R5,Priya Nair,,"territory match, round-robin share",2026-10-29T15:03:00
+LD-599,R19,Elena Novak,,"territory match, round-robin share",2026-10-29T15:39:00
+LD-600,R36,Sean Murphy,,"territory match, round-robin share",2026-10-29T15:41:00
+LD-601,R21,Grace Sullivan,,"territory match, round-robin share",2026-10-29T15:51:00
+LD-602,R44,Javier Ortiz,,"territory match, round-robin share",2026-10-29T15:58:00
+LD-603,R2,Jordan Blake,,"territory match, round-robin share",2026-10-29T16:06:00
+LD-604,R5,Priya Nair,,"territory match, round-robin share",2026-10-29T16:14:00
+LD-605,R7,Ananya Iyer,,"territory match, round-robin share",2026-10-29T16:24:00
+LD-606,R40,Victor Santos,,"territory match, round-robin share",2026-10-29T16:37:00
+LD-607,R13,Leticia Gomes,,"territory match, round-robin share",2026-10-29T16:40:00
+LD-608,R28,Kofi Mensah,,"territory match, round-robin share",2026-10-29T16:50:00
+LD-609,R30,Lars Berg,,"territory match, round-robin share",2026-10-29T16:55:00
+LD-610,R41,Chloe Bennett,,"territory match, round-robin share",2026-10-29T17:00:00
+LD-611,R26,Hassan Rahman,,"territory match, round-robin share",2026-10-29T17:47:00
+LD-612,R7,Ananya Iyer,,"territory match, round-robin share",2026-10-29T18:14:00
+LD-613,R6,Marcus Webb,,"territory match, round-robin share",2026-10-29T18:28:00
+LD-614,R9,Sofia Marchetti,,"territory match, round-robin share",2026-10-29T18:34:00
+LD-615,R43,Olivia Price,,"territory match, round-robin share",2026-10-29T18:38:00
+LD-616,R20,Arjun Kapoor,,"territory match, round-robin share",2026-10-29T19:04:00
+LD-617,R7,Ananya Iyer,,"territory match, round-robin share",2026-10-29T19:24:00
+LD-618,R25,Fiona Grant,,"territory match, round-robin share",2026-10-29T19:38:00
+LD-619,R20,Arjun Kapoor,,"territory match, round-robin share",2026-10-29T20:24:00
+LD-620,R10,Rahul Menon,,"territory match, round-robin share",2026-10-29T21:23:00
+LD-621,R30,Lars Berg,,"territory match, round-robin share",2026-10-29T22:03:00
+LD-622,R10,Rahul Menon,,"territory match, round-robin share",2026-10-29T23:30:00
+LD-623,R21,Grace Sullivan,,"territory match, round-robin share",2026-10-30T03:23:00
+LD-624,R33,Yuki Sato,,"territory match, round-robin share",2026-10-30T03:41:00
+LD-625,R25,Fiona Grant,,"territory match, round-robin share",2026-10-30T04:23:00
+LD-626,R4,Taylor Brooks,,"territory match, round-robin share",2026-10-30T05:02:00
+LD-627,R13,Leticia Gomes,,"territory match, round-robin share",2026-10-30T09:07:00
+LD-628,R20,Arjun Kapoor,,"territory match, round-robin share",2026-10-30T13:24:00
+LD-629,R10,Rahul Menon,,"territory match, round-robin share",2026-10-30T13:29:00
+LD-630,R10,Rahul Menon,,"territory match, round-robin share",2026-10-30T13:58:00
+LD-631,R16,Vikram Sethi,,"territory match, round-robin share",2026-10-30T14:27:00
+LD-632,R18,Tunde Adeyemi,,"territory match, round-robin share",2026-10-30T14:32:00
+LD-633,R21,Grace Sullivan,,"territory match, round-robin share",2026-10-30T15:00:00
+LD-634,R21,Grace Sullivan,,"territory match, round-robin share",2026-10-30T15:27:00
+LD-635,R42,Samir Farouk,,"territory match, round-robin share",2026-10-30T15:29:00
+LD-636,R30,Lars Berg,,"territory match, round-robin share",2026-10-30T15:38:00
+LD-637,R19,Elena Novak,,"territory match, round-robin share",2026-10-30T15:46:00
+LD-638,R20,Arjun Kapoor,,"territory match, round-robin share",2026-10-30T16:19:00
+LD-639,R36,Sean Murphy,,"territory match, round-robin share",2026-10-30T16:35:00
+LD-640,R39,Anika Reddy,,"territory match, round-robin share",2026-10-30T16:55:00
+LD-641,R11,Hannah Feld,,"territory match, round-robin share",2026-10-30T16:58:00
+LD-642,R33,Yuki Sato,,"territory match, round-robin share",2026-10-30T17:20:00
+LD-643,R25,Fiona Grant,,"territory match, round-robin share",2026-10-30T17:25:00
+LD-644,R30,Lars Berg,,"territory match, round-robin share",2026-10-30T17:27:00
+LD-645,R37,Leila Khalil,,"territory match, round-robin share",2026-10-30T18:05:00
+LD-646,R25,Fiona Grant,,"territory match, round-robin share",2026-10-30T18:38:00
+LD-647,R44,Javier Ortiz,,"territory match, round-robin share",2026-10-30T19:18:00
+LD-648,R29,Tara Banerjee,,"territory match, round-robin share",2026-10-30T19:55:00
+LD-649,R21,Grace Sullivan,,named account match: goldleafmotors.example -> Grace Sullivan,2026-10-30T20:55:00
+LD-650,R14,Omar Haddad,,named account match: lakeshoremotors.example -> Omar Haddad,2026-10-30T21:12:00
+LD-651,R29,Tara Banerjee,,"territory match, round-robin share",2026-10-30T21:21:00
+LD-652,R40,Victor Santos,,"territory match, round-robin share",2026-10-30T21:24:00
+LD-653,R7,Ananya Iyer,,"territory match, round-robin share",2026-10-30T21:25:00
+LD-654,R21,Grace Sullivan,,"territory match, round-robin share",2026-10-30T21:35:00
+LD-655,R24,Nikhil Desai,,"territory match, round-robin share",2026-10-30T21:36:00
+LD-656,R13,Leticia Gomes,,"territory match, round-robin share",2026-10-30T21:38:00
+LD-657,R7,Ananya Iyer,,"territory match, round-robin share",2026-10-30T21:58:00
+LD-658,R34,Diego Reyes,,named account match: northgatetech.example -> Diego Reyes,2026-10-31T00:07:00
+LD-659,R33,Yuki Sato,,"territory match, round-robin share",2026-10-31T00:07:00
+LD-660,R33,Yuki Sato,,"territory match, round-robin share",2026-10-31T00:09:00
+LD-661,R25,Fiona Grant,,"territory match, round-robin share",2026-10-31T00:15:00
+LD-662,R5,Priya Nair,,"territory match, round-robin share",2026-10-31T00:42:00
+LD-663,R35,Ingrid Larsen,,"territory match, round-robin share",2026-10-31T01:01:00
+LD-664,R5,Priya Nair,,"territory match, round-robin share",2026-10-31T01:33:00
+LD-665,R20,Arjun Kapoor,,"territory match, round-robin share",2026-10-31T03:02:00
+LD-666,R10,Rahul Menon,,"territory match, round-robin share",2026-10-31T03:57:00
+LD-667,R20,Arjun Kapoor,,"territory match, round-robin share",2026-10-31T05:11:00
+LD-668,R13,Leticia Gomes,,"territory match, round-robin share",2026-10-31T10:53:00
+LD-669,R42,Samir Farouk,,"territory match, round-robin share",2026-10-31T13:48:00
+LD-670,R39,Anika Reddy,,"territory match, round-robin share",2026-10-31T15:31:00
+LD-671,R30,Lars Berg,,"territory match, round-robin share",2026-10-31T16:09:00
+LD-672,R42,Samir Farouk,,named account match: goldleafelectric.example -> Samir Farouk,2026-10-31T16:18:00
+LD-673,R10,Rahul Menon,,"territory match, round-robin share",2026-10-31T17:16:00
+LD-674,R29,Tara Banerjee,,"account owner was unavailable; territory match, round-robin share",2026-10-31T20:19:00
+LD-675,R40,Victor Santos,,"territory match, round-robin share",2026-10-31T21:58:00
+LD-676,R39,Anika Reddy,,"territory match, round-robin share",2026-10-31T23:25:00
+LD-677,R35,Ingrid Larsen,,"territory match, round-robin share",2026-11-01T00:06:00
+LD-678,R29,Tara Banerjee,,"territory match, round-robin share",2026-11-01T07:57:00
+LD-679,R10,Rahul Menon,,"territory match, round-robin share",2026-11-01T13:43:00
+LD-680,R24,Nikhil Desai,,named account match: oaklinemarine.example -> Nikhil Desai,2026-11-01T15:00:00
+LD-681,R5,Priya Nair,,"territory match, round-robin share",2026-11-01T16:23:00
+LD-682,R11,Hannah Feld,,"territory match, round-robin share",2026-11-01T16:56:00
+LD-683,R5,Priya Nair,,"territory match, round-robin share",2026-11-01T20:51:00
+LD-684,R20,Arjun Kapoor,,"territory match, round-robin share",2026-11-02T10:22:00
+LD-685,R12,Kenji Watanabe,,"territory match, round-robin share",2026-11-02T13:30:00
+LD-686,R21,Grace Sullivan,,"territory match, round-robin share",2026-11-02T13:41:00
+LD-687,R32,Andre Coleman,,"territory match, round-robin share",2026-11-02T13:54:00
+LD-688,R26,Hassan Rahman,,"territory match, round-robin share",2026-11-02T13:58:00
+LD-689,R18,Tunde Adeyemi,,"territory match, round-robin share",2026-11-02T14:15:00
+LD-690,R5,Priya Nair,,"territory match, round-robin share",2026-11-02T14:30:00
+LD-691,R10,Rahul Menon,,"territory match, round-robin share",2026-11-02T14:53:00
+LD-692,R21,Grace Sullivan,,"territory match, round-robin share",2026-11-02T15:03:00
+LD-693,R44,Javier Ortiz,,"territory match, round-robin share",2026-11-02T15:31:00
+LD-694,R1,Alex Rivera,,named account match: silverpinelaw.example -> Alex Rivera,2026-11-02T15:54:00
+LD-695,R10,Rahul Menon,,"territory match, round-robin share",2026-11-02T16:20:00
+LD-696,R4,Taylor Brooks,,named account match: brightpathclinic.example -> Taylor Brooks,2026-11-02T16:20:00
+LD-697,R11,Hannah Feld,,"territory match, round-robin share",2026-11-02T16:22:00
+LD-698,R6,Marcus Webb,,"territory match, round-robin share",2026-11-02T16:49:00
+LD-699,R18,Tunde Adeyemi,,"territory match, round-robin share",2026-11-02T16:58:00
+LD-700,R37,Leila Khalil,,"territory match, round-robin share",2026-11-02T17:19:00
+LD-701,R35,Ingrid Larsen,,"territory match, round-robin share",2026-11-02T17:25:00
+LD-702,R18,Tunde Adeyemi,,"territory match, round-robin share",2026-11-02T17:38:00
+LD-703,R6,Marcus Webb,,"territory match, round-robin share",2026-11-02T17:47:00
+LD-704,R28,Kofi Mensah,,"territory match, round-robin share",2026-11-02T18:14:00
+LD-705,R6,Marcus Webb,,"territory match, round-robin share",2026-11-02T18:28:00
+LD-706,R30,Lars Berg,,"territory match, round-robin share",2026-11-02T18:54:00
+LD-707,R24,Nikhil Desai,,"territory match, round-robin share",2026-11-02T19:13:00
+LD-708,R35,Ingrid Larsen,,"territory match, round-robin share",2026-11-02T19:41:00
+LD-709,R14,Omar Haddad,,"territory match, round-robin share",2026-11-02T20:09:00
+LD-710,R14,Omar Haddad,,named account match: northgateelectric.example -> Omar Haddad,2026-11-02T20:42:00
+LD-711,R34,Diego Reyes,,"territory match, round-robin share",2026-11-02T21:07:00
+LD-712,R7,Ananya Iyer,,"territory match, round-robin share",2026-11-02T21:36:00
+LD-713,R25,Fiona Grant,,"territory match, round-robin share",2026-11-02T23:17:00
+LD-714,R37,Leila Khalil,,"territory match, round-robin share",2026-11-02T23:21:00
+LD-715,R18,Tunde Adeyemi,,"territory match, round-robin share",2026-11-03T00:24:00
+LD-716,R34,Diego Reyes,,"territory match, round-robin share",2026-11-03T00:55:00
+LD-717,R10,Rahul Menon,,"territory match, round-robin share",2026-11-03T01:47:00
+LD-718,R18,Tunde Adeyemi,,"territory match, round-robin share",2026-11-03T02:10:00
+LD-719,R18,Tunde Adeyemi,,"territory match, round-robin share",2026-11-03T02:48:00
+LD-720,R10,Rahul Menon,,"territory match, round-robin share",2026-11-03T03:49:00
+LD-721,R19,Elena Novak,,"territory match, round-robin share",2026-11-03T04:17:00
+LD-722,R13,Leticia Gomes,,named account match: goldleafbakery.example -> Leticia Gomes,2026-11-03T05:38:00
+LD-723,R21,Grace Sullivan,,"territory match, round-robin share",2026-11-03T09:47:00
+LD-724,R6,Marcus Webb,,"territory match, round-robin share",2026-11-03T13:50:00
+LD-725,R5,Priya Nair,,"territory match, round-robin share",2026-11-03T13:58:00
+LD-726,R5,Priya Nair,,"territory match, round-robin share",2026-11-03T14:25:00
+LD-727,R32,Andre Coleman,,"territory match, round-robin share",2026-11-03T14:25:00
+LD-728,R35,Ingrid Larsen,,named account match: brightpathaccounting.example -> Ingrid Larsen,2026-11-03T14:28:00
+LD-729,R12,Kenji Watanabe,,named account match: bluewaterlandscaping.example -> Kenji Watanabe,2026-11-03T14:28:00
+LD-730,R10,Rahul Menon,,"territory match, round-robin share",2026-11-03T14:29:00
+LD-731,R36,Sean Murphy,,named account match: uniondesign.example -> Sean Murphy,2026-11-03T14:30:00
+LD-732,R10,Rahul Menon,,"territory match, round-robin share",2026-11-03T14:48:00
+LD-733,R5,Priya Nair,,"territory match, round-robin share",2026-11-03T15:01:00
+LD-734,R23,Rosa Morales,,named account match: northgateroofing.example -> Rosa Morales,2026-11-03T15:12:00
+LD-735,R20,Arjun Kapoor,,"territory match, round-robin share",2026-11-03T15:25:00
+LD-736,R32,Andre Coleman,,"territory match, round-robin share",2026-11-03T15:51:00
+LD-737,R5,Priya Nair,,"territory match, round-robin share",2026-11-03T16:01:00
+LD-738,R20,Arjun Kapoor,,"account owner was unavailable; territory match, round-robin share",2026-11-03T16:11:00
+LD-739,R35,Ingrid Larsen,,"territory match, round-robin share",2026-11-03T16:26:00
+LD-740,R42,Samir Farouk,,"territory match, round-robin share",2026-11-03T16:50:00
+LD-741,R21,Grace Sullivan,,"territory match, round-robin share",2026-11-03T17:51:00
+LD-742,R34,Diego Reyes,,"territory match, round-robin share",2026-11-03T18:07:00
+LD-743,R25,Fiona Grant,,"territory match, round-robin share",2026-11-03T18:21:00
+LD-744,R21,Grace Sullivan,,"territory match, round-robin share",2026-11-03T18:56:00
+LD-745,R14,Omar Haddad,,"territory match, round-robin share",2026-11-03T20:24:00
+LD-746,R33,Yuki Sato,,"territory match, round-robin share",2026-11-03T21:08:00
+LD-747,R34,Diego Reyes,,"territory match, round-robin share",2026-11-03T21:22:00
+LD-748,R5,Priya Nair,,"territory match, round-robin share",2026-11-03T21:35:00
+LD-749,R28,Kofi Mensah,,"territory match, round-robin share",2026-11-03T21:49:00
+LD-750,R28,Kofi Mensah,,"territory match, round-robin share",2026-11-03T21:58:00
+LD-751,R24,Nikhil Desai,,"territory match, round-robin share",2026-11-03T23:12:00
+LD-752,R5,Priya Nair,,"territory match, round-robin share",2026-11-03T23:15:00
+LD-753,R32,Andre Coleman,,named account match: summitcafe.example -> Andre Coleman,2026-11-03T23:37:00
+LD-754,R16,Vikram Sethi,,"territory match, round-robin share",2026-11-04T00:44:00
+LD-755,R5,Priya Nair,,"account owner was unavailable; territory match, round-robin share",2026-11-04T00:46:00
+LD-756,R5,Priya Nair,,"territory match, round-robin share",2026-11-04T00:53:00
+LD-757,R5,Priya Nair,,"territory match, round-robin share",2026-11-04T01:49:00
+LD-758,R11,Hannah Feld,,"territory match, round-robin share",2026-11-04T02:12:00
+LD-759,R10,Rahul Menon,,"territory match, round-robin share",2026-11-04T02:57:00
+LD-760,R25,Fiona Grant,,"territory match, round-robin share",2026-11-04T03:11:00
+LD-761,R14,Omar Haddad,,"territory match, round-robin share",2026-11-04T03:18:00
+LD-762,R21,Grace Sullivan,,"territory match, round-robin share",2026-11-04T03:52:00
+LD-763,R5,Priya Nair,,"territory match, round-robin share",2026-11-04T05:17:00
+LD-764,R25,Fiona Grant,,"territory match, round-robin share",2026-11-04T05:22:00
+LD-765,R26,Hassan Rahman,,named account match: northgatedesign.example -> Hassan Rahman,2026-11-04T05:24:00
+LD-766,R43,Olivia Price,,named account match: stonewalltech.example -> Olivia Price,2026-11-04T08:41:00
+LD-767,R25,Fiona Grant,,"territory match, round-robin share",2026-11-04T09:29:00
+LD-768,R33,Yuki Sato,,named account match: northgatestorage.example -> Yuki Sato,2026-11-04T10:03:00
+LD-769,R1,Alex Rivera,,"territory match, round-robin share",2026-11-04T13:24:00
+LD-770,R20,Arjun Kapoor,,"territory match, round-robin share",2026-11-04T13:29:00
+LD-771,R42,Samir Farouk,,"territory match, round-robin share",2026-11-04T14:10:00
+LD-772,R12,Kenji Watanabe,,"territory match, round-robin share",2026-11-04T14:37:00
+LD-773,R7,Ananya Iyer,,"territory match, round-robin share",2026-11-04T14:51:00
+LD-774,R7,Ananya Iyer,,"territory match, round-robin share",2026-11-04T14:54:00
+LD-775,R37,Leila Khalil,,"territory match, round-robin share",2026-11-04T15:00:00
+LD-776,R17,Megan Walsh,,"territory match, round-robin share",2026-11-04T15:19:00
+LD-777,R10,Rahul Menon,,"territory match, round-robin share",2026-11-04T16:02:00
+LD-778,R13,Leticia Gomes,,"territory match, round-robin share",2026-11-04T18:24:00
+LD-779,R20,Arjun Kapoor,,"territory match, round-robin share",2026-11-04T18:56:00
+LD-780,R5,Priya Nair,,"territory match, round-robin share",2026-11-04T19:01:00
+LD-781,R18,Tunde Adeyemi,,"territory match, round-robin share",2026-11-04T19:01:00
+LD-782,R5,Priya Nair,,"territory match, round-robin share",2026-11-04T19:39:00
+LD-783,R37,Leila Khalil,,"territory match, round-robin share",2026-11-04T19:51:00
+LD-784,R5,Priya Nair,,"territory match, round-robin share",2026-11-04T19:52:00
+LD-785,R19,Elena Novak,,named account match: granitetech.example -> Elena Novak,2026-11-04T20:05:00
+LD-786,R43,Olivia Price,,"territory match, round-robin share",2026-11-04T20:09:00
+LD-787,R37,Leila Khalil,,"territory match, round-robin share",2026-11-04T21:04:00
+LD-788,R37,Leila Khalil,,"territory match, round-robin share",2026-11-04T21:09:00
+LD-789,R28,Kofi Mensah,,"territory match, round-robin share",2026-11-04T21:19:00
+LD-790,R7,Ananya Iyer,,"territory match, round-robin share",2026-11-04T21:27:00
+LD-791,R20,Arjun Kapoor,,"territory match, round-robin share",2026-11-04T23:14:00
+LD-792,R6,Marcus Webb,,"territory match, round-robin share",2026-11-05T00:16:00
+LD-793,R37,Leila Khalil,,"territory match, round-robin share",2026-11-05T02:39:00
+LD-794,R13,Leticia Gomes,,"territory match, round-robin share",2026-11-05T02:50:00
+LD-795,R5,Priya Nair,,"territory match, round-robin share",2026-11-05T03:30:00
+LD-796,R16,Vikram Sethi,,"territory match, round-robin share",2026-11-05T04:02:00
+LD-797,R10,Rahul Menon,,"territory match, round-robin share",2026-11-05T04:38:00
+LD-798,R18,Tunde Adeyemi,,"territory match, round-robin share",2026-11-05T08:01:00
+LD-799,R18,Tunde Adeyemi,,"territory match, round-robin share",2026-11-05T09:08:00
+LD-800,R20,Arjun Kapoor,,"account owner was unavailable; territory match, round-robin share",2026-11-05T10:36:00
+LD-801,R43,Olivia Price,,"territory match, round-robin share",2026-11-05T11:36:00
+LD-802,R35,Ingrid Larsen,,"territory match, round-robin share",2026-11-05T11:58:00
+LD-803,R37,Leila Khalil,,"territory match, round-robin share",2026-11-05T13:48:00
+LD-804,R26,Hassan Rahman,,"territory match, round-robin share",2026-11-05T14:05:00
+LD-805,R20,Arjun Kapoor,,"territory match, round-robin share",2026-11-05T14:11:00
+LD-890,R40,Victor Santos,,"territory match, round-robin share",2026-11-05T14:14:00
+LD-888,R14,Omar Haddad,,"territory match, round-robin share",2026-11-05T14:28:00
+LD-806,R11,Hannah Feld,,"territory match, round-robin share",2026-11-05T14:30:00
+LD-807,R10,Rahul Menon,,"territory match, round-robin share",2026-11-05T14:37:00
+LD-897,R14,Omar Haddad,,"territory match, round-robin share",2026-11-05T14:44:00
+LD-891,R44,Javier Ortiz,,"territory match, round-robin share",2026-11-05T14:48:00
+LD-808,R17,Megan Walsh,,"territory match, round-robin share",2026-11-05T14:49:00
+LD-809,R10,Rahul Menon,,"territory match, round-robin share",2026-11-05T15:09:00
+LD-889,R24,Nikhil Desai,,"territory match, round-robin share",2026-11-05T15:12:00
+LD-810,R41,Chloe Bennett,,"territory match, round-robin share",2026-11-05T15:23:00
+LD-811,R10,Rahul Menon,,"territory match, round-robin share",2026-11-05T15:42:00
+LD-812,R4,Taylor Brooks,,"territory match, round-robin share",2026-11-05T16:09:00
+LD-877,R44,Javier Ortiz,,"territory match, round-robin share",2026-11-05T16:10:00
+LD-813,R44,Javier Ortiz,,"territory match, round-robin share",2026-11-05T16:15:00
+LD-814,R20,Arjun Kapoor,,"territory match, round-robin share",2026-11-05T16:21:00
+LD-884,R44,Javier Ortiz,,"territory match, round-robin share",2026-11-05T16:35:00
+LD-815,R37,Leila Khalil,,named account match: harborlaw.example -> Leila Khalil,2026-11-05T16:59:00
+LD-886,R24,Nikhil Desai,,"territory match, round-robin share",2026-11-05T17:10:00
+LD-880,R14,Omar Haddad,,"territory match, round-robin share",2026-11-05T17:12:00
+LD-894,R34,Diego Reyes,,"territory match, round-robin share",2026-11-05T17:22:00
+LD-816,R34,Diego Reyes,,"territory match, round-robin share",2026-11-05T17:24:00
+LD-883,R44,Javier Ortiz,,"territory match, round-robin share",2026-11-05T18:02:00
+LD-898,R34,Diego Reyes,,"territory match, round-robin share",2026-11-05T18:06:00
+LD-817,R21,Grace Sullivan,,"territory match, round-robin share",2026-11-05T18:11:00
+LD-818,R23,Rosa Morales,,"territory match, round-robin share",2026-11-05T18:20:00
+LD-819,R10,Rahul Menon,,"territory match, round-robin share",2026-11-05T18:46:00
+LD-820,R18,Tunde Adeyemi,,"territory match, round-robin share",2026-11-05T19:08:00
+LD-879,R24,Nikhil Desai,,"territory match, round-robin share",2026-11-05T19:13:00
+LD-821,R21,Grace Sullivan,,"territory match, round-robin share",2026-11-05T19:17:00
+LD-878,R43,Olivia Price,,named account match: stonewallpharmacy.example -> Olivia Price,2026-11-05T19:26:00
+LD-822,R20,Arjun Kapoor,,"territory match, round-robin share",2026-11-05T19:41:00
+LD-887,R14,Omar Haddad,,"territory match, round-robin share",2026-11-05T19:49:00
+LD-881,R37,Leila Khalil,,"territory match, round-robin share",2026-11-05T19:58:00
+LD-901,R24,Nikhil Desai,,"territory match, round-robin share",2026-11-05T20:10:00
+LD-893,R34,Diego Reyes,,"territory match, round-robin share",2026-11-05T20:23:00
+LD-823,R7,Ananya Iyer,,"territory match, round-robin share",2026-11-05T20:31:00
+LD-824,R37,Leila Khalil,,"territory match, round-robin share",2026-11-05T20:45:00
+LD-825,R21,Grace Sullivan,,"territory match, round-robin share",2026-11-05T20:49:00
+LD-885,R28,Kofi Mensah,,named account match: stonewallplumbing.example -> Kofi Mensah,2026-11-05T20:49:00
+LD-895,R24,Nikhil Desai,,"territory match, round-robin share",2026-11-05T21:00:00
+LD-826,R30,Lars Berg,,"territory match, round-robin share",2026-11-05T21:28:00
+LD-899,R5,Priya Nair,,"territory match, round-robin share",2026-11-05T21:28:00
+LD-827,R30,Lars Berg,,"territory match, round-robin share",2026-11-05T21:31:00
+LD-896,R42,Samir Farouk,,named account match: goldleafelectric.example -> Samir Farouk,2026-11-05T21:35:00
+LD-828,R5,Priya Nair,,"territory match, round-robin share",2026-11-05T21:38:00
+LD-882,R6,Marcus Webb,,"territory match, round-robin share",2026-11-05T21:44:00
+LD-900,R44,Javier Ortiz,,"territory match, round-robin share",2026-11-05T21:54:00
+LD-892,R24,Nikhil Desai,,"territory match, round-robin share",2026-11-05T21:57:00
+LD-829,R33,Yuki Sato,,"territory match, round-robin share",2026-11-05T22:09:00
+LD-830,R23,Rosa Morales,,named account match: summitfitness.example -> Rosa Morales,2026-11-06T00:07:00
+LD-831,R26,Hassan Rahman,,"territory match, round-robin share",2026-11-06T00:58:00
+LD-832,R10,Rahul Menon,,"territory match, round-robin share",2026-11-06T01:03:00
+LD-833,R41,Chloe Bennett,,"territory match, round-robin share",2026-11-06T01:10:00
+LD-834,R10,Rahul Menon,,"territory match, round-robin share",2026-11-06T02:09:00
+LD-835,R16,Vikram Sethi,,"territory match, round-robin share",2026-11-06T02:31:00
+LD-836,R39,Anika Reddy,,"territory match, round-robin share",2026-11-06T03:00:00
+LD-837,R10,Rahul Menon,,"territory match, round-robin share",2026-11-06T05:38:00
+LD-838,R23,Rosa Morales,,"territory match, round-robin share",2026-11-06T09:49:00
+LD-839,R18,Tunde Adeyemi,,"territory match, round-robin share",2026-11-06T11:09:00
+LD-840,R30,Lars Berg,,named account match: westbrookprinting.example -> Lars Berg,2026-11-06T12:02:00
+LD-841,R5,Priya Nair,,"territory match, round-robin share",2026-11-06T13:13:00
+LD-842,R34,Diego Reyes,,"territory match, round-robin share",2026-11-06T13:26:00
+LD-843,R26,Hassan Rahman,,"territory match, round-robin share",2026-11-06T13:58:00
+LD-844,R16,Vikram Sethi,,"territory match, round-robin share",2026-11-06T14:12:00
+LD-845,R25,Fiona Grant,,"territory match, round-robin share",2026-11-06T14:37:00
+LD-846,R25,Fiona Grant,,"territory match, round-robin share",2026-11-06T14:46:00
+LD-847,R14,Omar Haddad,,"territory match, round-robin share",2026-11-06T14:47:00
+LD-848,R30,Lars Berg,,"territory match, round-robin share",2026-11-06T14:48:00
+LD-849,R37,Leila Khalil,,"territory match, round-robin share",2026-11-06T16:16:00
+LD-850,R21,Grace Sullivan,,"territory match, round-robin share",2026-11-06T16:18:00
+LD-851,R10,Rahul Menon,,"territory match, round-robin share",2026-11-06T16:40:00
+LD-852,R11,Hannah Feld,,"territory match, round-robin share",2026-11-06T17:03:00
+LD-853,R35,Ingrid Larsen,,"territory match, round-robin share",2026-11-06T17:36:00
+LD-854,R5,Priya Nair,,"territory match, round-robin share",2026-11-06T17:57:00
+LD-855,R1,Alex Rivera,,named account match: stonewalldental.example -> Alex Rivera,2026-11-06T18:29:00
+LD-856,R25,Fiona Grant,,"territory match, round-robin share",2026-11-06T18:54:00
+LD-857,R35,Ingrid Larsen,,"territory match, round-robin share",2026-11-06T19:17:00
+LD-858,R43,Olivia Price,,"territory match, round-robin share",2026-11-06T20:26:00
+LD-859,R36,Sean Murphy,,"territory match, round-robin share",2026-11-06T20:44:00
+LD-860,R11,Hannah Feld,,"territory match, round-robin share",2026-11-06T20:47:00
+LD-861,R19,Elena Novak,,"territory match, round-robin share",2026-11-06T20:59:00
+LD-862,R26,Hassan Rahman,,"territory match, round-robin share",2026-11-06T21:26:00
+LD-863,R35,Ingrid Larsen,,"account owner was unavailable; territory match, round-robin share",2026-11-06T21:26:00
+LD-864,R21,Grace Sullivan,,"territory match, round-robin share",2026-11-06T22:54:00
+LD-865,R43,Olivia Price,,"territory match, round-robin share",2026-11-06T23:49:00
+LD-866,R32,Andre Coleman,,"territory match, round-robin share",2026-11-07T02:32:00
+LD-867,R42,Samir Farouk,,"territory match, round-robin share",2026-11-07T04:01:00
+LD-868,R16,Vikram Sethi,,"territory match, round-robin share",2026-11-07T04:35:00
+LD-869,R40,Victor Santos,,"territory match, round-robin share",2026-11-07T13:05:00
+LD-870,R5,Priya Nair,,"territory match, round-robin share",2026-11-07T13:17:00
+LD-871,R35,Ingrid Larsen,,"territory match, round-robin share",2026-11-07T13:17:00
+LD-872,R30,Lars Berg,,"territory match, round-robin share",2026-11-07T13:39:00
+LD-873,R5,Priya Nair,,"territory match, round-robin share",2026-11-07T13:44:00
+LD-874,R7,Ananya Iyer,,"territory match, round-robin share",2026-11-07T14:21:00
+LD-875,R5,Priya Nair,,"territory match, round-robin share",2026-11-07T14:44:00
+LD-876,R12,Kenji Watanabe,,"territory match, round-robin share",2026-11-07T16:10:00
+LD-902,R14,Omar Haddad,,"territory match, round-robin share",2026-11-07T19:16:00
+LD-903,R5,Priya Nair,,"territory match, round-robin share",2026-11-07T19:55:00
+LD-904,R16,Vikram Sethi,,named account match: keystoneautobody.example -> Vikram Sethi,2026-11-07T23:58:00
+LD-905,R5,Priya Nair,,"territory match, round-robin share",2026-11-08T02:15:00
+LD-906,R10,Rahul Menon,,"territory match, round-robin share",2026-11-08T04:18:00
+LD-907,R25,Fiona Grant,,"territory match, round-robin share",2026-11-08T13:32:00
+LD-908,R5,Priya Nair,,"territory match, round-robin share",2026-11-08T15:31:00
+LD-909,R42,Samir Farouk,,"territory match, round-robin share",2026-11-08T17:57:00
+LD-910,R33,Yuki Sato,,"territory match, round-robin share",2026-11-08T18:49:00
+LD-911,R5,Priya Nair,,"territory match, round-robin share",2026-11-08T19:26:00
+LD-912,R30,Lars Berg,,"territory match, round-robin share",2026-11-08T20:09:00
+LD-913,R10,Rahul Menon,,"territory match, round-robin share",2026-11-08T21:24:00
+LD-914,R9,Sofia Marchetti,,"territory match, round-robin share",2026-11-09T00:06:00
+LD-915,R16,Vikram Sethi,,"territory match, round-robin share",2026-11-09T04:49:00
+LD-916,R25,Fiona Grant,,"territory match, round-robin share",2026-11-09T08:45:00
+LD-917,R20,Arjun Kapoor,,"territory match, round-robin share",2026-11-09T10:48:00
+LD-918,R29,Tara Banerjee,,"territory match, round-robin share",2026-11-09T12:49:00
+LD-919,R25,Fiona Grant,,named account match: riversideelectric.example -> Fiona Grant,2026-11-09T13:15:00
+LD-920,R20,Arjun Kapoor,,"territory match, round-robin share",2026-11-09T13:17:00
+LD-921,R12,Kenji Watanabe,,named account match: unionstorage.example -> Kenji Watanabe,2026-11-09T13:19:00
+LD-922,R5,Priya Nair,,"territory match, round-robin share",2026-11-09T13:27:00
+LD-923,R14,Omar Haddad,,named account match: keystoneaccounting.example -> Omar Haddad,2026-11-09T13:58:00
+LD-924,R5,Priya Nair,,"territory match, round-robin share",2026-11-09T14:25:00
+LD-925,R18,Tunde Adeyemi,,"territory match, round-robin share",2026-11-09T15:13:00
+LD-926,R20,Arjun Kapoor,,"territory match, round-robin share",2026-11-09T15:25:00
+LD-927,R37,Leila Khalil,,"territory match, round-robin share",2026-11-09T15:47:00
+LD-928,R12,Kenji Watanabe,,"territory match, round-robin share",2026-11-09T16:36:00
+LD-929,R25,Fiona Grant,,"account owner was unavailable; territory match, round-robin share",2026-11-09T16:46:00
+LD-930,R4,Taylor Brooks,,named account match: ironbridgeaccounting.example -> Taylor Brooks,2026-11-09T17:13:00
+LD-931,R16,Vikram Sethi,,"territory match, round-robin share",2026-11-09T17:13:00
+LD-932,R5,Priya Nair,,"territory match, round-robin share",2026-11-09T17:19:00
+LD-933,R25,Fiona Grant,,"territory match, round-robin share",2026-11-09T17:31:00
+LD-934,R35,Ingrid Larsen,,"territory match, round-robin share",2026-11-09T18:10:00
+LD-935,R13,Leticia Gomes,,"territory match, round-robin share",2026-11-09T18:54:00
+LD-936,R37,Leila Khalil,,"territory match, round-robin share",2026-11-09T19:43:00
+LD-937,R29,Tara Banerjee,,"territory match, round-robin share",2026-11-09T19:48:00
+LD-938,R10,Rahul Menon,,"territory match, round-robin share",2026-11-09T19:52:00
+LD-939,R42,Samir Farouk,,"territory match, round-robin share",2026-11-09T20:38:00
+LD-940,R20,Arjun Kapoor,,"territory match, round-robin share",2026-11-09T21:14:00
+LD-941,R7,Ananya Iyer,,"territory match, round-robin share",2026-11-09T21:18:00
+LD-942,R10,Rahul Menon,,"territory match, round-robin share",2026-11-09T21:28:00
+LD-943,R42,Samir Farouk,,"territory match, round-robin share",2026-11-09T21:51:00
+LD-944,R1,Alex Rivera,,"territory match, round-robin share",2026-11-09T23:33:00
+LD-945,R10,Rahul Menon,,"territory match, round-robin share",2026-11-10T00:16:00
+LD-946,R37,Leila Khalil,,"territory match, round-robin share",2026-11-10T00:16:00
+LD-947,R42,Samir Farouk,,named account match: goldleafprinting.example -> Samir Farouk,2026-11-10T00:55:00
+LD-948,R20,Arjun Kapoor,,"territory match, round-robin share",2026-11-10T02:24:00
+LD-949,R19,Elena Novak,,"territory match, round-robin share",2026-11-10T02:25:00
+LD-950,R30,Lars Berg,,"territory match, round-robin share",2026-11-10T03:14:00
+LD-951,R10,Rahul Menon,,"territory match, round-robin share",2026-11-10T03:26:00
+LD-952,R29,Tara Banerjee,,"territory match, round-robin share",2026-11-10T05:52:00
+LD-953,R7,Ananya Iyer,,"territory match, round-robin share",2026-11-10T06:45:00
+LD-954,R18,Tunde Adeyemi,,"territory match, round-robin share",2026-11-10T07:18:00
+LD-955,R5,Priya Nair,,"territory match, round-robin share",2026-11-10T07:56:00
+LD-956,R7,Ananya Iyer,,"territory match, round-robin share",2026-11-10T10:52:00
+LD-957,R30,Lars Berg,,"territory match, round-robin share",2026-11-10T13:17:00
+LD-958,R34,Diego Reyes,,"territory match, round-robin share",2026-11-10T13:22:00
+LD-959,R29,Tara Banerjee,,"territory match, round-robin share",2026-11-10T13:25:00
+LD-960,R30,Lars Berg,,"territory match, round-robin share",2026-11-10T13:28:00
+LD-961,R30,Lars Berg,,"territory match, round-robin share",2026-11-10T13:36:00
+LD-962,R16,Vikram Sethi,,named account match: oaklinedesign.example -> Vikram Sethi,2026-11-10T13:45:00
+LD-963,R10,Rahul Menon,,"territory match, round-robin share",2026-11-10T13:53:00
+LD-964,R25,Fiona Grant,,"territory match, round-robin share",2026-11-10T14:12:00
+LD-965,R24,Nikhil Desai,,named account match: granitelogistics.example -> Nikhil Desai,2026-11-10T14:26:00
+LD-966,R43,Olivia Price,,"territory match, round-robin share",2026-11-10T14:31:00
+LD-967,R35,Ingrid Larsen,,"territory match, round-robin share",2026-11-10T14:45:00
+LD-968,R35,Ingrid Larsen,,"territory match, round-robin share",2026-11-10T14:56:00
+LD-969,R30,Lars Berg,,named account match: westbrookprinting.example -> Lars Berg,2026-11-10T15:04:00
+LD-970,R39,Anika Reddy,,"territory match, round-robin share",2026-11-10T15:24:00
+LD-971,R4,Taylor Brooks,,"territory match, round-robin share",2026-11-10T15:46:00
+LD-972,R28,Kofi Mensah,,"territory match, round-robin share",2026-11-10T15:51:00
+LD-973,R7,Ananya Iyer,,"territory match, round-robin share",2026-11-10T15:54:00
+LD-974,R32,Andre Coleman,,"territory match, round-robin share",2026-11-10T15:57:00
+LD-975,R25,Fiona Grant,,"territory match, round-robin share",2026-11-10T16:07:00
+LD-976,R10,Rahul Menon,,"territory match, round-robin share",2026-11-10T16:42:00
+LD-977,R33,Yuki Sato,,"territory match, round-robin share",2026-11-10T17:00:00
+LD-978,R5,Priya Nair,,"territory match, round-robin share",2026-11-10T17:18:00
+LD-979,R5,Priya Nair,,"territory match, round-robin share",2026-11-10T17:19:00
+LD-980,R10,Rahul Menon,,"territory match, round-robin share",2026-11-10T17:42:00
+LD-981,R20,Arjun Kapoor,,"territory match, round-robin share",2026-11-10T18:03:00
+LD-982,R29,Tara Banerjee,,"territory match, round-robin share",2026-11-10T18:29:00
+LD-983,R23,Rosa Morales,,named account match: graniteprinting.example -> Rosa Morales,2026-11-10T19:34:00
+LD-984,R5,Priya Nair,,"territory match, round-robin share",2026-11-10T19:39:00
+LD-985,R10,Rahul Menon,,"territory match, round-robin share",2026-11-10T20:46:00
+LD-986,R39,Anika Reddy,,named account match: harborroofing.example -> Anika Reddy,2026-11-10T20:49:00
+LD-987,R20,Arjun Kapoor,,"territory match, round-robin share",2026-11-10T20:49:00
+LD-988,R21,Grace Sullivan,,"territory match, round-robin share",2026-11-10T20:58:00
+LD-989,R26,Hassan Rahman,,"territory match, round-robin share",2026-11-10T21:33:00
+LD-990,R39,Anika Reddy,,"territory match, round-robin share",2026-11-11T00:00:00
+LD-991,R5,Priya Nair,,"territory match, round-robin share",2026-11-11T00:40:00
+LD-992,R35,Ingrid Larsen,,named account match: cedarviewelectric.example -> Ingrid Larsen,2026-11-11T03:07:00
+LD-993,R19,Elena Novak,,"territory match, round-robin share",2026-11-11T03:37:00
+LD-994,R43,Olivia Price,,"territory match, round-robin share",2026-11-11T04:55:00
+LD-995,R20,Arjun Kapoor,,"territory match, round-robin share",2026-11-11T04:56:00
+LD-996,R39,Anika Reddy,,"territory match, round-robin share",2026-11-11T06:07:00
+LD-997,R24,Nikhil Desai,,"account owner was unavailable; territory match, round-robin share",2026-11-11T07:16:00
+LD-998,R10,Rahul Menon,,"territory match, round-robin share",2026-11-11T07:19:00
+LD-999,R43,Olivia Price,,named account match: cedarviewdental.example -> Olivia Price,2026-11-11T09:54:00
+LD-1000,R30,Lars Berg,,"territory match, round-robin share",2026-11-11T13:03:00
+LD-1001,R20,Arjun Kapoor,,"territory match, round-robin share",2026-11-11T13:06:00
+LD-1002,R5,Priya Nair,,"territory match, round-robin share",2026-11-11T13:16:00
+LD-1003,R5,Priya Nair,,"territory match, round-robin share",2026-11-11T13:56:00
+LD-1004,R37,Leila Khalil,,"territory match, round-robin share",2026-11-11T14:14:00
+LD-1005,R23,Rosa Morales,,"territory match, round-robin share",2026-11-11T14:16:00
+LD-1006,R11,Hannah Feld,,"territory match, round-robin share",2026-11-11T14:38:00
+LD-1007,R34,Diego Reyes,,named account match: harboraccounting.example -> Diego Reyes,2026-11-11T14:44:00
+LD-1008,R10,Rahul Menon,,"territory match, round-robin share",2026-11-11T15:20:00
+LD-1009,R5,Priya Nair,,"territory match, round-robin share",2026-11-11T15:28:00
+LD-1010,R1,Alex Rivera,,named account match: oaklineelectric.example -> Alex Rivera,2026-11-11T15:46:00
+LD-1011,R5,Priya Nair,,"territory match, round-robin share",2026-11-11T15:52:00
+LD-1012,R20,Arjun Kapoor,,"territory match, round-robin share",2026-11-11T17:28:00
+LD-1013,R5,Priya Nair,,"territory match, round-robin share",2026-11-11T18:40:00
+LD-1014,R21,Grace Sullivan,,"territory match, round-robin share",2026-11-11T18:49:00
+LD-1015,R5,Priya Nair,,"territory match, round-robin share",2026-11-11T18:59:00
+LD-1016,R17,Megan Walsh,,"territory match, round-robin share",2026-11-11T19:39:00
+LD-1017,R28,Kofi Mensah,,"territory match, round-robin share",2026-11-11T19:50:00
+LD-1018,R10,Rahul Menon,,"territory match, round-robin share",2026-11-11T20:03:00
+LD-1019,R35,Ingrid Larsen,,"territory match, round-robin share",2026-11-11T20:47:00
+LD-1020,R10,Rahul Menon,,"territory match, round-robin share",2026-11-11T21:12:00
+LD-1021,R6,Marcus Webb,,"territory match, round-robin share",2026-11-11T21:32:00
+LD-1022,R25,Fiona Grant,,"territory match, round-robin share",2026-11-11T21:37:00
+LD-1023,R25,Fiona Grant,,"territory match, round-robin share",2026-11-11T21:41:00
+LD-1024,R23,Rosa Morales,,"territory match, round-robin share",2026-11-11T21:52:00
+LD-1025,R34,Diego Reyes,,"territory match, round-robin share",2026-11-11T22:54:00
+LD-1026,R16,Vikram Sethi,,"territory match, round-robin share",2026-11-11T23:24:00
+LD-1027,R5,Priya Nair,,"territory match, round-robin share",2026-11-12T00:56:00
+LD-1028,R33,Yuki Sato,,"territory match, round-robin share",2026-11-12T00:56:00
+LD-1029,R44,Javier Ortiz,,"territory match, round-robin share",2026-11-12T01:54:00
+LD-1030,R20,Arjun Kapoor,,"territory match, round-robin share",2026-11-12T04:53:00
+LD-1031,R6,Marcus Webb,,"territory match, round-robin share",2026-11-12T08:22:00
+LD-1032,R11,Hannah Feld,,named account match: mapleaccounting.example -> Hannah Feld,2026-11-12T08:44:00
+LD-1033,R40,Victor Santos,,"territory match, round-robin share",2026-11-12T13:09:00
+LD-1034,R5,Priya Nair,,"territory match, round-robin share",2026-11-12T14:36:00
+LD-1035,R16,Vikram Sethi,,named account match: oaklinedesign.example -> Vikram Sethi,2026-11-12T14:49:00
+LD-1036,R37,Leila Khalil,,"territory match, round-robin share",2026-11-12T14:55:00
+LD-1037,R10,Rahul Menon,,"territory match, round-robin share",2026-11-12T15:08:00
+LD-1038,R43,Olivia Price,,"territory match, round-robin share",2026-11-12T16:11:00
+LD-1039,R21,Grace Sullivan,,"territory match, round-robin share",2026-11-12T16:42:00
+LD-1040,R40,Victor Santos,,"territory match, round-robin share",2026-11-12T17:17:00
+LD-1041,R10,Rahul Menon,,"territory match, round-robin share",2026-11-12T17:37:00
+LD-1042,R5,Priya Nair,,"territory match, round-robin share",2026-11-12T17:40:00
+LD-1043,R24,Nikhil Desai,,"territory match, round-robin share",2026-11-12T17:55:00
+LD-1044,R10,Rahul Menon,,"territory match, round-robin share",2026-11-12T18:19:00
+LD-1045,R25,Fiona Grant,,"territory match, round-robin share",2026-11-12T18:28:00
+LD-1046,R10,Rahul Menon,,"territory match, round-robin share",2026-11-12T18:44:00
+LD-1047,R16,Vikram Sethi,,"territory match, round-robin share",2026-11-12T18:58:00
+LD-1048,R25,Fiona Grant,,"territory match, round-robin share",2026-11-12T19:05:00
+LD-1049,R5,Priya Nair,,"territory match, round-robin share",2026-11-12T19:14:00
+LD-1050,R25,Fiona Grant,,"territory match, round-robin share",2026-11-12T19:43:00
+LD-1051,R30,Lars Berg,,"territory match, round-robin share",2026-11-12T19:51:00
+LD-1052,R26,Hassan Rahman,,named account match: northgatedesign.example -> Hassan Rahman,2026-11-12T20:12:00
+LD-1053,R10,Rahul Menon,,"territory match, round-robin share",2026-11-12T20:39:00
+LD-1054,R39,Anika Reddy,,"territory match, round-robin share",2026-11-12T20:51:00
+LD-1055,R44,Javier Ortiz,,"territory match, round-robin share",2026-11-12T20:52:00
+LD-1056,R18,Tunde Adeyemi,,"territory match, round-robin share",2026-11-12T20:55:00
+LD-1057,R35,Ingrid Larsen,,"territory match, round-robin share",2026-11-12T21:12:00
+LD-1058,R20,Arjun Kapoor,,"territory match, round-robin share",2026-11-12T21:22:00
+LD-1059,R11,Hannah Feld,,"territory match, round-robin share",2026-11-12T21:53:00
+LD-1060,R5,Priya Nair,,"territory match, round-robin share",2026-11-13T01:07:00
+LD-1061,R13,Leticia Gomes,,"territory match, round-robin share",2026-11-13T01:47:00
+LD-1062,R5,Priya Nair,,"territory match, round-robin share",2026-11-13T02:13:00
+LD-1063,R10,Rahul Menon,,"territory match, round-robin share",2026-11-13T02:19:00
+LD-1064,R25,Fiona Grant,,"territory match, round-robin share",2026-11-13T03:36:00
+LD-1065,R20,Arjun Kapoor,,"territory match, round-robin share",2026-11-13T03:37:00
+LD-1066,R30,Lars Berg,,"territory match, round-robin share",2026-11-13T04:08:00
+LD-1067,,,sales_manager_unassigned,out of territory,2026-11-13T04:25:00
+LD-1068,R9,Sofia Marchetti,,"territory match, round-robin share",2026-11-13T09:14:00
+LD-1069,R21,Grace Sullivan,,"territory match, round-robin share",2026-11-13T12:31:00
+LD-1070,R10,Rahul Menon,,"territory match, round-robin share",2026-11-13T13:04:00
+LD-1071,R26,Hassan Rahman,,"territory match, round-robin share",2026-11-13T13:54:00
+LD-1072,R5,Priya Nair,,"territory match, round-robin share",2026-11-13T14:42:00
+LD-1073,R20,Arjun Kapoor,,"territory match, round-robin share",2026-11-13T14:53:00
+LD-1074,R11,Hannah Feld,,"territory match, round-robin share",2026-11-13T15:02:00
+LD-1075,R5,Priya Nair,,"territory match, round-robin share",2026-11-13T15:29:00
+LD-1076,R7,Ananya Iyer,,"account owner was unavailable; territory match, round-robin share",2026-11-13T15:49:00
+LD-1077,R33,Yuki Sato,,"territory match, round-robin share",2026-11-13T15:49:00
+LD-1078,R32,Andre Coleman,,"territory match, round-robin share",2026-11-13T15:53:00
+LD-1079,R10,Rahul Menon,,"territory match, round-robin share",2026-11-13T16:04:00
+LD-1080,R13,Leticia Gomes,,named account match: goldleafautobody.example -> Leticia Gomes,2026-11-13T16:40:00
+LD-1081,R43,Olivia Price,,"territory match, round-robin share",2026-11-13T17:07:00
+LD-1082,R35,Ingrid Larsen,,"territory match, round-robin share",2026-11-13T17:43:00
+LD-1083,R5,Priya Nair,,"territory match, round-robin share",2026-11-13T17:51:00
+LD-1084,R24,Nikhil Desai,,"territory match, round-robin share",2026-11-13T17:51:00
+LD-1085,R42,Samir Farouk,,"territory match, round-robin share",2026-11-13T18:11:00
+LD-1086,R21,Grace Sullivan,,"territory match, round-robin share",2026-11-13T18:16:00
+LD-1087,R35,Ingrid Larsen,,"territory match, round-robin share",2026-11-13T18:18:00
+LD-1088,R35,Ingrid Larsen,,"territory match, round-robin share",2026-11-13T18:23:00
+LD-1089,R36,Sean Murphy,,"territory match, round-robin share",2026-11-13T18:42:00
+LD-1090,R16,Vikram Sethi,,"territory match, round-robin share",2026-11-13T19:00:00
+LD-1091,R37,Leila Khalil,,"territory match, round-robin share",2026-11-13T19:04:00
+LD-1092,R42,Samir Farouk,,"territory match, round-robin share",2026-11-13T19:34:00
+LD-1093,R4,Taylor Brooks,,"territory match, round-robin share",2026-11-13T20:29:00
+LD-1094,R16,Vikram Sethi,,named account match: oaklinedesign.example -> Vikram Sethi,2026-11-13T20:31:00
+LD-1095,R32,Andre Coleman,,"territory match, round-robin share",2026-11-13T20:40:00
+LD-1096,R27,Isabel Costa,,"territory match, round-robin share",2026-11-13T20:52:00
+LD-1097,R28,Kofi Mensah,,"territory match, round-robin share",2026-11-13T20:56:00
+LD-1098,R13,Leticia Gomes,,named account match: goldleafbakery.example -> Leticia Gomes,2026-11-13T21:08:00
+LD-1099,R6,Marcus Webb,,"territory match, round-robin share",2026-11-13T21:12:00
+LD-1100,R13,Leticia Gomes,,"territory match, round-robin share",2026-11-13T21:19:00
+LD-1101,R21,Grace Sullivan,,"territory match, round-robin share",2026-11-13T21:34:00
+LD-1102,R10,Rahul Menon,,"territory match, round-robin share",2026-11-13T23:24:00
+LD-1103,R5,Priya Nair,,"territory match, round-robin share",2026-11-14T00:28:00
+LD-1104,R30,Lars Berg,,"territory match, round-robin share",2026-11-14T00:34:00
+LD-1105,R39,Anika Reddy,,"territory match, round-robin share",2026-11-14T00:49:00
+LD-1106,R35,Ingrid Larsen,,"account owner was unavailable; territory match, round-robin share",2026-11-14T01:39:00
+LD-1107,R25,Fiona Grant,,"territory match, round-robin share",2026-11-14T04:13:00
+LD-1108,R14,Omar Haddad,,named account match: brightpathtech.example -> Omar Haddad,2026-11-14T04:47:00
+LD-1109,R19,Elena Novak,,"territory match, round-robin share",2026-11-14T06:29:00
+LD-1110,R37,Leila Khalil,,"territory match, round-robin share",2026-11-14T14:55:00
+LD-1111,R16,Vikram Sethi,,named account match: oaklinedesign.example -> Vikram Sethi,2026-11-14T17:52:00
+LD-1112,R18,Tunde Adeyemi,,"territory match, round-robin share",2026-11-14T17:53:00
+LD-1113,R5,Priya Nair,,"territory match, round-robin share",2026-11-15T02:02:00
+LD-1114,R35,Ingrid Larsen,,"territory match, round-robin share",2026-11-15T10:09:00
+LD-1115,R26,Hassan Rahman,,"territory match, round-robin share",2026-11-15T13:38:00
+LD-1116,R28,Kofi Mensah,,"territory match, round-robin share",2026-11-15T13:55:00
+LD-1117,R1,Alex Rivera,,"territory match, round-robin share",2026-11-15T15:05:00
+LD-1118,R25,Fiona Grant,,"territory match, round-robin share",2026-11-15T15:59:00
+LD-1119,R25,Fiona Grant,,"territory match, round-robin share",2026-11-15T16:01:00
+LD-1120,R43,Olivia Price,,named account match: cedarviewdental.example -> Olivia Price,2026-11-15T17:14:00
+LD-1121,R21,Grace Sullivan,,"territory match, round-robin share",2026-11-15T17:28:00
+LD-1122,R29,Tara Banerjee,,"territory match, round-robin share",2026-11-15T17:48:00
+LD-1123,R23,Rosa Morales,,"territory match, round-robin share",2026-11-15T20:10:00
+LD-1124,R30,Lars Berg,,"territory match, round-robin share",2026-11-15T23:24:00
+LD-1125,R12,Kenji Watanabe,,named account match: riversideautobody.example -> Kenji Watanabe,2026-11-16T00:30:00
+LD-1126,R18,Tunde Adeyemi,,"territory match, round-robin share",2026-11-16T03:26:00
+LD-1127,R21,Grace Sullivan,,"territory match, round-robin share",2026-11-16T03:37:00
+LD-1128,R5,Priya Nair,,"territory match, round-robin share",2026-11-16T05:22:00
+LD-1129,R21,Grace Sullivan,,"territory match, round-robin share",2026-11-16T06:59:00
+LD-1130,R35,Ingrid Larsen,,"territory match, round-robin share",2026-11-16T07:40:00
+LD-1131,R5,Priya Nair,,"territory match, round-robin share",2026-11-16T09:47:00
+LD-1132,R14,Omar Haddad,,"territory match, round-robin share",2026-11-16T13:01:00
+LD-1133,R10,Rahul Menon,,"territory match, round-robin share",2026-11-16T13:26:00
+LD-1134,R11,Hannah Feld,,"territory match, round-robin share",2026-11-16T13:29:00
+LD-1135,R40,Victor Santos,,"territory match, round-robin share",2026-11-16T13:46:00
+LD-1136,R32,Andre Coleman,,"territory match, round-robin share",2026-11-16T14:42:00
+LD-1137,R28,Kofi Mensah,,"territory match, round-robin share",2026-11-16T15:01:00
+LD-1138,R1,Alex Rivera,,"territory match, round-robin share",2026-11-16T15:02:00
+LD-1139,R42,Samir Farouk,,"territory match, round-robin share",2026-11-16T15:18:00
+LD-1140,R19,Elena Novak,,"territory match, round-robin share",2026-11-16T16:05:00
+LD-1141,R33,Yuki Sato,,"territory match, round-robin share",2026-11-16T16:07:00
+LD-1142,R11,Hannah Feld,,"territory match, round-robin share",2026-11-16T16:32:00
+LD-1143,R25,Fiona Grant,,"territory match, round-robin share",2026-11-16T16:35:00
+LD-1144,R43,Olivia Price,,"territory match, round-robin share",2026-11-16T16:37:00
+LD-1145,R27,Isabel Costa,,"territory match, round-robin share",2026-11-16T16:48:00
+LD-1146,R21,Grace Sullivan,,"territory match, round-robin share",2026-11-16T16:56:00
+LD-1147,R32,Andre Coleman,,named account match: summitcafe.example -> Andre Coleman,2026-11-16T18:42:00
+LD-1148,R21,Grace Sullivan,,named account match: stonewallmotors.example -> Grace Sullivan,2026-11-16T18:44:00
+LD-1149,R10,Rahul Menon,,"territory match, round-robin share",2026-11-16T18:53:00
+LD-1150,R34,Diego Reyes,,"territory match, round-robin share",2026-11-16T19:12:00
+LD-1151,R25,Fiona Grant,,"territory match, round-robin share",2026-11-16T19:24:00
+LD-1152,R5,Priya Nair,,"territory match, round-robin share",2026-11-16T19:24:00
+LD-1153,R33,Yuki Sato,,"territory match, round-robin share",2026-11-16T20:13:00
+LD-1154,R21,Grace Sullivan,,"territory match, round-robin share",2026-11-16T20:27:00
+LD-1155,R25,Fiona Grant,,"territory match, round-robin share",2026-11-16T20:30:00
+LD-1156,R16,Vikram Sethi,,"territory match, round-robin share",2026-11-16T20:32:00
+LD-1157,R33,Yuki Sato,,"territory match, round-robin share",2026-11-16T20:34:00
+LD-1158,R43,Olivia Price,,"territory match, round-robin share",2026-11-16T20:35:00
+LD-1159,R10,Rahul Menon,,"territory match, round-robin share",2026-11-16T20:47:00
+LD-1160,R20,Arjun Kapoor,,"territory match, round-robin share",2026-11-16T20:50:00
+LD-1161,R30,Lars Berg,,"territory match, round-robin share",2026-11-16T23:41:00
+LD-1162,R30,Lars Berg,,"territory match, round-robin share",2026-11-17T00:28:00
+LD-1163,R29,Tara Banerjee,,"territory match, round-robin share",2026-11-17T00:57:00
+LD-1164,R34,Diego Reyes,,"territory match, round-robin share",2026-11-17T01:57:00
+LD-1165,R29,Tara Banerjee,,"territory match, round-robin share",2026-11-17T02:31:00
+LD-1166,R35,Ingrid Larsen,,"territory match, round-robin share",2026-11-17T02:40:00
+LD-1167,R24,Nikhil Desai,,"territory match, round-robin share",2026-11-17T04:25:00
+LD-1168,R43,Olivia Price,,"territory match, round-robin share",2026-11-17T07:01:00
+LD-1169,R25,Fiona Grant,,"territory match, round-robin share",2026-11-17T08:31:00
+LD-1170,R18,Tunde Adeyemi,,"territory match, round-robin share",2026-11-17T08:45:00
+LD-1171,R10,Rahul Menon,,"territory match, round-robin share",2026-11-17T14:03:00
+LD-1172,R30,Lars Berg,,"territory match, round-robin share",2026-11-17T14:20:00
+LD-1173,R14,Omar Haddad,,"territory match, round-robin share",2026-11-17T14:29:00
+LD-1174,R5,Priya Nair,,"account owner was unavailable; territory match, round-robin share",2026-11-17T14:35:00
+LD-1175,R5,Priya Nair,,"territory match, round-robin share",2026-11-17T14:39:00
+LD-1176,R14,Omar Haddad,,"territory match, round-robin share",2026-11-17T14:41:00
+LD-1177,R5,Priya Nair,,"account owner was unavailable; territory match, round-robin share",2026-11-17T15:34:00
+LD-1178,R37,Leila Khalil,,"territory match, round-robin share",2026-11-17T16:02:00
+LD-1179,R7,Ananya Iyer,,"territory match, round-robin share",2026-11-17T16:06:00
+LD-1180,R12,Kenji Watanabe,,"territory match, round-robin share",2026-11-17T16:27:00
+LD-1181,R34,Diego Reyes,,named account match: northgatetech.example -> Diego Reyes,2026-11-17T16:33:00
+LD-1182,R24,Nikhil Desai,,"territory match, round-robin share",2026-11-17T16:39:00
+LD-1183,R20,Arjun Kapoor,,"territory match, round-robin share",2026-11-17T16:46:00
+LD-1184,R5,Priya Nair,,"territory match, round-robin share",2026-11-17T17:24:00
+LD-1185,R25,Fiona Grant,,"territory match, round-robin share",2026-11-17T17:27:00
+LD-1186,R35,Ingrid Larsen,,named account match: unionprinting.example -> Ingrid Larsen,2026-11-17T17:38:00
+LD-1187,R29,Tara Banerjee,,"account owner was unavailable; territory match, round-robin share",2026-11-17T17:38:00
+LD-1188,R10,Rahul Menon,,"territory match, round-robin share",2026-11-17T17:39:00
+LD-1189,R19,Elena Novak,,named account match: stonewallcafe.example -> Elena Novak,2026-11-17T17:50:00
+LD-1190,R33,Yuki Sato,,"territory match, round-robin share",2026-11-17T18:10:00
+LD-1191,R29,Tara Banerjee,,"territory match, round-robin share",2026-11-17T18:20:00
+LD-1192,,,sales_manager_unassigned,out of territory,2026-11-17T18:22:00
+LD-1193,R20,Arjun Kapoor,,"territory match, round-robin share",2026-11-17T18:46:00
+LD-1194,R25,Fiona Grant,,"territory match, round-robin share",2026-11-17T19:20:00
+LD-1195,R10,Rahul Menon,,"territory match, round-robin share",2026-11-17T19:23:00
+LD-1196,R7,Ananya Iyer,,"territory match, round-robin share",2026-11-17T19:35:00
+LD-1197,R29,Tara Banerjee,,"territory match, round-robin share",2026-11-17T19:47:00
+LD-1198,R10,Rahul Menon,,"territory match, round-robin share",2026-11-17T20:05:00
+LD-1199,R27,Isabel Costa,,named account match: pinecrestbakery.example -> Isabel Costa,2026-11-17T20:20:00
+LD-1200,R10,Rahul Menon,,"territory match, round-robin share",2026-11-17T20:43:00
+LD-1201,R12,Kenji Watanabe,,named account match: bluewaterlandscaping.example -> Kenji Watanabe,2026-11-17T21:06:00
+LD-1202,R5,Priya Nair,,"territory match, round-robin share",2026-11-17T21:19:00
+LD-1203,R25,Fiona Grant,,"territory match, round-robin share",2026-11-17T21:24:00
+LD-1204,R24,Nikhil Desai,,"account owner was unavailable; territory match, round-robin share",2026-11-17T21:38:00
+LD-1205,R36,Sean Murphy,,"territory match, round-robin share",2026-11-17T21:47:00
+LD-1206,R7,Ananya Iyer,,"territory match, round-robin share",2026-11-17T22:17:00
+LD-1207,R10,Rahul Menon,,"territory match, round-robin share",2026-11-18T01:32:00
+LD-1208,R5,Priya Nair,,"territory match, round-robin share",2026-11-18T02:07:00
+LD-1209,R23,Rosa Morales,,"territory match, round-robin share",2026-11-18T03:38:00
+LD-1210,R43,Olivia Price,,"territory match, round-robin share",2026-11-18T04:15:00
+LD-1211,R10,Rahul Menon,,"territory match, round-robin share",2026-11-18T05:12:00
+LD-1212,R6,Marcus Webb,,"territory match, round-robin share",2026-11-18T05:31:00
+LD-1213,R11,Hannah Feld,,named account match: lakeshorelogistics.example -> Hannah Feld,2026-11-18T07:43:00
+LD-1316,R5,Priya Nair,,"territory match, round-robin share",2026-11-18T09:06:00
+LD-1320,R7,Ananya Iyer,,"territory match, round-robin share",2026-11-18T09:46:00
+LD-1324,R25,Fiona Grant,,named account match: oaklinefitness.example -> Fiona Grant,2026-11-18T09:50:00
+LD-1328,R9,Sofia Marchetti,,"territory match, round-robin share",2026-11-18T09:58:00
+LD-1317,R6,Marcus Webb,,"territory match, round-robin share",2026-11-18T09:59:00
+LD-1313,R7,Ananya Iyer,,"territory match, round-robin share",2026-11-18T10:04:00
+LD-1325,R7,Ananya Iyer,,"territory match, round-robin share",2026-11-18T10:11:00
+LD-1326,R37,Leila Khalil,,"territory match, round-robin share",2026-11-18T10:21:00
+LD-1214,R7,Ananya Iyer,,"territory match, round-robin share",2026-11-18T10:43:00
+LD-1321,R20,Arjun Kapoor,,"territory match, round-robin share",2026-11-18T10:50:00
+LD-1312,R5,Priya Nair,,"territory match, round-robin share",2026-11-18T12:20:00
+LD-1323,R27,Isabel Costa,,"territory match, round-robin share",2026-11-18T12:54:00
+LD-1215,R30,Lars Berg,,"territory match, round-robin share",2026-11-18T13:19:00
+LD-1314,R37,Leila Khalil,,"territory match, round-robin share",2026-11-18T13:33:00
+LD-1216,R37,Leila Khalil,,"territory match, round-robin share",2026-11-18T14:05:00
+LD-1217,R16,Vikram Sethi,,"territory match, round-robin share",2026-11-18T14:10:00
+LD-1218,R18,Tunde Adeyemi,,"territory match, round-robin share",2026-11-18T14:10:00
+LD-1219,R24,Nikhil Desai,,"territory match, round-robin share",2026-11-18T14:29:00
+LD-1220,R7,Ananya Iyer,,"territory match, round-robin share",2026-11-18T14:45:00
+LD-1221,R26,Hassan Rahman,,"territory match, round-robin share",2026-11-18T14:55:00
+LD-1318,R37,Leila Khalil,,"territory match, round-robin share",2026-11-18T15:05:00
+LD-1322,R7,Ananya Iyer,,"territory match, round-robin share",2026-11-18T15:10:00
+LD-1222,R20,Arjun Kapoor,,"territory match, round-robin share",2026-11-18T15:13:00
+LD-1223,R37,Leila Khalil,,"territory match, round-robin share",2026-11-18T15:23:00
+LD-1311,R27,Isabel Costa,,"territory match, round-robin share",2026-11-18T16:01:00
+LD-1315,R27,Isabel Costa,,"territory match, round-robin share",2026-11-18T16:01:00
+LD-1319,R7,Ananya Iyer,,"territory match, round-robin share",2026-11-18T16:18:00
+LD-1224,,,sales_manager_unassigned,out of territory,2026-11-18T16:19:00
+LD-1225,R20,Arjun Kapoor,,"territory match, round-robin share",2026-11-18T16:25:00
+LD-1226,R32,Andre Coleman,,"territory match, round-robin share",2026-11-18T16:29:00
+LD-1227,R5,Priya Nair,,"territory match, round-robin share",2026-11-18T16:34:00
+LD-1228,R5,Priya Nair,,"territory match, round-robin share",2026-11-18T16:35:00
+LD-1327,R37,Leila Khalil,,"territory match, round-robin share",2026-11-18T16:46:00
+LD-1229,R10,Rahul Menon,,"territory match, round-robin share",2026-11-18T18:13:00
+LD-1230,R33,Yuki Sato,,"territory match, round-robin share",2026-11-18T18:48:00
+LD-1231,R11,Hannah Feld,,"territory match, round-robin share",2026-11-18T18:51:00
+LD-1232,R32,Andre Coleman,,"territory match, round-robin share",2026-11-18T19:16:00
+LD-1233,R20,Arjun Kapoor,,"territory match, round-robin share",2026-11-18T19:34:00
+LD-1234,R20,Arjun Kapoor,,"territory match, round-robin share",2026-11-18T19:55:00
+LD-1235,R5,Priya Nair,,"territory match, round-robin share",2026-11-18T19:55:00
+LD-1236,R20,Arjun Kapoor,,"account owner was unavailable; territory match, round-robin share",2026-11-18T20:01:00
+LD-1237,R7,Ananya Iyer,,"account owner was unavailable; territory match, round-robin share",2026-11-18T20:03:00
+LD-1238,R30,Lars Berg,,"territory match, round-robin share",2026-11-18T20:32:00
+LD-1239,R5,Priya Nair,,"territory match, round-robin share",2026-11-18T20:43:00
+LD-1240,R42,Samir Farouk,,"territory match, round-robin share",2026-11-18T20:43:00
+LD-1241,R25,Fiona Grant,,"territory match, round-robin share",2026-11-18T21:54:00
+LD-1242,R36,Sean Murphy,,"territory match, round-robin share",2026-11-19T00:14:00
+LD-1243,R21,Grace Sullivan,,"territory match, round-robin share",2026-11-19T00:18:00
+LD-1244,R1,Alex Rivera,,named account match: keystonemarine.example -> Alex Rivera,2026-11-19T00:36:00
+LD-1245,R16,Vikram Sethi,,named account match: lakeshorerealty.example -> Vikram Sethi,2026-11-19T00:37:00
+LD-1246,R30,Lars Berg,,"territory match, round-robin share",2026-11-19T00:49:00
+LD-1247,R23,Rosa Morales,,named account match: northgateroofing.example -> Rosa Morales,2026-11-19T00:50:00
+LD-1248,R35,Ingrid Larsen,,"territory match, round-robin share",2026-11-19T01:13:00
+LD-1249,R13,Leticia Gomes,,"territory match, round-robin share",2026-11-19T02:12:00
+LD-1250,R10,Rahul Menon,,"territory match, round-robin share",2026-11-19T04:18:00
+LD-1251,R11,Hannah Feld,,"territory match, round-robin share",2026-11-19T04:47:00
+LD-1252,R10,Rahul Menon,,"territory match, round-robin share",2026-11-19T05:31:00
+LD-1253,R37,Leila Khalil,,"territory match, round-robin share",2026-11-19T07:38:00
+LD-1254,R5,Priya Nair,,"territory match, round-robin share",2026-11-19T11:14:00
+LD-1255,R20,Arjun Kapoor,,"territory match, round-robin share",2026-11-19T13:23:00
+LD-1256,R5,Priya Nair,,"territory match, round-robin share",2026-11-19T13:56:00
+LD-1257,R33,Yuki Sato,,"territory match, round-robin share",2026-11-19T13:57:00
+LD-1258,R10,Rahul Menon,,"territory match, round-robin share",2026-11-19T14:03:00
+LD-1259,R20,Arjun Kapoor,,"territory match, round-robin share",2026-11-19T14:33:00
+LD-1260,R35,Ingrid Larsen,,named account match: brightpathaccounting.example -> Ingrid Larsen,2026-11-19T14:45:00
+LD-1261,R12,Kenji Watanabe,,"territory match, round-robin share",2026-11-19T14:59:00
+LD-1262,R26,Hassan Rahman,,"territory match, round-robin share",2026-11-19T15:39:00
+LD-1263,R21,Grace Sullivan,,"territory match, round-robin share",2026-11-19T15:50:00
+LD-1264,R40,Victor Santos,,"territory match, round-robin share",2026-11-19T16:00:00
+LD-1265,R24,Nikhil Desai,,named account match: oaklinemarine.example -> Nikhil Desai,2026-11-19T16:05:00
+LD-1266,R18,Tunde Adeyemi,,"territory match, round-robin share",2026-11-19T16:34:00
+LD-1267,R43,Olivia Price,,"territory match, round-robin share",2026-11-19T16:46:00
+LD-1268,R44,Javier Ortiz,,"territory match, round-robin share",2026-11-19T16:52:00
+LD-1269,R21,Grace Sullivan,,"territory match, round-robin share",2026-11-19T17:24:00
+LD-1270,R21,Grace Sullivan,,"territory match, round-robin share",2026-11-19T17:42:00
+LD-1271,R5,Priya Nair,,"territory match, round-robin share",2026-11-19T18:17:00
+LD-1272,R25,Fiona Grant,,"territory match, round-robin share",2026-11-19T18:58:00
+LD-1273,R35,Ingrid Larsen,,named account match: cedarviewelectric.example -> Ingrid Larsen,2026-11-19T18:59:00
+LD-1274,R17,Megan Walsh,,"territory match, round-robin share",2026-11-19T19:07:00
+LD-1275,R18,Tunde Adeyemi,,"territory match, round-robin share",2026-11-19T19:43:00
+LD-1276,R42,Samir Farouk,,"territory match, round-robin share",2026-11-19T19:48:00
+LD-1277,R5,Priya Nair,,"territory match, round-robin share",2026-11-19T19:49:00
+LD-1278,R13,Leticia Gomes,,"territory match, round-robin share",2026-11-19T19:55:00
+LD-1279,R11,Hannah Feld,,"territory match, round-robin share",2026-11-19T21:29:00
+LD-1280,R44,Javier Ortiz,,"territory match, round-robin share",2026-11-19T21:29:00
+LD-1281,R26,Hassan Rahman,,"territory match, round-robin share",2026-11-19T21:40:00
+LD-1282,R13,Leticia Gomes,,"territory match, round-robin share",2026-11-19T21:43:00
+LD-1283,R30,Lars Berg,,"territory match, round-robin share",2026-11-19T21:58:00
+LD-1284,R37,Leila Khalil,,"territory match, round-robin share",2026-11-19T23:26:00
+LD-1285,R20,Arjun Kapoor,,"territory match, round-robin share",2026-11-19T23:34:00
+LD-1286,R37,Leila Khalil,,"territory match, round-robin share",2026-11-19T23:44:00
+LD-1287,R40,Victor Santos,,"territory match, round-robin share",2026-11-20T01:20:00
+LD-1288,R21,Grace Sullivan,,"territory match, round-robin share",2026-11-20T03:01:00
+LD-1289,R27,Isabel Costa,,"territory match, round-robin share",2026-11-20T03:27:00
+LD-1290,R21,Grace Sullivan,,"territory match, round-robin share",2026-11-20T03:40:00
+LD-1291,R10,Rahul Menon,,"territory match, round-robin share",2026-11-20T04:12:00
+LD-1292,R12,Kenji Watanabe,,named account match: riversideautobody.example -> Kenji Watanabe,2026-11-20T04:25:00
+LD-1293,R7,Ananya Iyer,,"territory match, round-robin share",2026-11-20T05:26:00
+LD-1294,R10,Rahul Menon,,"territory match, round-robin share",2026-11-20T05:40:00
+LD-1295,R27,Isabel Costa,,named account match: fairhavenbuilders.example -> Isabel Costa,2026-11-20T05:53:00
+LD-1296,R37,Leila Khalil,,named account match: maplecafe.example -> Leila Khalil,2026-11-20T09:16:00
+LD-1297,R33,Yuki Sato,,"territory match, round-robin share",2026-11-20T10:11:00
+LD-1298,R10,Rahul Menon,,"territory match, round-robin share",2026-11-20T12:25:00
+LD-1299,R14,Omar Haddad,,"territory match, round-robin share",2026-11-20T13:06:00
+LD-1300,R7,Ananya Iyer,,"territory match, round-robin share",2026-11-20T13:07:00
+LD-1301,R20,Arjun Kapoor,,"territory match, round-robin share",2026-11-20T13:40:00
+LD-1302,R11,Hannah Feld,,"territory match, round-robin share",2026-11-20T13:43:00
+LD-1303,R6,Marcus Webb,,"territory match, round-robin share",2026-11-20T13:46:00
+LD-1304,R20,Arjun Kapoor,,"territory match, round-robin share",2026-11-20T14:10:00
+LD-1305,R5,Priya Nair,,"territory match, round-robin share",2026-11-20T14:11:00
+LD-1306,R32,Andre Coleman,,"territory match, round-robin share",2026-11-20T14:17:00
+LD-1307,R25,Fiona Grant,,"territory match, round-robin share",2026-11-20T14:24:00
+LD-1308,R36,Sean Murphy,,named account match: uniondesign.example -> Sean Murphy,2026-11-20T14:30:00
+LD-1309,R16,Vikram Sethi,,"territory match, round-robin share",2026-11-20T15:16:00
+LD-1310,R2,Jordan Blake,,named account match: bluewatertech.example -> Jordan Blake,2026-11-20T15:29:00
+LD-1329,R39,Anika Reddy,,"territory match, round-robin share",2026-11-20T16:22:00
+LD-1330,R27,Isabel Costa,,"territory match, round-robin share",2026-11-20T16:45:00
+LD-1331,R33,Yuki Sato,,"account owner was unavailable; territory match, round-robin share",2026-11-20T16:49:00
+LD-1332,R21,Grace Sullivan,,"territory match, round-robin share",2026-11-20T17:19:00
+LD-1333,R10,Rahul Menon,,"territory match, round-robin share",2026-11-20T17:27:00
+LD-1334,R41,Chloe Bennett,,"territory match, round-robin share",2026-11-20T17:55:00
+LD-1335,R5,Priya Nair,,"territory match, round-robin share",2026-11-20T18:08:00
+LD-1336,R18,Tunde Adeyemi,,"territory match, round-robin share",2026-11-20T18:10:00
+LD-1337,R5,Priya Nair,,"territory match, round-robin share",2026-11-20T19:20:00
+LD-1338,R12,Kenji Watanabe,,"territory match, round-robin share",2026-11-20T19:25:00
+LD-1339,R25,Fiona Grant,,"territory match, round-robin share",2026-11-20T19:47:00
+LD-1340,R11,Hannah Feld,,"territory match, round-robin share",2026-11-20T20:03:00
+LD-1341,R5,Priya Nair,,"territory match, round-robin share",2026-11-20T20:30:00
+LD-1342,R44,Javier Ortiz,,"territory match, round-robin share",2026-11-20T20:42:00
+LD-1343,R23,Rosa Morales,,named account match: summitfitness.example -> Rosa Morales,2026-11-20T21:23:00
+LD-1344,R37,Leila Khalil,,"account owner was unavailable; territory match, round-robin share",2026-11-20T21:52:00
+LD-1345,R10,Rahul Menon,,"territory match, round-robin share",2026-11-20T23:23:00
+LD-1346,R10,Rahul Menon,,"territory match, round-robin share",2026-11-20T23:35:00
+LD-1347,R34,Diego Reyes,,"territory match, round-robin share",2026-11-20T23:53:00
+LD-1348,R37,Leila Khalil,,"territory match, round-robin share",2026-11-21T01:10:00
+LD-1349,R30,Lars Berg,,"territory match, round-robin share",2026-11-21T01:20:00
+LD-1350,R10,Rahul Menon,,"territory match, round-robin share",2026-11-21T02:03:00
+LD-1351,R25,Fiona Grant,,"territory match, round-robin share",2026-11-21T02:19:00
+LD-1352,R5,Priya Nair,,"territory match, round-robin share",2026-11-21T02:42:00
+LD-1353,R5,Priya Nair,,"territory match, round-robin share",2026-11-21T03:45:00
+LD-1354,R19,Elena Novak,,"territory match, round-robin share",2026-11-21T05:43:00
+LD-1355,R7,Ananya Iyer,,"territory match, round-robin share",2026-11-21T13:07:00
+LD-1356,R35,Ingrid Larsen,,"territory match, round-robin share",2026-11-21T13:59:00
+LD-1357,R12,Kenji Watanabe,,"territory match, round-robin share",2026-11-21T14:27:00
+LD-1358,R10,Rahul Menon,,"territory match, round-robin share",2026-11-21T14:32:00
+LD-1359,R10,Rahul Menon,,"territory match, round-robin share",2026-11-21T15:58:00
+LD-1360,R4,Taylor Brooks,,"territory match, round-robin share",2026-11-21T16:22:00
+LD-1361,R10,Rahul Menon,,"territory match, round-robin share",2026-11-21T16:37:00
+LD-1362,R20,Arjun Kapoor,,"territory match, round-robin share",2026-11-21T16:39:00
+LD-1363,R35,Ingrid Larsen,,"territory match, round-robin share",2026-11-21T18:29:00
+LD-1364,R11,Hannah Feld,,named account match: hillcrestroofing.example -> Hannah Feld,2026-11-21T20:26:00
+LD-1365,R16,Vikram Sethi,,named account match: keystoneautobody.example -> Vikram Sethi,2026-11-21T20:59:00
+LD-1366,R40,Victor Santos,,"territory match, round-robin share",2026-11-22T09:48:00
+LD-1367,R4,Taylor Brooks,,"territory match, round-robin share",2026-11-22T13:28:00
+LD-1368,R5,Priya Nair,,"territory match, round-robin share",2026-11-22T14:12:00
+LD-1369,R2,Jordan Blake,,named account match: bluewatertech.example -> Jordan Blake,2026-11-22T14:23:00
+LD-1370,R36,Sean Murphy,,"territory match, round-robin share",2026-11-22T15:56:00
+LD-1371,R10,Rahul Menon,,"territory match, round-robin share",2026-11-22T16:54:00
+LD-1372,R10,Rahul Menon,,"territory match, round-robin share",2026-11-22T16:58:00
+LD-1373,R6,Marcus Webb,,"territory match, round-robin share",2026-11-22T19:00:00
+LD-1374,R30,Lars Berg,,"territory match, round-robin share",2026-11-22T20:09:00
+LD-1375,R24,Nikhil Desai,,"territory match, round-robin share",2026-11-22T21:04:00
+LD-1376,R40,Victor Santos,,"territory match, round-robin share",2026-11-23T10:17:00
+LD-1377,R23,Rosa Morales,,"territory match, round-robin share",2026-11-23T11:58:00
+LD-1378,R10,Rahul Menon,,"territory match, round-robin share",2026-11-23T12:42:00
+LD-1379,R10,Rahul Menon,,"territory match, round-robin share",2026-11-23T13:28:00
+LD-1380,R37,Leila Khalil,,"territory match, round-robin share",2026-11-23T13:47:00
+LD-1381,R5,Priya Nair,,"territory match, round-robin share",2026-11-23T13:47:00
+LD-1382,R40,Victor Santos,,named account match: seasidelogistics.example -> Victor Santos,2026-11-23T13:50:00
+LD-1383,R20,Arjun Kapoor,,"territory match, round-robin share",2026-11-23T14:27:00
+LD-1384,R25,Fiona Grant,,"territory match, round-robin share",2026-11-23T14:39:00
+LD-1385,R18,Tunde Adeyemi,,"territory match, round-robin share",2026-11-23T14:59:00
+LD-1386,R35,Ingrid Larsen,,"territory match, round-robin share",2026-11-23T15:42:00
+LD-1387,R30,Lars Berg,,"territory match, round-robin share",2026-11-23T15:43:00
+LD-1388,R29,Tara Banerjee,,"territory match, round-robin share",2026-11-23T15:59:00
+LD-1389,R25,Fiona Grant,,"territory match, round-robin share",2026-11-23T16:02:00
+LD-1390,R13,Leticia Gomes,,"territory match, round-robin share",2026-11-23T16:40:00
+LD-1391,R11,Hannah Feld,,named account match: hillcrestroofing.example -> Hannah Feld,2026-11-23T16:51:00
+LD-1392,R43,Olivia Price,,"territory match, round-robin share",2026-11-23T17:02:00
+LD-1393,R43,Olivia Price,,"account owner was unavailable; territory match, round-robin share",2026-11-23T17:27:00
+LD-1394,R7,Ananya Iyer,,"territory match, round-robin share",2026-11-23T18:15:00
+LD-1395,R14,Omar Haddad,,"territory match, round-robin share",2026-11-23T18:16:00
+LD-1396,R14,Omar Haddad,,named account match: northgateautobody.example -> Omar Haddad,2026-11-23T18:24:00
+LD-1397,R13,Leticia Gomes,,"territory match, round-robin share",2026-11-23T18:45:00
+LD-1398,R1,Alex Rivera,,"territory match, round-robin share",2026-11-23T19:20:00
+LD-1399,R23,Rosa Morales,,"territory match, round-robin share",2026-11-23T19:21:00
+LD-1400,R19,Elena Novak,,"territory match, round-robin share",2026-11-23T19:26:00
+LD-1401,,,sales_manager_unassigned,out of territory,2026-11-23T19:46:00
+LD-1402,R23,Rosa Morales,,named account match: summitfitness.example -> Rosa Morales,2026-11-23T20:14:00
+LD-1403,,,sales_manager_unassigned,out of territory,2026-11-23T20:48:00
+LD-1404,R20,Arjun Kapoor,,"territory match, round-robin share",2026-11-23T21:11:00
+LD-1405,R25,Fiona Grant,,"territory match, round-robin share",2026-11-23T21:19:00
+LD-1406,R39,Anika Reddy,,"territory match, round-robin share",2026-11-23T21:30:00
+LD-1407,R33,Yuki Sato,,"territory match, round-robin share",2026-11-24T00:16:00
+LD-1408,R14,Omar Haddad,,"territory match, round-robin share",2026-11-24T03:25:00
+LD-1409,R27,Isabel Costa,,named account match: fairhavenbuilders.example -> Isabel Costa,2026-11-24T04:12:00
+LD-1410,R4,Taylor Brooks,,named account match: harborfreightlines.example -> Taylor Brooks,2026-11-24T04:29:00
+LD-1411,,,sales_manager_unassigned,out of territory,2026-11-24T08:36:00
+LD-1412,R35,Ingrid Larsen,,named account match: cedarviewelectric.example -> Ingrid Larsen,2026-11-24T08:48:00
+LD-1413,R37,Leila Khalil,,"territory match, round-robin share",2026-11-24T09:48:00
+LD-1414,R25,Fiona Grant,,named account match: brightpathbuilders.example -> Fiona Grant,2026-11-24T11:42:00
+LD-1415,R28,Kofi Mensah,,"territory match, round-robin share",2026-11-24T13:07:00
+LD-1416,R21,Grace Sullivan,,"territory match, round-robin share",2026-11-24T13:38:00
+LD-1417,R33,Yuki Sato,,"territory match, round-robin share",2026-11-24T13:48:00
+LD-1418,R20,Arjun Kapoor,,"territory match, round-robin share",2026-11-24T14:30:00
+LD-1419,R11,Hannah Feld,,named account match: hillcrestroofing.example -> Hannah Feld,2026-11-24T15:07:00
+LD-1420,R21,Grace Sullivan,,"territory match, round-robin share",2026-11-24T15:19:00
+LD-1421,R7,Ananya Iyer,,"territory match, round-robin share",2026-11-24T15:40:00
+LD-1422,R1,Alex Rivera,,"territory match, round-robin share",2026-11-24T16:22:00
+LD-1423,R24,Nikhil Desai,,"territory match, round-robin share",2026-11-24T16:56:00
+LD-1424,R20,Arjun Kapoor,,"territory match, round-robin share",2026-11-24T17:15:00
+LD-1425,R14,Omar Haddad,,"territory match, round-robin share",2026-11-24T17:23:00
+LD-1426,R35,Ingrid Larsen,,"territory match, round-robin share",2026-11-24T17:43:00
+LD-1427,R5,Priya Nair,,"territory match, round-robin share",2026-11-24T18:07:00
+LD-1428,R34,Diego Reyes,,"territory match, round-robin share",2026-11-24T18:28:00
+LD-1429,R41,Chloe Bennett,,named account match: maplelogistics.example -> Chloe Bennett,2026-11-24T18:28:00
+LD-1430,R35,Ingrid Larsen,,"territory match, round-robin share",2026-11-24T18:42:00
+LD-1431,R7,Ananya Iyer,,"territory match, round-robin share",2026-11-24T18:59:00
+LD-1432,R10,Rahul Menon,,"territory match, round-robin share",2026-11-24T19:27:00
+LD-1433,R33,Yuki Sato,,"territory match, round-robin share",2026-11-24T19:34:00
+LD-1434,R44,Javier Ortiz,,"territory match, round-robin share",2026-11-24T19:49:00
+LD-1435,R42,Samir Farouk,,"territory match, round-robin share",2026-11-24T20:26:00
+LD-1436,R39,Anika Reddy,,"territory match, round-robin share",2026-11-24T20:30:00
+LD-1437,R30,Lars Berg,,"territory match, round-robin share",2026-11-24T20:42:00
+LD-1438,R20,Arjun Kapoor,,"territory match, round-robin share",2026-11-24T21:39:00
+LD-1439,R18,Tunde Adeyemi,,"territory match, round-robin share",2026-11-24T21:44:00
+LD-1440,R5,Priya Nair,,"territory match, round-robin share",2026-11-24T21:52:00
+LD-1441,R5,Priya Nair,,"territory match, round-robin share",2026-11-24T23:42:00
+LD-1442,R25,Fiona Grant,,"territory match, round-robin share",2026-11-25T00:03:00
+LD-1443,R10,Rahul Menon,,"territory match, round-robin share",2026-11-25T00:54:00
+LD-1444,R21,Grace Sullivan,,"territory match, round-robin share",2026-11-25T02:53:00
+LD-1445,R34,Diego Reyes,,"territory match, round-robin share",2026-11-25T03:46:00
+LD-1446,R6,Marcus Webb,,"territory match, round-robin share",2026-11-25T04:57:00
+LD-1447,R13,Leticia Gomes,,"territory match, round-robin share",2026-11-25T06:38:00
+LD-1448,R10,Rahul Menon,,"territory match, round-robin share",2026-11-25T13:17:00
+LD-1449,R10,Rahul Menon,,"territory match, round-robin share",2026-11-25T13:41:00
+LD-1450,R30,Lars Berg,,"territory match, round-robin share",2026-11-25T13:49:00
+LD-1451,R35,Ingrid Larsen,,"territory match, round-robin share",2026-11-25T14:20:00
+LD-1452,R19,Elena Novak,,"territory match, round-robin share",2026-11-25T14:23:00
+LD-1453,R37,Leila Khalil,,"territory match, round-robin share",2026-11-25T14:39:00
+LD-1454,R5,Priya Nair,,"territory match, round-robin share",2026-11-25T14:50:00
+LD-1455,R25,Fiona Grant,,"territory match, round-robin share",2026-11-25T14:55:00
+LD-1456,R21,Grace Sullivan,,"territory match, round-robin share",2026-11-25T15:20:00
+LD-1457,R36,Sean Murphy,,"territory match, round-robin share",2026-11-25T15:24:00
+LD-1458,R10,Rahul Menon,,"territory match, round-robin share",2026-11-25T15:47:00
+LD-1459,R41,Chloe Bennett,,"territory match, round-robin share",2026-11-25T16:09:00
+LD-1460,R1,Alex Rivera,,named account match: keystonemarine.example -> Alex Rivera,2026-11-25T16:55:00
+LD-1461,R21,Grace Sullivan,,"territory match, round-robin share",2026-11-25T17:31:00
+LD-1462,R5,Priya Nair,,"territory match, round-robin share",2026-11-25T17:36:00
+LD-1463,R29,Tara Banerjee,,"territory match, round-robin share",2026-11-25T17:37:00
+LD-1464,R25,Fiona Grant,,"territory match, round-robin share",2026-11-25T18:04:00
+LD-1465,R5,Priya Nair,,"territory match, round-robin share",2026-11-25T18:10:00
+LD-1466,R21,Grace Sullivan,,"territory match, round-robin share",2026-11-25T18:24:00
+LD-1467,,,sales_manager_unassigned,out of territory,2026-11-25T18:26:00
+LD-1468,R30,Lars Berg,,"territory match, round-robin share",2026-11-25T18:28:00
+LD-1469,R44,Javier Ortiz,,"territory match, round-robin share",2026-11-25T18:48:00
+LD-1470,R26,Hassan Rahman,,"territory match, round-robin share",2026-11-25T19:15:00
+LD-1471,R20,Arjun Kapoor,,"territory match, round-robin share",2026-11-25T20:19:00
+LD-1472,R36,Sean Murphy,,named account match: ironbridgecafe.example -> Sean Murphy,2026-11-25T20:20:00
+LD-1473,R30,Lars Berg,,"territory match, round-robin share",2026-11-25T20:44:00
+LD-1474,R25,Fiona Grant,,"territory match, round-robin share",2026-11-25T20:46:00
+LD-1475,R5,Priya Nair,,"territory match, round-robin share",2026-11-25T21:05:00
+LD-1476,R30,Lars Berg,,named account match: westbrookprinting.example -> Lars Berg,2026-11-25T21:18:00
+LD-1477,R29,Tara Banerjee,,"territory match, round-robin share",2026-11-25T21:37:00
+LD-1478,R11,Hannah Feld,,"territory match, round-robin share",2026-11-25T23:23:00
+LD-1479,R12,Kenji Watanabe,,named account match: ironbridgeautobody.example -> Kenji Watanabe,2026-11-25T23:28:00
+LD-1480,R17,Megan Walsh,,named account match: seasideelectric.example -> Megan Walsh,2026-11-25T23:35:00
+LD-1481,R33,Yuki Sato,,"territory match, round-robin share",2026-11-26T00:29:00
+LD-1482,R17,Megan Walsh,,"territory match, round-robin share",2026-11-26T00:29:00
+LD-1483,R9,Sofia Marchetti,,"territory match, round-robin share",2026-11-26T00:47:00
+LD-1484,R35,Ingrid Larsen,,"territory match, round-robin share",2026-11-26T00:57:00
+LD-1485,R20,Arjun Kapoor,,"territory match, round-robin share",2026-11-26T00:58:00
+LD-1486,R14,Omar Haddad,,"territory match, round-robin share",2026-11-26T00:59:00
+LD-1487,R37,Leila Khalil,,"territory match, round-robin share",2026-11-26T02:07:00
+LD-1488,R34,Diego Reyes,,"territory match, round-robin share",2026-11-26T03:09:00
+LD-1489,R21,Grace Sullivan,,"account owner was unavailable; territory match, round-robin share",2026-11-26T04:00:00
+LD-1490,R42,Samir Farouk,,named account match: cornerstonemarine.example -> Samir Farouk,2026-11-26T04:56:00
+LD-1491,R43,Olivia Price,,"territory match, round-robin share",2026-11-26T05:52:00
+LD-1492,R25,Fiona Grant,,"territory match, round-robin share",2026-11-26T14:35:00
+LD-1493,R24,Nikhil Desai,,"territory match, round-robin share",2026-11-26T15:14:00
+LD-1494,R21,Grace Sullivan,,"territory match, round-robin share",2026-11-26T15:38:00
+LD-1495,R7,Ananya Iyer,,"territory match, round-robin share",2026-11-26T18:29:00
+LD-1496,R1,Alex Rivera,,named account match: unionbakery.example -> Alex Rivera,2026-11-26T20:03:00
+LD-1497,R5,Priya Nair,,"territory match, round-robin share",2026-11-26T23:02:00
+LD-1498,R10,Rahul Menon,,"territory match, round-robin share",2026-11-26T23:08:00
+LD-1499,R5,Priya Nair,,"territory match, round-robin share",2026-11-26T23:25:00
+LD-1500,R5,Priya Nair,,"territory match, round-robin share",2026-11-27T07:22:00
+LD-1501,R32,Andre Coleman,,"territory match, round-robin share",2026-11-27T07:35:00
+LD-1502,R16,Vikram Sethi,,"territory match, round-robin share",2026-11-27T15:27:00
+LD-1503,R29,Tara Banerjee,,"territory match, round-robin share",2026-11-27T16:32:00
+LD-1504,R12,Kenji Watanabe,,"territory match, round-robin share",2026-11-27T16:37:00
+LD-1505,R16,Vikram Sethi,,named account match: harborautobody.example -> Vikram Sethi,2026-11-27T16:43:00
+LD-1506,R25,Fiona Grant,,"territory match, round-robin share",2026-11-27T18:40:00
+LD-1507,R10,Rahul Menon,,named account match: maplemarine.example -> Rahul Menon,2026-11-27T18:40:00
+LD-1508,R11,Hannah Feld,,"territory match, round-robin share",2026-11-27T18:56:00
+LD-1509,R20,Arjun Kapoor,,"territory match, round-robin share",2026-11-27T23:10:00
+LD-1510,R18,Tunde Adeyemi,,"territory match, round-robin share",2026-11-28T01:01:00
+LD-1511,R13,Leticia Gomes,,"territory match, round-robin share",2026-11-28T03:47:00
+LD-1512,R4,Taylor Brooks,,named account match: ironbridgeaccounting.example -> Taylor Brooks,2026-11-28T04:27:00
+LD-1513,R33,Yuki Sato,,"territory match, round-robin share",2026-11-28T14:16:00
+LD-1514,R5,Priya Nair,,"territory match, round-robin share",2026-11-28T14:43:00
+LD-1515,R21,Grace Sullivan,,"territory match, round-robin share",2026-11-28T15:41:00
+LD-1516,R37,Leila Khalil,,"territory match, round-robin share",2026-11-28T16:57:00
+LD-1517,R1,Alex Rivera,,named account match: cornerstonefoods.example -> Alex Rivera,2026-11-28T17:02:00
+LD-1518,R16,Vikram Sethi,,"territory match, round-robin share",2026-11-28T19:29:00
+LD-1519,R9,Sofia Marchetti,,named account match: hillcrestelectric.example -> Sofia Marchetti,2026-11-28T21:27:00
+LD-1520,R5,Priya Nair,,"territory match, round-robin share",2026-11-28T23:53:00
+LD-1521,R5,Priya Nair,,"territory match, round-robin share",2026-11-29T16:11:00
+LD-1522,R10,Rahul Menon,,named account match: maplemarine.example -> Rahul Menon,2026-11-29T16:38:00
+LD-1523,R11,Hannah Feld,,named account match: lakeshorelogistics.example -> Hannah Feld,2026-11-29T17:20:00
+LD-1524,R11,Hannah Feld,,"territory match, round-robin share",2026-11-29T18:07:00
+LD-1525,R44,Javier Ortiz,,"territory match, round-robin share",2026-11-30T06:36:00
+LD-1526,R32,Andre Coleman,,"territory match, round-robin share",2026-11-30T07:31:00
+LD-1527,R17,Megan Walsh,,"account owner was unavailable; territory match, round-robin share",2026-11-30T14:00:00
+LD-1528,R7,Ananya Iyer,,"territory match, round-robin share",2026-11-30T14:08:00
+LD-1529,R10,Rahul Menon,,"territory match, round-robin share",2026-11-30T14:09:00
+LD-1530,R24,Nikhil Desai,,"territory match, round-robin share",2026-11-30T14:26:00
+LD-1531,R37,Leila Khalil,,"territory match, round-robin share",2026-11-30T14:52:00
+LD-1532,R5,Priya Nair,,"territory match, round-robin share",2026-11-30T14:54:00
+LD-1533,R35,Ingrid Larsen,,"territory match, round-robin share",2026-11-30T15:41:00
+LD-1534,R24,Nikhil Desai,,named account match: goldleafmarine.example -> Nikhil Desai,2026-11-30T16:10:00
+LD-1535,R24,Nikhil Desai,,named account match: riversidelandscaping.example -> Nikhil Desai,2026-11-30T16:35:00
+LD-1536,R7,Ananya Iyer,,named account match: westbrookmarine.example -> Ananya Iyer,2026-11-30T16:54:00
+LD-1537,R20,Arjun Kapoor,,"territory match, round-robin share",2026-11-30T16:57:00
+LD-1538,R10,Rahul Menon,,"territory match, round-robin share",2026-11-30T17:09:00
+LD-1539,R13,Leticia Gomes,,"territory match, round-robin share",2026-11-30T17:33:00
+LD-1540,R32,Andre Coleman,,"territory match, round-robin share",2026-11-30T18:14:00
+LD-1541,R18,Tunde Adeyemi,,"territory match, round-robin share",2026-11-30T18:21:00
+LD-1542,R37,Leila Khalil,,"territory match, round-robin share",2026-11-30T18:25:00
+LD-1543,R33,Yuki Sato,,"territory match, round-robin share",2026-11-30T18:40:00
+LD-1544,R20,Arjun Kapoor,,"territory match, round-robin share",2026-11-30T18:41:00
+LD-1545,R5,Priya Nair,,"account owner was unavailable; territory match, round-robin share",2026-11-30T18:51:00
+LD-1546,R44,Javier Ortiz,,"territory match, round-robin share",2026-11-30T18:56:00
+LD-1547,R43,Olivia Price,,"territory match, round-robin share",2026-11-30T19:17:00
+LD-1548,R28,Kofi Mensah,,"territory match, round-robin share",2026-11-30T19:47:00
+LD-1549,R44,Javier Ortiz,,"territory match, round-robin share",2026-11-30T19:49:00
+LD-1550,R40,Victor Santos,,"territory match, round-robin share",2026-11-30T20:03:00
+LD-1551,R5,Priya Nair,,"territory match, round-robin share",2026-11-30T20:05:00
+LD-1552,R5,Priya Nair,,"territory match, round-robin share",2026-11-30T20:12:00
+LD-1553,R30,Lars Berg,,"territory match, round-robin share",2026-11-30T20:27:00
+LD-1554,R14,Omar Haddad,,"territory match, round-robin share",2026-11-30T20:50:00
+LD-1555,R35,Ingrid Larsen,,"territory match, round-robin share",2026-11-30T21:17:00
+LD-1556,R4,Taylor Brooks,,"territory match, round-robin share",2026-11-30T21:27:00
+LD-1557,R37,Leila Khalil,,"territory match, round-robin share",2026-11-30T21:31:00
+LD-1558,R43,Olivia Price,,named account match: cedarviewdental.example -> Olivia Price,2026-11-30T21:41:00
+LD-1559,R5,Priya Nair,,"territory match, round-robin share",2026-11-30T22:01:00
+LD-1560,R20,Arjun Kapoor,,"territory match, round-robin share",2026-11-30T22:21:00
+LD-1561,R25,Fiona Grant,,named account match: brightpathbuilders.example -> Fiona Grant,2026-11-30T23:42:00
+LD-1562,R10,Rahul Menon,,"territory match, round-robin share",2026-12-01T00:26:00
+LD-1563,R20,Arjun Kapoor,,"territory match, round-robin share",2026-12-01T00:40:00
+LD-1564,R23,Rosa Morales,,named account match: northgateroofing.example -> Rosa Morales,2026-12-01T03:03:00
+LD-1565,R30,Lars Berg,,"territory match, round-robin share",2026-12-01T03:44:00
+LD-1566,R5,Priya Nair,,"territory match, round-robin share",2026-12-01T04:48:00
+LD-1567,R36,Sean Murphy,,named account match: fairhavenroofing.example -> Sean Murphy,2026-12-01T05:18:00
+LD-1568,R25,Fiona Grant,,"territory match, round-robin share",2026-12-01T06:24:00
+LD-1569,R21,Grace Sullivan,,"territory match, round-robin share",2026-12-01T12:39:00
+LD-1570,R10,Rahul Menon,,"territory match, round-robin share",2026-12-01T13:46:00
+LD-1571,R7,Ananya Iyer,,"territory match, round-robin share",2026-12-01T14:04:00
+LD-1572,R1,Alex Rivera,,"territory match, round-robin share",2026-12-01T14:05:00
+LD-1573,R10,Rahul Menon,,"territory match, round-robin share",2026-12-01T14:19:00
+LD-1574,R2,Jordan Blake,,"territory match, round-robin share",2026-12-01T14:20:00
+LD-1575,R37,Leila Khalil,,"territory match, round-robin share",2026-12-01T14:20:00
+LD-1576,R24,Nikhil Desai,,"account owner was unavailable; territory match, round-robin share",2026-12-01T14:32:00
+LD-1577,R30,Lars Berg,,"territory match, round-robin share",2026-12-01T14:32:00
+LD-1578,R26,Hassan Rahman,,"territory match, round-robin share",2026-12-01T14:41:00
+LD-1579,R21,Grace Sullivan,,"territory match, round-robin share",2026-12-01T14:43:00
+LD-1580,R4,Taylor Brooks,,named account match: harborfreightlines.example -> Taylor Brooks,2026-12-01T15:00:00
+LD-1581,R10,Rahul Menon,,"territory match, round-robin share",2026-12-01T15:32:00
+LD-1582,R27,Isabel Costa,,named account match: hillcrestfitness.example -> Isabel Costa,2026-12-01T15:38:00
+LD-1583,R23,Rosa Morales,,"territory match, round-robin share",2026-12-01T16:10:00
+LD-1584,R20,Arjun Kapoor,,"territory match, round-robin share",2026-12-01T16:41:00
+LD-1585,R11,Hannah Feld,,"territory match, round-robin share",2026-12-01T16:53:00
+LD-1586,R5,Priya Nair,,"territory match, round-robin share",2026-12-01T17:19:00
+LD-1587,R10,Rahul Menon,,"territory match, round-robin share",2026-12-01T17:25:00
+LD-1588,R12,Kenji Watanabe,,named account match: oaklineautobody.example -> Kenji Watanabe,2026-12-01T17:30:00
+LD-1589,R13,Leticia Gomes,,"territory match, round-robin share",2026-12-01T17:32:00
+LD-1590,R10,Rahul Menon,,"territory match, round-robin share",2026-12-01T17:39:00
+LD-1591,R5,Priya Nair,,"territory match, round-robin share",2026-12-01T17:43:00
+LD-1592,R5,Priya Nair,,"territory match, round-robin share",2026-12-01T17:49:00
+LD-1593,R10,Rahul Menon,,"account owner was unavailable; territory match, round-robin share",2026-12-01T17:49:00
+LD-1594,R5,Priya Nair,,"territory match, round-robin share",2026-12-01T18:09:00
+LD-1595,R6,Marcus Webb,,"territory match, round-robin share",2026-12-01T18:12:00
+LD-1596,R30,Lars Berg,,"territory match, round-robin share",2026-12-01T18:59:00
+LD-1597,R18,Tunde Adeyemi,,"territory match, round-robin share",2026-12-01T19:20:00
+LD-1598,R5,Priya Nair,,"territory match, round-robin share",2026-12-01T19:34:00
+LD-1599,R34,Diego Reyes,,"territory match, round-robin share",2026-12-01T19:43:00
+LD-1600,R10,Rahul Menon,,"territory match, round-robin share",2026-12-01T19:45:00
+LD-1601,R43,Olivia Price,,"territory match, round-robin share",2026-12-01T19:51:00
+LD-1602,R33,Yuki Sato,,"territory match, round-robin share",2026-12-01T20:42:00
+LD-1603,R34,Diego Reyes,,"territory match, round-robin share",2026-12-01T20:52:00
+LD-1604,R14,Omar Haddad,,"territory match, round-robin share",2026-12-01T20:55:00
+LD-1605,R37,Leila Khalil,,"account owner was unavailable; territory match, round-robin share",2026-12-01T21:31:00
+LD-1606,R5,Priya Nair,,"territory match, round-robin share",2026-12-01T21:43:00
+LD-1607,R5,Priya Nair,,"territory match, round-robin share",2026-12-01T21:53:00
+LD-1608,R43,Olivia Price,,"territory match, round-robin share",2026-12-02T00:17:00
+LD-1609,R16,Vikram Sethi,,"territory match, round-robin share",2026-12-02T00:36:00
+LD-1610,R5,Priya Nair,,"territory match, round-robin share",2026-12-02T04:36:00
+LD-1611,R5,Priya Nair,,"territory match, round-robin share",2026-12-02T07:30:00
+LD-1612,R24,Nikhil Desai,,"territory match, round-robin share",2026-12-02T11:27:00
+LD-1613,R34,Diego Reyes,,named account match: cedarviewbuilders.example -> Diego Reyes,2026-12-02T12:55:00
+LD-1614,R13,Leticia Gomes,,"territory match, round-robin share",2026-12-02T13:03:00
+LD-1615,R20,Arjun Kapoor,,"territory match, round-robin share",2026-12-02T13:19:00
+LD-1616,R37,Leila Khalil,,"territory match, round-robin share",2026-12-02T13:24:00
+LD-1617,R14,Omar Haddad,,"territory match, round-robin share",2026-12-02T14:01:00
+LD-1618,R44,Javier Ortiz,,"territory match, round-robin share",2026-12-02T14:15:00
+LD-1619,R7,Ananya Iyer,,"territory match, round-robin share",2026-12-02T14:22:00
+LD-1620,R18,Tunde Adeyemi,,"territory match, round-robin share",2026-12-02T14:37:00
+LD-1621,R19,Elena Novak,,"territory match, round-robin share",2026-12-02T15:18:00
+LD-1622,R10,Rahul Menon,,"territory match, round-robin share",2026-12-02T15:25:00
+LD-1623,R2,Jordan Blake,,named account match: bluewatertech.example -> Jordan Blake,2026-12-02T15:42:00
+LD-1624,R23,Rosa Morales,,named account match: bluewaterfoods.example -> Rosa Morales,2026-12-02T15:43:00
+LD-1625,R28,Kofi Mensah,,"territory match, round-robin share",2026-12-02T15:48:00
+LD-1626,R24,Nikhil Desai,,"territory match, round-robin share",2026-12-02T15:57:00
+LD-1627,R30,Lars Berg,,"territory match, round-robin share",2026-12-02T16:24:00
+LD-1628,R34,Diego Reyes,,"territory match, round-robin share",2026-12-02T16:27:00
+LD-1629,R42,Samir Farouk,,"territory match, round-robin share",2026-12-02T16:56:00
+LD-1630,R7,Ananya Iyer,,"territory match, round-robin share",2026-12-02T17:04:00
+LD-1631,R21,Grace Sullivan,,named account match: summitroofing.example -> Grace Sullivan,2026-12-02T17:19:00
+LD-1632,R5,Priya Nair,,"territory match, round-robin share",2026-12-02T17:23:00
+LD-1633,R20,Arjun Kapoor,,"territory match, round-robin share",2026-12-02T17:40:00
+LD-1634,R11,Hannah Feld,,"territory match, round-robin share",2026-12-02T17:41:00
+LD-1635,R14,Omar Haddad,,"territory match, round-robin share",2026-12-02T18:05:00
+LD-1636,R10,Rahul Menon,,"account owner was unavailable; territory match, round-robin share",2026-12-02T18:06:00
+LD-1637,R34,Diego Reyes,,"territory match, round-robin share",2026-12-02T18:34:00
+LD-1638,R7,Ananya Iyer,,"territory match, round-robin share",2026-12-02T19:09:00
+LD-1639,R42,Samir Farouk,,"territory match, round-robin share",2026-12-02T19:10:00
+LD-1640,R35,Ingrid Larsen,,"territory match, round-robin share",2026-12-02T19:14:00
+LD-1641,R10,Rahul Menon,,"territory match, round-robin share",2026-12-02T19:23:00
+LD-1642,R10,Rahul Menon,,"territory match, round-robin share",2026-12-02T19:32:00
+LD-1643,R40,Victor Santos,,"territory match, round-robin share",2026-12-02T19:47:00
+LD-1644,R19,Elena Novak,,named account match: granitetech.example -> Elena Novak,2026-12-02T21:14:00
+LD-1645,R5,Priya Nair,,"territory match, round-robin share",2026-12-02T21:26:00
+LD-1646,R5,Priya Nair,,"territory match, round-robin share",2026-12-02T21:27:00
+LD-1647,R30,Lars Berg,,"territory match, round-robin share",2026-12-02T21:40:00
+LD-1648,R10,Rahul Menon,,"territory match, round-robin share",2026-12-02T21:47:00
+LD-1649,R18,Tunde Adeyemi,,"territory match, round-robin share",2026-12-02T21:56:00
+LD-1650,R24,Nikhil Desai,,named account match: northgaterealty.example -> Nikhil Desai,2026-12-02T23:52:00
+LD-1651,R43,Olivia Price,,"territory match, round-robin share",2026-12-03T00:30:00
+LD-1652,R10,Rahul Menon,,"territory match, round-robin share",2026-12-03T00:56:00
+LD-1653,R4,Taylor Brooks,,"territory match, round-robin share",2026-12-03T01:02:00
+LD-1654,R44,Javier Ortiz,,"territory match, round-robin share",2026-12-03T01:02:00
+LD-1655,R36,Sean Murphy,,"territory match, round-robin share",2026-12-03T02:02:00
+LD-1656,R20,Arjun Kapoor,,"territory match, round-robin share",2026-12-03T02:21:00
+LD-1657,R4,Taylor Brooks,,named account match: lakeshorepharmacy.example -> Taylor Brooks,2026-12-03T02:29:00
+LD-1658,R34,Diego Reyes,,"territory match, round-robin share",2026-12-03T04:54:00
+LD-1659,R7,Ananya Iyer,,"territory match, round-robin share",2026-12-03T07:27:00
+LD-1660,R32,Andre Coleman,,named account match: northgatelaw.example -> Andre Coleman,2026-12-03T08:05:00
+LD-1661,R32,Andre Coleman,,"territory match, round-robin share",2026-12-03T10:01:00
+LD-1662,R10,Rahul Menon,,"territory match, round-robin share",2026-12-03T12:37:00
+LD-1663,R16,Vikram Sethi,,"territory match, round-robin share",2026-12-03T13:09:00
+LD-1664,R25,Fiona Grant,,"territory match, round-robin share",2026-12-03T13:57:00
+LD-1665,R27,Isabel Costa,,"territory match, round-robin share",2026-12-03T14:06:00
+LD-1666,R25,Fiona Grant,,"territory match, round-robin share",2026-12-03T14:16:00
+LD-1737,R30,Lars Berg,,named account match: westbrookprinting.example -> Lars Berg,2026-12-03T14:19:00
+LD-1733,R6,Marcus Webb,,"territory match, round-robin share",2026-12-03T14:23:00
+LD-1723,R35,Ingrid Larsen,,"territory match, round-robin share",2026-12-03T14:37:00
+LD-1667,R21,Grace Sullivan,,"territory match, round-robin share",2026-12-03T14:44:00
+LD-1668,R7,Ananya Iyer,,"territory match, round-robin share",2026-12-03T15:00:00
+LD-1669,R24,Nikhil Desai,,"territory match, round-robin share",2026-12-03T15:27:00
+LD-1714,R26,Hassan Rahman,,"territory match, round-robin share",2026-12-03T15:30:00
+LD-1670,R24,Nikhil Desai,,"territory match, round-robin share",2026-12-03T15:41:00
+LD-1738,R26,Hassan Rahman,,"territory match, round-robin share",2026-12-03T15:45:00
+LD-1671,R39,Anika Reddy,,named account match: lakeshorefoods.example -> Anika Reddy,2026-12-03T15:56:00
+LD-1724,R25,Fiona Grant,,"territory match, round-robin share",2026-12-03T16:05:00
+LD-1718,R17,Megan Walsh,,named account match: stonewallfoods.example -> Megan Walsh,2026-12-03T16:30:00
+LD-1729,R6,Marcus Webb,,"territory match, round-robin share",2026-12-03T16:50:00
+LD-1725,R11,Hannah Feld,,named account match: mapleaccounting.example -> Hannah Feld,2026-12-03T16:54:00
+LD-1740,R6,Marcus Webb,,"territory match, round-robin share",2026-12-03T17:17:00
+LD-1722,R16,Vikram Sethi,,"territory match, round-robin share",2026-12-03T17:23:00
+LD-1672,R32,Andre Coleman,,"territory match, round-robin share",2026-12-03T17:37:00
+LD-1673,R10,Rahul Menon,,"territory match, round-robin share",2026-12-03T17:42:00
+LD-1735,R6,Marcus Webb,,"territory match, round-robin share",2026-12-03T17:49:00
+LD-1674,R1,Alex Rivera,,"territory match, round-robin share",2026-12-03T17:50:00
+LD-1675,R10,Rahul Menon,,"territory match, round-robin share",2026-12-03T17:50:00
+LD-1676,R25,Fiona Grant,,"territory match, round-robin share",2026-12-03T18:00:00
+LD-1716,R23,Rosa Morales,,"territory match, round-robin share",2026-12-03T18:02:00
+LD-1719,R16,Vikram Sethi,,"territory match, round-robin share",2026-12-03T18:02:00
+LD-1726,R11,Hannah Feld,,named account match: mapleaccounting.example -> Hannah Feld,2026-12-03T18:07:00
+LD-1677,R25,Fiona Grant,,"territory match, round-robin share",2026-12-03T18:19:00
+LD-1728,R16,Vikram Sethi,,"territory match, round-robin share",2026-12-03T18:20:00
+LD-1739,R16,Vikram Sethi,,"territory match, round-robin share",2026-12-03T18:22:00
+LD-1678,R24,Nikhil Desai,,named account match: oaklinerealty.example -> Nikhil Desai,2026-12-03T18:26:00
+LD-1721,R20,Arjun Kapoor,,"territory match, round-robin share",2026-12-03T18:38:00
+LD-1717,R36,Sean Murphy,,"territory match, round-robin share",2026-12-03T18:50:00
+LD-1679,R37,Leila Khalil,,"territory match, round-robin share",2026-12-03T18:52:00
+LD-1680,R44,Javier Ortiz,,"territory match, round-robin share",2026-12-03T19:04:00
+LD-1681,R26,Hassan Rahman,,"territory match, round-robin share",2026-12-03T19:10:00
+LD-1682,R10,Rahul Menon,,"territory match, round-robin share",2026-12-03T19:31:00
+LD-1683,R42,Samir Farouk,,"territory match, round-robin share",2026-12-03T19:35:00
+LD-1684,R5,Priya Nair,,"territory match, round-robin share",2026-12-03T19:40:00
+LD-1685,R42,Samir Farouk,,"territory match, round-robin share",2026-12-03T19:53:00
+LD-1686,R18,Tunde Adeyemi,,"territory match, round-robin share",2026-12-03T20:02:00
+LD-1736,R6,Marcus Webb,,"territory match, round-robin share",2026-12-03T20:11:00
+LD-1731,R26,Hassan Rahman,,"territory match, round-robin share",2026-12-03T20:23:00
+LD-1687,R42,Samir Farouk,,"territory match, round-robin share",2026-12-03T20:24:00
+LD-1715,R26,Hassan Rahman,,"territory match, round-robin share",2026-12-03T20:30:00
+LD-1688,R23,Rosa Morales,,"account owner was unavailable; territory match, round-robin share",2026-12-03T20:38:00
+LD-1720,R26,Hassan Rahman,,"territory match, round-robin share",2026-12-03T20:44:00
+LD-1689,R5,Priya Nair,,"territory match, round-robin share",2026-12-03T20:45:00
+LD-1690,R5,Priya Nair,,"account owner was unavailable; territory match, round-robin share",2026-12-03T20:47:00
+LD-1691,R39,Anika Reddy,,"territory match, round-robin share",2026-12-03T20:48:00
+LD-1734,R20,Arjun Kapoor,,"territory match, round-robin share",2026-12-03T20:49:00
+LD-1692,R14,Omar Haddad,,"territory match, round-robin share",2026-12-03T21:01:00
+LD-1693,R6,Marcus Webb,,named account match: maplefoods.example -> Marcus Webb,2026-12-03T21:17:00
+LD-1694,R10,Rahul Menon,,"territory match, round-robin share",2026-12-03T21:25:00
+LD-1713,R16,Vikram Sethi,,"territory match, round-robin share",2026-12-03T21:38:00
+LD-1730,R44,Javier Ortiz,,named account match: redferndental.example -> Javier Ortiz,2026-12-03T21:39:00
+LD-1695,R30,Lars Berg,,"territory match, round-robin share",2026-12-03T21:41:00
+LD-1696,R25,Fiona Grant,,"territory match, round-robin share",2026-12-03T21:46:00
+LD-1732,R16,Vikram Sethi,,"territory match, round-robin share",2026-12-03T21:48:00
+LD-1697,R28,Kofi Mensah,,"territory match, round-robin share",2026-12-03T21:55:00
+LD-1727,R26,Hassan Rahman,,"territory match, round-robin share",2026-12-03T21:55:00
+LD-1698,R39,Anika Reddy,,"territory match, round-robin share",2026-12-03T21:57:00
+LD-1699,R16,Vikram Sethi,,"territory match, round-robin share",2026-12-03T22:52:00
+LD-1700,R12,Kenji Watanabe,,"territory match, round-robin share",2026-12-03T23:10:00
+LD-1701,R36,Sean Murphy,,"territory match, round-robin share",2026-12-04T00:08:00
+LD-1702,R27,Isabel Costa,,"territory match, round-robin share",2026-12-04T02:34:00
+LD-1703,R10,Rahul Menon,,"territory match, round-robin share",2026-12-04T08:35:00
+LD-1704,,,sales_manager_unassigned,out of territory,2026-12-04T08:56:00
+LD-1705,R28,Kofi Mensah,,"territory match, round-robin share",2026-12-04T13:03:00
+LD-1706,R20,Arjun Kapoor,,"territory match, round-robin share",2026-12-04T13:06:00
+LD-1707,R30,Lars Berg,,"territory match, round-robin share",2026-12-04T13:33:00
+LD-1708,R40,Victor Santos,,"territory match, round-robin share",2026-12-04T14:10:00
+LD-1709,R30,Lars Berg,,"territory match, round-robin share",2026-12-04T14:54:00
+LD-1710,R24,Nikhil Desai,,"territory match, round-robin share",2026-12-04T15:15:00
+LD-1711,R42,Samir Farouk,,"territory match, round-robin share",2026-12-04T15:36:00
+LD-1712,R20,Arjun Kapoor,,"territory match, round-robin share",2026-12-04T16:10:00
+LD-1741,R23,Rosa Morales,,named account match: graniteprinting.example -> Rosa Morales,2026-12-04T16:31:00
+LD-1742,R5,Priya Nair,,"territory match, round-robin share",2026-12-04T16:38:00
+LD-1743,R10,Rahul Menon,,"territory match, round-robin share",2026-12-04T16:56:00
+LD-1744,R18,Tunde Adeyemi,,"territory match, round-robin share",2026-12-04T17:33:00
+LD-1745,R14,Omar Haddad,,"territory match, round-robin share",2026-12-04T17:41:00
+LD-1746,R10,Rahul Menon,,"territory match, round-robin share",2026-12-04T17:51:00
+LD-1747,R14,Omar Haddad,,"account owner was unavailable; territory match, round-robin share",2026-12-04T18:00:00
+LD-1748,R11,Hannah Feld,,"territory match, round-robin share",2026-12-04T18:09:00
+LD-1749,R34,Diego Reyes,,"territory match, round-robin share",2026-12-04T18:39:00
+LD-1750,R30,Lars Berg,,"territory match, round-robin share",2026-12-04T18:57:00
+LD-1751,R30,Lars Berg,,"territory match, round-robin share",2026-12-04T18:59:00
+LD-1752,R18,Tunde Adeyemi,,"territory match, round-robin share",2026-12-04T19:44:00
+LD-1753,R29,Tara Banerjee,,named account match: harborlandscaping.example -> Tara Banerjee,2026-12-04T19:53:00
+LD-1754,R44,Javier Ortiz,,"territory match, round-robin share",2026-12-04T19:56:00
+LD-1755,R37,Leila Khalil,,"account owner was unavailable; territory match, round-robin share",2026-12-04T20:13:00
+LD-1756,R42,Samir Farouk,,"territory match, round-robin share",2026-12-04T20:22:00
+LD-1757,R27,Isabel Costa,,"territory match, round-robin share",2026-12-04T20:32:00
+LD-1758,R17,Megan Walsh,,"territory match, round-robin share",2026-12-04T20:39:00
+LD-1759,R23,Rosa Morales,,named account match: goldleafstorage.example -> Rosa Morales,2026-12-04T20:58:00
+LD-1760,R10,Rahul Menon,,"territory match, round-robin share",2026-12-04T20:58:00
+LD-1761,R19,Elena Novak,,"territory match, round-robin share",2026-12-04T21:13:00
+LD-1762,R18,Tunde Adeyemi,,"territory match, round-robin share",2026-12-04T21:18:00
+LD-1763,R33,Yuki Sato,,"territory match, round-robin share",2026-12-04T21:22:00
+LD-1764,R7,Ananya Iyer,,"territory match, round-robin share",2026-12-04T21:32:00
+LD-1765,R5,Priya Nair,,"territory match, round-robin share",2026-12-04T21:49:00
+LD-1766,R29,Tara Banerjee,,"territory match, round-robin share",2026-12-04T23:39:00
+LD-1767,R28,Kofi Mensah,,"territory match, round-robin share",2026-12-05T00:22:00
+LD-1768,,,sales_manager_unassigned,out of territory,2026-12-05T01:37:00
+LD-1769,R20,Arjun Kapoor,,"territory match, round-robin share",2026-12-05T01:44:00
+LD-1770,R20,Arjun Kapoor,,"territory match, round-robin share",2026-12-05T03:29:00
+LD-1771,R21,Grace Sullivan,,"territory match, round-robin share",2026-12-05T03:29:00
+LD-1772,R10,Rahul Menon,,"territory match, round-robin share",2026-12-05T04:40:00
+LD-1773,R20,Arjun Kapoor,,"territory match, round-robin share",2026-12-05T05:28:00
+LD-1774,R43,Olivia Price,,"territory match, round-robin share",2026-12-05T13:08:00
+LD-1775,R7,Ananya Iyer,,"territory match, round-robin share",2026-12-05T15:28:00
+LD-1776,R41,Chloe Bennett,,"territory match, round-robin share",2026-12-05T15:37:00
+LD-1777,R5,Priya Nair,,named account match: harborelectric.example -> Priya Nair,2026-12-05T17:18:00
+LD-1778,R44,Javier Ortiz,,"territory match, round-robin share",2026-12-05T17:20:00
+LD-1779,R25,Fiona Grant,,"territory match, round-robin share",2026-12-05T20:32:00
+LD-1780,R44,Javier Ortiz,,"territory match, round-robin share",2026-12-05T21:36:00
+LD-1781,R40,Victor Santos,,named account match: mapleplumbing.example -> Victor Santos,2026-12-06T02:27:00
+LD-1782,R21,Grace Sullivan,,"territory match, round-robin share",2026-12-06T04:09:00
+LD-1783,R25,Fiona Grant,,"territory match, round-robin share",2026-12-06T13:59:00
+LD-1784,R10,Rahul Menon,,"territory match, round-robin share",2026-12-06T14:20:00
+LD-1785,R39,Anika Reddy,,"territory match, round-robin share",2026-12-06T14:26:00
+LD-1786,R21,Grace Sullivan,,"territory match, round-robin share",2026-12-06T16:26:00
+LD-1787,R20,Arjun Kapoor,,"territory match, round-robin share",2026-12-06T16:39:00
+LD-1788,R10,Rahul Menon,,"territory match, round-robin share",2026-12-06T17:01:00
+LD-1789,R29,Tara Banerjee,,"territory match, round-robin share",2026-12-06T20:00:00
+LD-1790,R20,Arjun Kapoor,,"territory match, round-robin share",2026-12-07T01:26:00
