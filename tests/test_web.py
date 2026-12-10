@@ -103,6 +103,22 @@ def test_known_lead_appears_in_table(client):
         assert row["queue"] == first_row["queue"]
 
 
+def test_run_route_includes_rep_status_counts(client):
+    """active/on_leave rep counts come from the reps list already loaded
+    for the run -- checked here against starter/reps.json directly, not
+    trusted from the route."""
+    reps_data, _ = load_reps_and_accounts(REPS_JSON)
+    expected_active = sum(1 for r in reps_data if not r["on_leave"])
+    expected_on_leave = sum(1 for r in reps_data if r["on_leave"])
+
+    response = client.post("/run")
+    summary = response.get_json()["summary"]
+
+    assert summary["active_reps_count"] == expected_active
+    assert summary["on_leave_reps_count"] == expected_on_leave
+    assert summary["active_reps_count"] + summary["on_leave_reps_count"] == len(reps_data)
+
+
 def test_run_route_includes_lead_name(client):
     """lead_name is display-only (not part of the required CSV schema,
     see R-10/write_log) but must be correct: looked up independently from

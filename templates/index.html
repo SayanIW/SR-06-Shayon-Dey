@@ -28,6 +28,10 @@
     --card-assigned-2: #0ea5e9;
     --card-queued-1: #fb923c;
     --card-queued-2: #f43f5e;
+    --card-active-1: #0ea5e9;
+    --card-active-2: #06b6d4;
+    --card-onleave-1: #94a3b8;
+    --card-onleave-2: #64748b;
   }
 
   .empty-state .icon { font-size: 2.4rem; display: inline-block; }
@@ -42,6 +46,8 @@
   .stat-card.total { background: linear-gradient(135deg, var(--card-total-1), var(--card-total-2)); }
   .stat-card.assigned { background: linear-gradient(135deg, var(--card-assigned-1), var(--card-assigned-2)); }
   .stat-card.queued { background: linear-gradient(135deg, var(--card-queued-1), var(--card-queued-2)); }
+  .stat-card.active-reps { background: linear-gradient(135deg, var(--card-active-1), var(--card-active-2)); }
+  .stat-card.onleave-reps { background: linear-gradient(135deg, var(--card-onleave-1), var(--card-onleave-2)); }
   .stat-card .value { font-size: 2rem; font-weight: 800; line-height: 1.1; }
   .stat-card .label { font-size: .78rem; text-transform: uppercase; letter-spacing: .04em; opacity: .9; margin-top: 4px; }
 
@@ -168,6 +174,35 @@
       </div>
     </div>
 
+    <h2 class="h6 text-uppercase text-muted mb-2">Rep availability</h2>
+    <div class="row g-3 mb-4">
+      <div class="col-md-3">
+        <div class="card stat-card active-reps shadow-sm h-100" id="card-active-reps">
+          <div class="card-body">
+            <div class="value" id="stat-active-reps">0</div>
+            <div class="label">Active reps</div>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-3">
+        <div class="card stat-card onleave-reps shadow-sm h-100" id="card-onleave-reps">
+          <div class="card-body">
+            <div class="value" id="stat-onleave-reps">0</div>
+            <div class="label">On leave</div>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6">
+        <div class="card chart-card h-100" id="chart-card-reps">
+          <div class="card-body">
+            <h2 class="h6 text-uppercase text-muted mb-3">Active vs. on leave</h2>
+            <canvas id="reps-donut-chart" width="220" height="220"></canvas>
+            <div class="legend" id="reps-donut-legend"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
     <div class="d-flex flex-wrap align-items-center gap-2 mb-2">
       <input type="text" id="search" class="form-control" style="max-width: 360px;" placeholder="Search all columns...">
       <div class="btn-group" role="group" aria-label="Filter by status" id="status-filter">
@@ -240,6 +275,14 @@
   var barCanvas = document.getElementById("bar-chart");
   var barEmpty = document.getElementById("bar-empty");
   var barCard = document.getElementById("chart-card-bar");
+
+  var statActiveReps = document.getElementById("stat-active-reps");
+  var statOnLeaveReps = document.getElementById("stat-onleave-reps");
+  var cardActiveReps = document.getElementById("card-active-reps");
+  var cardOnLeaveReps = document.getElementById("card-onleave-reps");
+  var repsDonutCanvas = document.getElementById("reps-donut-chart");
+  var repsDonutLegend = document.getElementById("reps-donut-legend");
+  var repsChartCard = document.getElementById("chart-card-reps");
 
   var theadRow = document.getElementById("leads-thead-row");
   var tbody = document.getElementById("leads-tbody");
@@ -622,12 +665,14 @@
     emptyState.classList.add("d-none");
     dashboard.classList.add("visible");
 
-    [cardTotal, cardAssigned, cardQueued].forEach(function (card, i) {
+    [cardTotal, cardAssigned, cardQueued, cardActiveReps, cardOnLeaveReps].forEach(function (card, i) {
       setTimeout(function () { card.classList.add("shown"); }, i * 90);
     });
     animateCount(statTotal, summary.total_leads, 700);
     animateCount(statAssigned, summary.assigned_count, 700);
     animateCount(statQueued, summary.queued_count, 700);
+    animateCount(statActiveReps, summary.active_reps_count, 700);
+    animateCount(statOnLeaveReps, summary.on_leave_reps_count, 700);
 
     setTimeout(function () {
       donutCard.classList.add("shown");
@@ -656,6 +701,14 @@
       } else {
         barEmpty.hidden = false;
       }
+
+      repsChartCard.classList.add("shown");
+      var repsDonutData = [
+        { label: "Active", count: summary.active_reps_count, color: DONUT_COLORS[5] },
+        { label: "On leave", count: summary.on_leave_reps_count, color: DONUT_COLORS[7] }
+      ];
+      drawDonut(repsDonutCanvas, repsDonutData);
+      renderLegend(repsDonutLegend, repsDonutData);
     }, 500);
 
     setTimeout(function () {

@@ -68,6 +68,15 @@ def _stringify_row(row: dict) -> dict:
     return {key: ("" if value is None else str(value)) for key, value in row.items()}
 
 
+def _build_rep_status(reps: list[dict]) -> dict:
+    """Active vs on-leave counts, from the reps list already loaded for the
+    pipeline run -- not a new read, just a different summary over the same
+    data."""
+    active = sum(1 for rep in reps if not rep.get("on_leave"))
+    on_leave = sum(1 for rep in reps if rep.get("on_leave"))
+    return {"active_reps_count": active, "on_leave_reps_count": on_leave}
+
+
 def _build_summary(rows: list[dict]) -> dict:
     total_leads = len(rows)
 
@@ -148,6 +157,7 @@ def run_pipeline():
         rows.append(row)
 
     summary = _build_summary(rows)
+    summary.update(_build_rep_status(reps))
     return jsonify({"summary": summary, "rows": rows})
 
 
