@@ -83,6 +83,35 @@ def resolve_named_account(
     return ("fallback", "account owner was unavailable")
 
 
+def resolve_unassigned_reason(normalized_zip: str | None, eligible_reps_for_territory: list[dict]) -> str | None:
+    """
+    Determines whether a lead must be queued instead of assigned via
+    territory routing, and why.
+
+    Returns:
+      - "invalid zip format -- needs manual review" if normalized_zip is None
+        (the zip didn't match any known valid/fixable pattern during
+        normalization in src/normalize.py)
+      - "out of territory" if normalized_zip is valid but
+        eligible_reps_for_territory is empty (no eligible rep covers this
+        territory -- either nobody is assigned to it, or everyone who is
+        happens to be on leave)
+      - None if territory routing CAN proceed normally (zip is valid AND
+        at least one eligible rep covers the territory) -- caller should
+        NOT queue in this case, proceed to round-robin assignment instead
+    """
+    # Check normalized_zip first (priority order per requirements)
+    if normalized_zip is None:
+        return "invalid zip format -- needs manual review"
+
+    # Then check if there are any eligible reps for this territory
+    if not eligible_reps_for_territory:
+        return "out of territory"
+
+    # Territory routing can proceed
+    return None
+
+
 class WeightedRoundRobin:
     """
     Stateful smooth-weighted-round-robin selector, scoped per territory.
