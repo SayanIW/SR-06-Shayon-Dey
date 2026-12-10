@@ -37,12 +37,22 @@ from src.run import (
 
 PROJECT_ROOT = Path(__file__).resolve().parent.parent
 TEMPLATE_DIR = PROJECT_ROOT / "templates"
+STATIC_DIR = PROJECT_ROOT / "static"
 
 # Kept as an alias so anything (tests included) that wants to inspect the
 # regenerated file on disk has an obvious name to import.
 CSV_PATH = OUTPUT_CSV
 
-app = Flask(__name__, template_folder=str(TEMPLATE_DIR))
+# static_folder is set explicitly (rather than relying on Flask's default,
+# which resolves relative to this module's own directory, i.e. src/static)
+# so that the project-root-level static/ directory (vendored Bootstrap
+# assets) is actually served at /static/... regardless of how this module
+# is imported or run.
+app = Flask(
+    __name__,
+    template_folder=str(TEMPLATE_DIR),
+    static_folder=str(STATIC_DIR),
+)
 
 
 def _stringify_row(row: dict) -> dict:
