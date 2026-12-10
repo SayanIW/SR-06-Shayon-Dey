@@ -1,37 +1,57 @@
 """
 Optional, beyond-scope reporting dashboard for the lead-routing engine.
 
-This is a presentation layer ONLY. It does not assign leads, derive
-routing decisions, or write anything. It reads
-delivery/output/assignment_log.csv fresh on every request -- no caching,
-no database -- and renders a read-only summary + table view of it.
+Per DEC-006/DEC-007 (delivery/DECISION-LOG.md): this is still not a general
+write surface. `GET /` renders empty -- it never reads
+delivery/output/assignment_log.csv on page load. The one action route,
+`POST /run`, takes no user input whatsoever (no body/query/file is ever
+read) and does nothing but re-run the exact same already-tested pipeline
+from src/run.py against the exact same fixed starter/* files:
 
-Single source of truth: delivery/output/assignment_log.csv (produced by
-src/run.py). Do not re-derive assignments here.
+    load_leads -> load_reps_and_accounts -> run_batch -> write_log
+
+That pipeline logic is NOT reimplemented here -- it is imported and called
+directly. This route only (a) triggers that pipeline, (b) regenerates
+delivery/output/assignment_log.csv as a side effect (so the file on disk
+always matches what the CLI would produce), and (c) reshapes the fresh
+results into the same summary dict the old version used to compute from
+the CSV, returned as JSON for the frontend to render. Because the input
+files are fixed, every call is idempotent: same files in, byte-identical
+output out.
 """
 
-import csv
 from collections import Counter
 from pathlib import Path
 
-from flask import Flask, render_template
+from flask import Flask, jsonify, render_template
+
+from src.run import (
+    LEADS_CSV,
+    OUTPUT_CSV,
+    REPS_JSON,
+    load_leads,
+    load_reps_and_accounts,
+    run_batch,
+    write_log,
+)
 
 PROJECT_ROOT = Path(__file__).resolve().parent.parent
-CSV_PATH = PROJECT_ROOT / "delivery" / "output" / "assignment_log.csv"
 TEMPLATE_DIR = PROJECT_ROOT / "templates"
+
+# Kept as an alias so anything (tests included) that wants to inspect the
+# regenerated file on disk has an obvious name to import.
+CSV_PATH = OUTPUT_CSV
 
 app = Flask(__name__, template_folder=str(TEMPLATE_DIR))
 
 
-def _read_rows(csv_path: Path) -> list[dict]:
-    """Read the assignment log fresh. Returns [] if the file is missing
-    rather than raising, so the dashboard still renders (empty) rather
-    than 500ing before the first pipeline run."""
-    if not csv_path.exists():
-        return []
-    with open(csv_path, newline="") as f:
-        reader = csv.DictReader(f)
-        return list(reader)
+def _stringify_row(row: dict) -> dict:
+    """run_batch returns rows with real `None` for empty fields (matching
+    write_log's CSV behavior, where None renders as an empty cell). The
+    JSON/table-rendering side wants plain strings instead, consistent with
+    what reading the CSV back would have given the old version of this
+    route."""
+    return {key: ("" if value is None else str(value)) for key, value in row.items()}
 
 
 def _build_summary(rows: list[dict]) -> dict:
@@ -73,10 +93,31 @@ def _build_summary(rows: list[dict]) -> dict:
 
 @app.route("/", methods=["GET"])
 def index():
-    rows = _read_rows(CSV_PATH)
+    # Always the empty state (DEC-007): no CSV read, no stats, no table
+    # until the user explicitly triggers POST /run.
+    return render_template(
+        "index.html",
+        source_file="starter/leads_sample.csv",
+        source_lead_count=1790,
+    )
+
+
+@app.route("/run", methods=["POST"])
+def run_pipeline():
+    """Re-run the trusted batch pipeline on demand. Accepts no input of any
+    kind -- request.form/args/json/files are never touched, so there is
+    nothing here for a caller to inject or influence. Always loads the same
+    fixed starter/* files and overwrites delivery/output/assignment_log.csv
+    via the existing write_log, keeping the file in sync with what `python
+    -m src.run` would produce."""
+    leads = load_leads(LEADS_CSV)
+    reps, accounts = load_reps_and_accounts(REPS_JSON)
+    results = run_batch(leads, reps, accounts)
+    write_log(results, OUTPUT_CSV)
+
+    rows = [_stringify_row(result) for result in results]
     summary = _build_summary(rows)
-    columns = list(rows[0].keys()) if rows else []
-    return render_template("index.html", summary=summary, rows=rows, columns=columns)
+    return jsonify({"summary": summary, "rows": rows})
 
 
 if __name__ == "__main__":
