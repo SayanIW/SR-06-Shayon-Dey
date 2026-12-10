@@ -1,0 +1,4 @@
+#!/bin/sh
+# ai-first enforcement floor — generated; edit .ai-first/config.json, not this file
+
+exec node "$(git rev-parse --show-toplevel)/.ai-first/core/check.js" pre-commit

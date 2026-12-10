@@ -1,0 +1,22 @@
+#!/bin/sh
+# ai-first enforcement floor — generated; edit .ai-first/config.json, not this file
+# Shell builtins + git + node only (issue #30): no cat/coreutils, which some
+# Windows Git shells lack. Fails closed: no node, an unreadable ref list or a
+# crashed checker refuses the push.
+if ! command -v node >/dev/null 2>&1; then
+  echo "ai-first: node not found on PATH — push refused (pre-push check could not run). Install Node.js or fix PATH." >&2
+  exit 1
+fi
+# Byte-exact, linear-time copy of git's ref list; the trailing x keeps trailing
+# newlines that $(...) would strip, and proves node finished.
+refs=$(node -e 'process.stdin.pipe(process.stdout)' && echo x)
+case $refs in
+  *x) refs=${refs%x} ;;
+  *) echo "ai-first: could not read the ref list — push refused." >&2; exit 1 ;;
+esac
+
+printf '%s' "$refs" | node "$(git rev-parse --show-toplevel)/.ai-first/core/check.js" pre-push "$@"
+status=$?
+[ "$status" -eq 0 ] && exit 0
+[ "$status" -eq 1 ] || echo "ai-first: pre-push checker failed (exit $status) — push refused." >&2
+exit 1

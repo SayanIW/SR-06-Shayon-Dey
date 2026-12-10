@@ -1,0 +1,10 @@
+{
+  "tier": "lite",
+  "brownfield": false,
+  "version": "0.17.5",
+  "lean": false,
+  "gitignoreRuntime": false,
+  "noAgentsMd": false,
+  "orgPrompt": false,
+  "chainHooksPath": ""
+}
