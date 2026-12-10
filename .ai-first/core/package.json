@@ -1,0 +1,4 @@
+{
+  "//": "BUG-012: this folder is copied into product repos as .ai-first/core. Its scripts are CommonJS; this keeps them CommonJS when the product package.json says \"type\": \"module\". No name or version: not a package.",
+  "type": "commonjs"
+}
