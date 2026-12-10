@@ -103,6 +103,24 @@ def test_known_lead_appears_in_table(client):
         assert row["queue"] == first_row["queue"]
 
 
+def test_run_route_includes_lead_name(client):
+    """lead_name is display-only (not part of the required CSV schema,
+    see R-10/write_log) but must be correct: looked up independently from
+    starter/leads_sample.csv, not trusted from the route."""
+    leads = load_leads(LEADS_CSV)
+    leads_by_id = {lead["lead_id"]: lead for lead in leads}
+
+    response = client.post("/run")
+    rows = response.get_json()["rows"]
+
+    checked = 0
+    for row in rows[:20]:
+        expected_name = leads_by_id[row["lead_id"]]["name"]
+        assert row["lead_name"] == expected_name
+        checked += 1
+    assert checked == 20
+
+
 def test_run_route_matches_cli_pipeline(client):
     """The route must not duplicate/drift from the pipeline logic -- its
     JSON response, decoded, must match calling run_batch directly with the

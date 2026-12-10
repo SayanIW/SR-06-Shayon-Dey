@@ -53,6 +53,10 @@ app = Flask(
     template_folder=str(TEMPLATE_DIR),
     static_folder=str(STATIC_DIR),
 )
+# Flask's jsonify sorts dict keys alphabetically by default -- disabled so
+# the deliberate lead_id/lead_name-first column order in run_pipeline()
+# below actually reaches the frontend instead of being silently re-sorted.
+app.json.sort_keys = False
 
 
 def _stringify_row(row: dict) -> dict:
@@ -125,7 +129,24 @@ def run_pipeline():
     results = run_batch(leads, reps, accounts)
     write_log(results, OUTPUT_CSV)
 
-    rows = [_stringify_row(result) for result in results]
+    # lead_name is display-only, added here for the viewer -- NOT part of
+    # delivery/output/assignment_log.csv's schema (write_log above already
+    # wrote the file using the original, unenriched `results`, so R-10's
+    # required CSV format is untouched). Looked up from the same `leads`
+    # list already loaded above, not a new read. Inserted right after
+    # lead_id (dict order = column order downstream) so it displays next
+    # to the lead ID, not tacked on at the end.
+    leads_by_id = {lead["lead_id"]: lead for lead in leads}
+    rows = []
+    for result in results:
+        stringified = _stringify_row(result)
+        row = {"lead_id": stringified["lead_id"]}
+        row["lead_name"] = leads_by_id.get(result["lead_id"], {}).get("name", "")
+        for key, value in stringified.items():
+            if key != "lead_id":
+                row[key] = value
+        rows.append(row)
+
     summary = _build_summary(rows)
     return jsonify({"summary": summary, "rows": rows})
 
