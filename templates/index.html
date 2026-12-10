@@ -53,7 +53,12 @@
   .legend-swatch { width: 10px; height: 10px; border-radius: 2px; display: inline-block; }
 
   /* The table scrolls within its own box; the page itself stays compact. */
-  .leads-scroll { max-height: 520px; overflow-y: auto; }
+  /* scrollbar-gutter keeps the layout width stable whether or not a
+     scrollbar is actually needed -- without it, switching to a page size
+     short enough to fit (e.g. 10 rows) makes the scrollbar disappear and
+     the content jump, reading as a "flash". */
+  .leads-scroll { max-height: 520px; overflow-y: auto; scrollbar-gutter: stable; }
+  table.leads tbody tr.no-anim { opacity: 1; animation: none; }
   table.leads thead th {
     position: sticky;
     top: 0;
@@ -145,7 +150,7 @@
       <div class="col-md-6">
         <div class="card chart-card h-100" id="chart-card-donut">
           <div class="card-body">
-            <h2 class="h6 text-uppercase text-muted mb-3">Queue reason breakdown</h2>
+            <h2 class="h6 text-uppercase text-muted mb-3">Assigned vs. unassigned</h2>
             <canvas id="donut-chart" width="260" height="260"></canvas>
             <div class="legend" id="donut-legend"></div>
             <p class="text-muted small fst-italic mb-0" id="donut-empty" hidden>No queued leads.</p>
@@ -328,13 +333,23 @@
     var maxCount = Math.max.apply(null, data.map(function (d) { return d.count; }));
     if (maxCount === 0) maxCount = 1;
 
-    var leftPad = 90, rightPad = 16, topPad = 8, bottomPad = 8;
+    ctx.font = "11px -apple-system, Segoe UI, Roboto, sans-serif";
+    ctx.textBaseline = "middle";
+
+    // rightPad must actually fit the widest count label + the 6px gap
+    // before it -- a fixed guess (the previous bug) clips the label for
+    // whichever bar reaches closest to full width, since that's exactly
+    // where there's least room left before the canvas edge.
+    var maxLabelWidth = 0;
+    for (var m = 0; m < data.length; m++) {
+      var labelWidth = ctx.measureText(String(data[m].count)).width;
+      if (labelWidth > maxLabelWidth) maxLabelWidth = labelWidth;
+    }
+
+    var leftPad = 90, rightPad = maxLabelWidth + 6 + 6, topPad = 8, bottomPad = 8;
     var chartWidth = w - leftPad - rightPad;
     var rowHeight = (h - topPad - bottomPad) / data.length;
     var barHeight = Math.max(6, rowHeight * 0.6);
-
-    ctx.font = "11px -apple-system, Segoe UI, Roboto, sans-serif";
-    ctx.textBaseline = "middle";
 
     for (var i = 0; i < data.length; i++) {
       var rowCenter = topPad + rowHeight * i + rowHeight / 2;
@@ -400,7 +415,7 @@
     });
 
     sortState = { colIndex: -1, ascending: true };
-    applyFilter();
+    applyFilter(true); // fresh reveal (new run) -- animate the first paint
   }
 
   // A row is "assigned" when its queue cell is empty, "queued" (unassigned)
@@ -423,14 +438,14 @@
   // currently-visible page), then reset to page 1. This is what makes
   // search behave correctly across all 1790+ rows, not just the page
   // on screen.
-  function applyFilter() {
+  function applyFilter(animate) {
     var needle = searchBox.value.trim().toLowerCase();
     filteredRows = allRows.filter(function (cells) { return rowMatches(cells, needle); });
     currentPage = 1;
-    renderPage();
+    renderPage(animate === true);
   }
 
-  function renderPage() {
+  function renderPage(animate) {
     var total = filteredRows.length;
     var totalPages = Math.max(1, Math.ceil(total / PAGE_SIZE));
     if (currentPage > totalPages) currentPage = totalPages;
@@ -444,10 +459,19 @@
     var frag = document.createDocumentFragment();
     pageRows.forEach(function (cells, i) {
       var tr = document.createElement("tr");
-      tr.style.animationDelay = (Math.min(i, 40) * 12) + "ms";
+      if (animate) {
+        tr.style.animationDelay = (Math.min(i, 40) * 12) + "ms";
+      } else {
+        // Page/sort/filter/page-size changes on an already-revealed table
+        // render instantly -- re-triggering the fade-in on every such
+        // interaction, combined with the scrollbar appearing/disappearing
+        // as row count changes, is what read as "flashing".
+        tr.classList.add("no-anim");
+      }
       cells.forEach(function (text) {
         var td = document.createElement("td");
         td.textContent = text;
+        if (text) td.title = text; // full value on hover, for cells truncated by text-overflow: ellipsis
         tr.appendChild(td);
       });
       frag.appendChild(tr);
@@ -609,12 +633,13 @@
       donutCard.classList.add("shown");
       barCard.classList.add("shown");
 
-      if (summary.by_queue_reason.length) {
+      if (summary.total_leads > 0) {
         donutEmpty.hidden = true;
         donutCanvas.hidden = false;
-        var donutData = summary.by_queue_reason.map(function (item, i) {
-          return { label: item.reason || "(no reason)", count: item.count, color: DONUT_COLORS[i % DONUT_COLORS.length] };
-        });
+        var donutData = [
+          { label: "Assigned", count: summary.assigned_count, color: DONUT_COLORS[3] },
+          { label: "Unassigned", count: summary.queued_count, color: DONUT_COLORS[1] }
+        ];
         drawDonut(donutCanvas, donutData);
         renderLegend(donutLegend, donutData);
       } else {
