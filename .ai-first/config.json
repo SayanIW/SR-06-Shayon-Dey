@@ -6,5 +6,7 @@
   "gitignoreRuntime": false,
   "noAgentsMd": false,
   "orgPrompt": false,
-  "chainHooksPath": ""
+  "chainHooksPath": "",
+  "srcGlobs": ["src/**"],
+  "testGlobs": ["tests/**"]
 }

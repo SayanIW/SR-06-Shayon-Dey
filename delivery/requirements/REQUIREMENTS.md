@@ -1,5 +1,15 @@
 # Requirements
 
-| ID | Requirement | Source (SOW / client answer / assumption) | Acceptance test |
+| ID | Requirement | Source | Acceptance test |
 |---|---|---|---|
-| R-1 |  |  |  |
+| R-1 | Every lead is either assigned to a rep or explicitly queued, with a recorded reason — no lead is silently dropped | SOW acceptance: "each sample lead is assigned to a rep with a recorded reason" | For every lead in `leads_sample.csv`, the assignment log has exactly one row with a non-empty reason |
+| R-2 | A lead whose email domain matches a named account, with an available owner, is assigned to that owner regardless of territory | Client answer, Q2 | Leads matching a valid, available account owner assign to that owner even outside their normal territory |
+| R-3 | When an account domain is listed more than once with different owners, the later-listed entry is the current one | Client answer, Q6 | Duplicate-domain fixtures resolve to the later entry's owner |
+| R-4 | If a named-account owner is on leave or missing from the roster, the lead falls through to normal territory routing (never held), and the log notes "account owner was unavailable" | Client answer, Q4 | Leads with an on-leave or missing-from-roster owner route via territory, with the unavailable note in the reason |
+| R-5 | A rep is eligible for assignment only if they are not on leave | Data (`reps.json.on_leave`), unopposed in every client answer | Eligibility check excludes all `on_leave: true` reps |
+| R-6 | An eligible lead is routed to a rep whose territory covers its zip-prefix, chosen by weighted round-robin where weight = rep capacity (a fixed share, not current workload) | Client answer, Q1 and Q5 (corrected) | Over many leads in one territory, assignment ratio approximates each rep's capacity share |
+| R-7 | If no eligible rep covers a lead's territory, the lead is queued to the sales manager's unassigned queue, reason "out of territory" | Client answer, Q3 | Leads with no territory coverage land in the queue with that exact reason text |
+| R-8 | Zip codes are normalized before matching: 4-digit → zero-padded to 5; ZIP+4 → truncated to 5 digits; anything else is flagged invalid and queued, not guessed | Our decision (DEC-002, DEC-004), grounded in the data audit | Normalization unit tests for each known pattern, plus an invalid-format fallback test |
+| R-9 | Leads are processed in chronological order (`received_at` ascending), with both ISO and US date formats parsed to one canonical value first | ASSUMPTION (DEC-003) — implementation necessity, not asked of the client | Both date formats parse to the same sortable value; processing order test |
+| R-10 | Every assignment outcome (including queued ones) is written to one readable log — lead ID, assigned rep or queue, reason, timestamp | SOW acceptance: "assignment log visible to managers"; README's own wording ("log") | Log output contains all required fields for every lead, in a human-readable format |
+| R-11 | The assignment logic is a pure function (one lead in, one result out), callable in a batch loop today or per-lead in a future live feed | Our scoping decision (`sales/COMMERCIAL.md`), stated to the client, unopposed | The core function produces an identical result whether called inside a batch loop or individually |
