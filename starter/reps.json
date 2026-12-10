@@ -1,0 +1,1267 @@
+{
+  "reps": [
+    {
+      "id": "R1",
+      "name": "Alex Rivera",
+      "territories": [
+        "021",
+        "100"
+      ],
+      "capacity": 3,
+      "on_leave": false
+    },
+    {
+      "id": "R2",
+      "name": "Jordan Blake",
+      "territories": [
+        "021"
+      ],
+      "capacity": 1,
+      "on_leave": false
+    },
+    {
+      "id": "R3",
+      "name": "Sam Chen",
+      "territories": [
+        "021",
+        "100"
+      ],
+      "capacity": 2,
+      "on_leave": true
+    },
+    {
+      "id": "R4",
+      "name": "Taylor Brooks",
+      "territories": [
+        "100",
+        "606"
+      ],
+      "capacity": 2,
+      "on_leave": false
+    },
+    {
+      "id": "R5",
+      "name": "Priya Nair",
+      "territories": [
+        "010",
+        "011",
+        "013",
+        "014",
+        "016",
+        "017",
+        "018",
+        "019",
+        "020",
+        "021",
+        "022",
+        "023",
+        "024",
+        "026",
+        "028",
+        "029",
+        "030",
+        "031",
+        "038"
+      ],
+      "capacity": 4,
+      "on_leave": false
+    },
+    {
+      "id": "R6",
+      "name": "Marcus Webb",
+      "territories": [
+        "060",
+        "061",
+        "062",
+        "064",
+        "065",
+        "066",
+        "068",
+        "069"
+      ],
+      "capacity": 2,
+      "on_leave": false
+    },
+    {
+      "id": "R7",
+      "name": "Ananya Iyer",
+      "territories": [
+        "070",
+        "071",
+        "072",
+        "073",
+        "074",
+        "075",
+        "076"
+      ],
+      "capacity": 3,
+      "on_leave": false
+    },
+    {
+      "id": "R8",
+      "name": "Daniel Okafor",
+      "territories": [
+        "077",
+        "078",
+        "079",
+        "089"
+      ],
+      "capacity": 5,
+      "on_leave": true
+    },
+    {
+      "id": "R9",
+      "name": "Sofia Marchetti",
+      "territories": [
+        "081",
+        "083",
+        "084",
+        "085",
+        "086"
+      ],
+      "capacity": 1,
+      "on_leave": false
+    },
+    {
+      "id": "R10",
+      "name": "Rahul Menon",
+      "territories": [
+        "100",
+        "101",
+        "102",
+        "103",
+        "104",
+        "110",
+        "111",
+        "112",
+        "113",
+        "114",
+        "116"
+      ],
+      "capacity": 4,
+      "on_leave": false
+    },
+    {
+      "id": "R11",
+      "name": "Hannah Feld",
+      "territories": [
+        "115",
+        "117",
+        "118",
+        "119"
+      ],
+      "capacity": 2,
+      "on_leave": false
+    },
+    {
+      "id": "R12",
+      "name": "Kenji Watanabe",
+      "territories": [
+        "105",
+        "106",
+        "107",
+        "108",
+        "109",
+        "125",
+        "126"
+      ],
+      "capacity": 2,
+      "on_leave": false
+    },
+    {
+      "id": "R13",
+      "name": "Leticia Gomes",
+      "territories": [
+        "606",
+        "607"
+      ],
+      "capacity": 3,
+      "on_leave": false
+    },
+    {
+      "id": "R14",
+      "name": "Omar Haddad",
+      "territories": [
+        "600",
+        "601",
+        "602",
+        "603",
+        "605"
+      ],
+      "capacity": 3,
+      "on_leave": false
+    },
+    {
+      "id": "R15",
+      "name": "Claire Dubois",
+      "territories": [
+        "011",
+        "016",
+        "017",
+        "020",
+        "022",
+        "023",
+        "028",
+        "031",
+        "038"
+      ],
+      "capacity": 5,
+      "on_leave": true
+    },
+    {
+      "id": "R16",
+      "name": "Vikram Sethi",
+      "territories": [
+        "060",
+        "064",
+        "065",
+        "066",
+        "068",
+        "069"
+      ],
+      "capacity": 3,
+      "on_leave": false
+    },
+    {
+      "id": "R17",
+      "name": "Megan Walsh",
+      "territories": [
+        "070",
+        "073",
+        "075"
+      ],
+      "capacity": 1,
+      "on_leave": false
+    },
+    {
+      "id": "R18",
+      "name": "Tunde Adeyemi",
+      "territories": [
+        "077",
+        "078",
+        "079",
+        "088",
+        "089"
+      ],
+      "capacity": 4,
+      "on_leave": false
+    },
+    {
+      "id": "R19",
+      "name": "Elena Novak",
+      "territories": [
+        "080",
+        "083",
+        "084",
+        "085",
+        "086"
+      ],
+      "capacity": 3,
+      "on_leave": false
+    },
+    {
+      "id": "R20",
+      "name": "Arjun Kapoor",
+      "territories": [
+        "100",
+        "101",
+        "102",
+        "104",
+        "110",
+        "111",
+        "112",
+        "113",
+        "114",
+        "116"
+      ],
+      "capacity": 3,
+      "on_leave": false
+    },
+    {
+      "id": "R21",
+      "name": "Grace Sullivan",
+      "territories": [
+        "115",
+        "117",
+        "118",
+        "119"
+      ],
+      "capacity": 4,
+      "on_leave": false
+    },
+    {
+      "id": "R22",
+      "name": "Wei Zhang",
+      "territories": [
+        "105",
+        "108",
+        "109"
+      ],
+      "capacity": 5,
+      "on_leave": true
+    },
+    {
+      "id": "R23",
+      "name": "Rosa Morales",
+      "territories": [
+        "606",
+        "608"
+      ],
+      "capacity": 2,
+      "on_leave": false
+    },
+    {
+      "id": "R24",
+      "name": "Nikhil Desai",
+      "territories": [
+        "601",
+        "602",
+        "603",
+        "605"
+      ],
+      "capacity": 4,
+      "on_leave": false
+    },
+    {
+      "id": "R25",
+      "name": "Fiona Grant",
+      "territories": [
+        "011",
+        "016",
+        "017",
+        "019",
+        "020",
+        "022",
+        "024",
+        "026",
+        "028",
+        "029",
+        "030",
+        "031"
+      ],
+      "capacity": 3,
+      "on_leave": false
+    },
+    {
+      "id": "R26",
+      "name": "Hassan Rahman",
+      "territories": [
+        "060",
+        "061",
+        "062",
+        "066",
+        "068"
+      ],
+      "capacity": 4,
+      "on_leave": false
+    },
+    {
+      "id": "R27",
+      "name": "Isabel Costa",
+      "territories": [
+        "070",
+        "071",
+        "072",
+        "073",
+        "075",
+        "076"
+      ],
+      "capacity": 1,
+      "on_leave": false
+    },
+    {
+      "id": "R28",
+      "name": "Kofi Mensah",
+      "territories": [
+        "077",
+        "078",
+        "079",
+        "088",
+        "089"
+      ],
+      "capacity": 2,
+      "on_leave": false
+    },
+    {
+      "id": "R29",
+      "name": "Tara Banerjee",
+      "territories": [
+        "080",
+        "082",
+        "083",
+        "084",
+        "085",
+        "086"
+      ],
+      "capacity": 4,
+      "on_leave": false
+    },
+    {
+      "id": "R30",
+      "name": "Lars Berg",
+      "territories": [
+        "100",
+        "101",
+        "102",
+        "103",
+        "110",
+        "112",
+        "113",
+        "114",
+        "116"
+      ],
+      "capacity": 2,
+      "on_leave": false
+    },
+    {
+      "id": "R31",
+      "name": "Maya Cohen",
+      "territories": [
+        "115",
+        "119"
+      ],
+      "capacity": 5,
+      "on_leave": true
+    },
+    {
+      "id": "R32",
+      "name": "Andre Coleman",
+      "territories": [
+        "105",
+        "106",
+        "107",
+        "108",
+        "125",
+        "126"
+      ],
+      "capacity": 4,
+      "on_leave": false
+    },
+    {
+      "id": "R33",
+      "name": "Yuki Sato",
+      "territories": [
+        "607",
+        "608"
+      ],
+      "capacity": 4,
+      "on_leave": false
+    },
+    {
+      "id": "R34",
+      "name": "Diego Reyes",
+      "territories": [
+        "600",
+        "602",
+        "604",
+        "605"
+      ],
+      "capacity": 4,
+      "on_leave": false
+    },
+    {
+      "id": "R35",
+      "name": "Ingrid Larsen",
+      "territories": [
+        "010",
+        "013",
+        "014",
+        "017",
+        "018",
+        "020",
+        "021",
+        "022",
+        "023",
+        "026",
+        "028",
+        "030",
+        "038"
+      ],
+      "capacity": 2,
+      "on_leave": false
+    },
+    {
+      "id": "R36",
+      "name": "Sean Murphy",
+      "territories": [
+        "060",
+        "061",
+        "062",
+        "064",
+        "065",
+        "066",
+        "069"
+      ],
+      "capacity": 1,
+      "on_leave": false
+    },
+    {
+      "id": "R37",
+      "name": "Leila Khalil",
+      "territories": [
+        "071",
+        "072",
+        "073",
+        "074",
+        "075",
+        "076"
+      ],
+      "capacity": 4,
+      "on_leave": false
+    },
+    {
+      "id": "R38",
+      "name": "Ben Hughes",
+      "territories": [
+        "078",
+        "079",
+        "088",
+        "089"
+      ],
+      "capacity": 5,
+      "on_leave": true
+    },
+    {
+      "id": "R39",
+      "name": "Anika Reddy",
+      "territories": [
+        "080",
+        "081",
+        "082",
+        "083",
+        "084",
+        "085",
+        "086"
+      ],
+      "capacity": 2,
+      "on_leave": false
+    },
+    {
+      "id": "R40",
+      "name": "Victor Santos",
+      "territories": [
+        "101",
+        "103",
+        "104",
+        "110",
+        "116"
+      ],
+      "capacity": 1,
+      "on_leave": false
+    },
+    {
+      "id": "R41",
+      "name": "Chloe Bennett",
+      "territories": [
+        "117",
+        "119"
+      ],
+      "capacity": 1,
+      "on_leave": false
+    },
+    {
+      "id": "R42",
+      "name": "Samir Farouk",
+      "territories": [
+        "105",
+        "106",
+        "107",
+        "108",
+        "109",
+        "125",
+        "126"
+      ],
+      "capacity": 4,
+      "on_leave": false
+    },
+    {
+      "id": "R43",
+      "name": "Olivia Price",
+      "territories": [
+        "606",
+        "608"
+      ],
+      "capacity": 4,
+      "on_leave": false
+    },
+    {
+      "id": "R44",
+      "name": "Javier Ortiz",
+      "territories": [
+        "600",
+        "601",
+        "602",
+        "604",
+        "605"
+      ],
+      "capacity": 3,
+      "on_leave": false
+    }
+  ],
+  "accounts": [
+    {
+      "domain": "harborfreightlines.example",
+      "owner": "R4"
+    },
+    {
+      "domain": "cedarviewdental.example",
+      "owner": "R43"
+    },
+    {
+      "domain": "ironbridgelaw.example",
+      "owner": "R2"
+    },
+    {
+      "domain": "northgatelaw.example",
+      "owner": "R32"
+    },
+    {
+      "domain": "silverpinemotors.example",
+      "owner": "R27"
+    },
+    {
+      "domain": "riversidelandscaping.example",
+      "owner": "R24"
+    },
+    {
+      "domain": "northgatepharmacy.example",
+      "owner": "R25"
+    },
+    {
+      "domain": "pinecrestroofing.example",
+      "owner": "R40"
+    },
+    {
+      "domain": "unionstorage.example",
+      "owner": "R12"
+    },
+    {
+      "domain": "seasidebakery.example",
+      "owner": "R1"
+    },
+    {
+      "domain": "lakeshorepharmacy.example",
+      "owner": "R4"
+    },
+    {
+      "domain": "unionlaw.example",
+      "owner": "R32"
+    },
+    {
+      "domain": "westbrookdesign.example",
+      "owner": "R23"
+    },
+    {
+      "domain": "fairhavenroofing.example",
+      "owner": "R36"
+    },
+    {
+      "domain": "mapleaccounting.example",
+      "owner": "R11"
+    },
+    {
+      "domain": "northgateelectric.example",
+      "owner": "R14"
+    },
+    {
+      "domain": "northgatemarine.example",
+      "owner": "R9"
+    },
+    {
+      "domain": "oaklinefitness.example",
+      "owner": "R25"
+    },
+    {
+      "domain": "redfernbuilders.example",
+      "owner": "R6"
+    },
+    {
+      "domain": "ironbridgeaccounting.example",
+      "owner": "R4"
+    },
+    {
+      "domain": "northgatestorage.example",
+      "owner": "R33"
+    },
+    {
+      "domain": "goldleafautobody.example",
+      "owner": "R13"
+    },
+    {
+      "domain": "unionautobody.example",
+      "owner": "R8"
+    },
+    {
+      "domain": "brightpathlogistics.example",
+      "owner": "R47"
+    },
+    {
+      "domain": "westbrookrealty.example",
+      "owner": "R37"
+    },
+    {
+      "domain": "ironbridgerealty.example",
+      "owner": "R47"
+    },
+    {
+      "domain": "hillcrestroofing.example",
+      "owner": "R11"
+    },
+    {
+      "domain": "ironbridgeautobody.example",
+      "owner": "R12"
+    },
+    {
+      "domain": "lakeshorefoods.example",
+      "owner": "R39"
+    },
+    {
+      "domain": "pinecrestbuilders.example",
+      "owner": "R9"
+    },
+    {
+      "domain": "silverpinedental.example",
+      "owner": "R28"
+    },
+    {
+      "domain": "harborconsulting.example",
+      "owner": "R41"
+    },
+    {
+      "domain": "harborautobody.example",
+      "owner": "R16"
+    },
+    {
+      "domain": "riversideautobody.example",
+      "owner": "R12"
+    },
+    {
+      "domain": "brightpathbuilders.example",
+      "owner": "R25"
+    },
+    {
+      "domain": "stonewallroofing.example",
+      "owner": "R27"
+    },
+    {
+      "domain": "pinecrestprinting.example",
+      "owner": "R36"
+    },
+    {
+      "domain": "goldleafclinic.example",
+      "owner": "R49"
+    },
+    {
+      "domain": "northgaterealty.example",
+      "owner": "R24"
+    },
+    {
+      "domain": "stonewallpharmacy.example",
+      "owner": "R43"
+    },
+    {
+      "domain": "eastbayautobody.example",
+      "owner": "R13"
+    },
+    {
+      "domain": "harborclinic.example",
+      "owner": "R2"
+    },
+    {
+      "domain": "bluewaterlandscaping.example",
+      "owner": "R12"
+    },
+    {
+      "domain": "keystoneconsulting.example",
+      "owner": "R3"
+    },
+    {
+      "domain": "granitelogistics.example",
+      "owner": "R24"
+    },
+    {
+      "domain": "uniondesign.example",
+      "owner": "R36"
+    },
+    {
+      "domain": "goldleafelectric.example",
+      "owner": "R42"
+    },
+    {
+      "domain": "seasideaccounting.example",
+      "owner": "R1"
+    },
+    {
+      "domain": "lakeshorerealty.example",
+      "owner": "R16"
+    },
+    {
+      "domain": "fairhavenfitness.example",
+      "owner": "R13"
+    },
+    {
+      "domain": "brightpathaccounting.example",
+      "owner": "R35"
+    },
+    {
+      "domain": "harboraccounting.example",
+      "owner": "R34"
+    },
+    {
+      "domain": "northgatetech.example",
+      "owner": "R12"
+    },
+    {
+      "domain": "westbrookprinting.example",
+      "owner": "R30"
+    },
+    {
+      "domain": "seasidestorage.example",
+      "owner": "R16"
+    },
+    {
+      "domain": "goldleafstorage.example",
+      "owner": "R23"
+    },
+    {
+      "domain": "cornerstonemarine.example",
+      "owner": "R42"
+    },
+    {
+      "domain": "redfernrealty.example",
+      "owner": "R17"
+    },
+    {
+      "domain": "pinecrestdesign.example",
+      "owner": "R23"
+    },
+    {
+      "domain": "brightpathmarine.example",
+      "owner": "R7"
+    },
+    {
+      "domain": "westbrookmarine.example",
+      "owner": "R7"
+    },
+    {
+      "domain": "unionbakery.example",
+      "owner": "R1"
+    },
+    {
+      "domain": "seasideelectric.example",
+      "owner": "R17"
+    },
+    {
+      "domain": "goldleafprinting.example",
+      "owner": "R42"
+    },
+    {
+      "domain": "summitbakery.example",
+      "owner": "R53"
+    },
+    {
+      "domain": "hillcrestclinic.example",
+      "owner": "R7"
+    },
+    {
+      "domain": "pinecrestpharmacy.example",
+      "owner": "R42"
+    },
+    {
+      "domain": "fairhavenbuilders.example",
+      "owner": "R27"
+    },
+    {
+      "domain": "ironbridgecafe.example",
+      "owner": "R36"
+    },
+    {
+      "domain": "westbrookstorage.example",
+      "owner": "R12"
+    },
+    {
+      "domain": "bluewaterfoods.example",
+      "owner": "R23"
+    },
+    {
+      "domain": "westbrookelectric.example",
+      "owner": "R10"
+    },
+    {
+      "domain": "oaklinetech.example",
+      "owner": "R23"
+    },
+    {
+      "domain": "cornerstoneclinic.example",
+      "owner": "R39"
+    },
+    {
+      "domain": "hillcrestdesign.example",
+      "owner": "R28"
+    },
+    {
+      "domain": "hillcrestlaw.example",
+      "owner": "R49"
+    },
+    {
+      "domain": "maplecafe.example",
+      "owner": "R37"
+    },
+    {
+      "domain": "oaklineprinting.example",
+      "owner": "R29"
+    },
+    {
+      "domain": "mapleelectric.example",
+      "owner": "R22"
+    },
+    {
+      "domain": "hillcrestfitness.example",
+      "owner": "R27"
+    },
+    {
+      "domain": "oaklinemarine.example",
+      "owner": "R24"
+    },
+    {
+      "domain": "summitelectric.example",
+      "owner": "R30"
+    },
+    {
+      "domain": "redfernmarine.example",
+      "owner": "R53"
+    },
+    {
+      "domain": "harborelectric.example",
+      "owner": "R5"
+    },
+    {
+      "domain": "northgatedesign.example",
+      "owner": "R23"
+    },
+    {
+      "domain": "keystoneautobody.example",
+      "owner": "R16"
+    },
+    {
+      "domain": "oaklineautobody.example",
+      "owner": "R12"
+    },
+    {
+      "domain": "northgatedesign.example",
+      "owner": "R26"
+    },
+    {
+      "domain": "unionprinting.example",
+      "owner": "R35"
+    },
+    {
+      "domain": "keystoneaccounting.example",
+      "owner": "R14"
+    },
+    {
+      "domain": "riversiderealty.example",
+      "owner": "R23"
+    },
+    {
+      "domain": "granitetech.example",
+      "owner": "R24"
+    },
+    {
+      "domain": "harborlandscaping.example",
+      "owner": "R29"
+    },
+    {
+      "domain": "goldleafmarine.example",
+      "owner": "R24"
+    },
+    {
+      "domain": "silverpinelaw.example",
+      "owner": "R1"
+    },
+    {
+      "domain": "stonewallbakery.example",
+      "owner": "R31"
+    },
+    {
+      "domain": "redferndental.example",
+      "owner": "R44"
+    },
+    {
+      "domain": "brightpathclinic.example",
+      "owner": "R4"
+    },
+    {
+      "domain": "oaklinerealty.example",
+      "owner": "R24"
+    },
+    {
+      "domain": "pinecrestbakery.example",
+      "owner": "R23"
+    },
+    {
+      "domain": "keystoneplumbing.example",
+      "owner": "R28"
+    },
+    {
+      "domain": "graniteprinting.example",
+      "owner": "R34"
+    },
+    {
+      "domain": "lakeshoremotors.example",
+      "owner": "R14"
+    },
+    {
+      "domain": "summitcafe.example",
+      "owner": "R32"
+    },
+    {
+      "domain": "oaklinedesign.example",
+      "owner": "R16"
+    },
+    {
+      "domain": "westbrookplumbing.example",
+      "owner": "R43"
+    },
+    {
+      "domain": "graniteprinting.example",
+      "owner": "R23"
+    },
+    {
+      "domain": "stonewallfoods.example",
+      "owner": "R17"
+    },
+    {
+      "domain": "lakeshoreprinting.example",
+      "owner": "R33"
+    },
+    {
+      "domain": "stonewallmotors.example",
+      "owner": "R21"
+    },
+    {
+      "domain": "redfernpharmacy.example",
+      "owner": "R25"
+    },
+    {
+      "domain": "unionlandscaping.example",
+      "owner": "R26"
+    },
+    {
+      "domain": "keystonemarine.example",
+      "owner": "R1"
+    },
+    {
+      "domain": "stonewallcafe.example",
+      "owner": "R19"
+    },
+    {
+      "domain": "granitemarine.example",
+      "owner": "R7"
+    },
+    {
+      "domain": "pinecrestbakery.example",
+      "owner": "R27"
+    },
+    {
+      "domain": "stonewalltech.example",
+      "owner": "R43"
+    },
+    {
+      "domain": "goldleafbakery.example",
+      "owner": "R13"
+    },
+    {
+      "domain": "cornerstonefoods.example",
+      "owner": "R1"
+    },
+    {
+      "domain": "brightpathtech.example",
+      "owner": "R14"
+    },
+    {
+      "domain": "riversideelectric.example",
+      "owner": "R25"
+    },
+    {
+      "domain": "northgateautobody.example",
+      "owner": "R14"
+    },
+    {
+      "domain": "summitfitness.example",
+      "owner": "R23"
+    },
+    {
+      "domain": "lakeshorelogistics.example",
+      "owner": "R11"
+    },
+    {
+      "domain": "stonewallplumbing.example",
+      "owner": "R28"
+    },
+    {
+      "domain": "oaklineelectric.example",
+      "owner": "R1"
+    },
+    {
+      "domain": "ironbridgelandscaping.example",
+      "owner": "R12"
+    },
+    {
+      "domain": "ironbridgebuilders.example",
+      "owner": "R6"
+    },
+    {
+      "domain": "northgateroofing.example",
+      "owner": "R23"
+    },
+    {
+      "domain": "northgateaccounting.example",
+      "owner": "R23"
+    },
+    {
+      "domain": "keystonedental.example",
+      "owner": "R5"
+    },
+    {
+      "domain": "harborroofing.example",
+      "owner": "R39"
+    },
+    {
+      "domain": "goldleafmotors.example",
+      "owner": "R21"
+    },
+    {
+      "domain": "maplefoods.example",
+      "owner": "R6"
+    },
+    {
+      "domain": "summitfoods.example",
+      "owner": "R18"
+    },
+    {
+      "domain": "northgatetech.example",
+      "owner": "R34"
+    },
+    {
+      "domain": "mapleconsulting.example",
+      "owner": "R43"
+    },
+    {
+      "domain": "seasidelogistics.example",
+      "owner": "R40"
+    },
+    {
+      "domain": "stonewallconsulting.example",
+      "owner": "R37"
+    },
+    {
+      "domain": "oaklineconsulting.example",
+      "owner": "R32"
+    },
+    {
+      "domain": "redfernautobody.example",
+      "owner": "R41"
+    },
+    {
+      "domain": "fairhavenbakery.example",
+      "owner": "R5"
+    },
+    {
+      "domain": "harborplumbing.example",
+      "owner": "R14"
+    },
+    {
+      "domain": "cedarviewfitness.example",
+      "owner": "R18"
+    },
+    {
+      "domain": "bluewatertech.example",
+      "owner": "R21"
+    },
+    {
+      "domain": "stonewalldental.example",
+      "owner": "R1"
+    },
+    {
+      "domain": "redfernmotors.example",
+      "owner": "R4"
+    },
+    {
+      "domain": "pinecrestaccounting.example",
+      "owner": "R12"
+    },
+    {
+      "domain": "silverpinefitness.example",
+      "owner": "R27"
+    },
+    {
+      "domain": "riversidelogistics.example",
+      "owner": "R11"
+    },
+    {
+      "domain": "bluewatertech.example",
+      "owner": "R2"
+    },
+    {
+      "domain": "redfernclinic.example",
+      "owner": "R47"
+    },
+    {
+      "domain": "mapleplumbing.example",
+      "owner": "R40"
+    },
+    {
+      "domain": "cedarviewplumbing.example",
+      "owner": "R20"
+    },
+    {
+      "domain": "maplelogistics.example",
+      "owner": "R41"
+    },
+    {
+      "domain": "cedarviewbuilders.example",
+      "owner": "R34"
+    },
+    {
+      "domain": "northgatedental.example",
+      "owner": "R12"
+    },
+    {
+      "domain": "harborbakery.example",
+      "owner": "R28"
+    },
+    {
+      "domain": "harborlaw.example",
+      "owner": "R37"
+    },
+    {
+      "domain": "hillcrestelectric.example",
+      "owner": "R9"
+    },
+    {
+      "domain": "mapledesign.example",
+      "owner": "R15"
+    },
+    {
+      "domain": "summitroofing.example",
+      "owner": "R21"
+    },
+    {
+      "domain": "cedarviewelectric.example",
+      "owner": "R35"
+    },
+    {
+      "domain": "maplemarine.example",
+      "owner": "R10"
+    },
+    {
+      "domain": "granitetech.example",
+      "owner": "R19"
+    },
+    {
+      "domain": "eastbaylogistics.example",
+      "owner": "R10"
+    }
+  ]
+}
