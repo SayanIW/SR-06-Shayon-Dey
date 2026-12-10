@@ -39,7 +39,11 @@ def assign_lead(
 
     reps_by_id = {rep["id"]: rep for rep in reps}
 
-    email_domain = lead["email"].split("@", 1)[1]
+    # A malformed email (no "@") can't match any real account domain, so it
+    # falls straight through to "no_match" below -- same "don't guess, don't
+    # crash" philosophy as normalize_zip's handling of an unparseable zip.
+    email = lead["email"]
+    email_domain = email.split("@", 1)[1] if "@" in email else ""
 
     outcome, payload = resolve_named_account(email_domain, accounts, reps_by_id)
 

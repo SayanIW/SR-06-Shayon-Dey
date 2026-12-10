@@ -18,4 +18,4 @@ Summit Ridge Insurance Brokers gets leads from three channels — website, partn
 ## What we assume, labelled ASSUMPTION
 
 - **ASSUMPTION:** Leads are processed in chronological order (by `received_at`) before assignment, so the round-robin distribution is deterministic. The brief never states a processing order; this is an implementation necessity, not a business-policy choice, so we did not spend a client question on it.
-- **ASSUMPTION:** A lead with an unparseable zip code (doesn't match the two known malformed patterns) routes to the same unassigned queue as "out of territory," with reason "invalid zip format — needs manual review." This path has zero occurrences in the sample data; it's a safety net, not a modelled business rule.
+- **ASSUMPTION:** A lead with an unparseable zip code (doesn't match the two known malformed patterns) routes to the same unassigned queue as "out of territory," with reason "invalid zip format -- needs manual review." This path has zero occurrences in the sample data; it's a safety net, not a modelled business rule.
