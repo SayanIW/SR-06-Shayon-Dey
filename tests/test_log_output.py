@@ -132,5 +132,53 @@ class TestAssignLeadIsPureAndCallableIndividually(unittest.TestCase):
         assert result_a == result_b
 
 
+class TestAssignLeadHandlesMalformedEmail(unittest.TestCase):
+    def test_email_with_no_at_sign_does_not_crash(self):
+        """Found by independent QA: a lead whose email has no '@' used to
+        raise IndexError in assign_lead and crash the entire batch run, not
+        just that one lead -- a direct contradiction of R-1 ("no lead is
+        silently dropped") in the worst possible direction. A malformed
+        email can't match any real account domain, so it must fall straight
+        through to territory routing, same "don't guess, don't crash"
+        philosophy as normalize_zip's invalid-zip handling."""
+        lead = {
+            "lead_id": "LD-BAD-EMAIL",
+            "received_at": "2026-10-12T06:51:00Z",
+            "name": "No At Sign",
+            "email": "not-an-email-no-at-sign",
+            "zip": "02101",
+            "source": "website",
+        }
+        rr = WeightedRoundRobin()
+        result = assign_lead(lead, FAKE_REPS, FAKE_ACCOUNTS, rr)
+
+        assert result["lead_id"] == "LD-BAD-EMAIL"
+        assert result["reason"]
+        # Must NOT match the "namedaccount.example" account by accident --
+        # a malformed email must never be treated as matching anything.
+        assert "named account match" not in result["reason"]
+
+    def test_full_batch_does_not_crash_on_one_malformed_email(self):
+        """The real-world failure mode: one bad row must not take down
+        every other lead in the same run."""
+        leads_with_one_bad_email = FAKE_LEADS + [
+            {
+                "lead_id": "LD-BAD-EMAIL-2",
+                "received_at": "2026-10-12T08:00:00Z",
+                "name": "Also No At Sign",
+                "email": "still-not-an-email",
+                "zip": "02101",
+                "source": "partner",
+            }
+        ]
+        rr = WeightedRoundRobin()
+        results = [
+            assign_lead(lead, FAKE_REPS, FAKE_ACCOUNTS, rr)
+            for lead in leads_with_one_bad_email
+        ]
+        assert len(results) == len(leads_with_one_bad_email)
+        assert all(r["reason"] for r in results)
+
+
 if __name__ == "__main__":
     unittest.main()

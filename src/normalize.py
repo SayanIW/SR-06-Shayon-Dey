@@ -46,7 +46,7 @@ def parse_received_at(raw: str) -> datetime:
 
     Supported formats:
     - ISO 8601: "2026-10-12T06:51:00Z"
-    - US format: "10/22/2026 10:48 AM" (12-hour clock with AM/PM)
+    - US format: "10/22/2026 10:48 AM" (12-hour clock with AM/PM, space required)
 
     Args:
         raw: A timestamp string in one of the supported formats
@@ -67,10 +67,8 @@ def parse_received_at(raw: str) -> datetime:
             pass
 
     # Try US format: "MM/DD/YYYY HH:MM AM/PM"
-    # Also handle format without space: "MM/DD/YYYYHH:MM AM/PM"
     if "/" in raw:
         try:
-            # Try with space first
             return datetime.strptime(raw, "%m/%d/%Y %I:%M %p")
         except ValueError:
             pass
