@@ -1,6 +1,8 @@
 # Plan (before code)
 
-**Stack:** Python 3 + pytest (DEC-005) — no external dependencies needed.
+**Stack:** Python 3 + pytest (DEC-005) — no external dependencies needed for the required engine.
+
+**Addendum (post-build, not part of the original plan):** Flask added as the one external dependency for an optional, not-required read-only viewer (DEC-006) — see "Not required, built anyway" in `sales/COMMERCIAL.md`. Everything below this line describes the required engine only; the viewer is documented separately in `delivery/HANDOVER.md`.
 
 ## Data model / schema
 
@@ -38,6 +40,12 @@ tests/
   test_fallback_queue.py
   test_log_output.py
   test_end_to_end.py
+  test_web.py          # optional viewer, not part of the required engine
+
+# Optional, not required (see addendum above):
+src/web.py              # read-only Flask route over delivery/output/assignment_log.csv
+templates/index.html    # summary + searchable/sortable table, no server round-trip for search/sort
+requirements.txt        # just flask, pinned — the one external dependency in this project
 ```
 
 ## Test list (write these first)
